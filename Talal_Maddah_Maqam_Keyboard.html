@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Talal Maddah — 15 Classic Songs Maqam Keyboard</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --panel: #181b24;
+    --border: #2a2f3d;
+    --gold: #d4af37;
+    --gold-light: #f3d576;
+    --text: #e6e8f0;
+    --muted: #8b92a5;
+    --accent: #3b82f6;
+    --quarter: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+  header { background: var(--panel); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { font-size: 1.25rem; color: var(--gold); letter-spacing: 0.5px; }
+  header span.ar { font-size: 1.2rem; color: var(--gold-light); margin-left: 10px; }
+  .controls { display: flex; gap: 12px; align-items: center; }
+  button, select { background: #232836; color: var(--text); border: 1px solid var(--border); padding: 7px 14px; border-radius: 6px; cursor: pointer; font-size: 0.9rem; }
+  button:hover { border-color: var(--gold); }
+  button.primary { background: var(--gold); color: #000; font-weight: 600; border: none; }
+  .main { display: flex; flex: 1; overflow: hidden; }
+  .sidebar { width: 380px; background: var(--panel); border-right: 1px solid var(--border); display: flex; flex-direction: column; }
+  .search-box { padding: 12px; border-bottom: 1px solid var(--border); }
+  .search-box input { width: 100%; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border); background: #0f1117; color: var(--text); }
+  .song-list { flex: 1; overflow-y: auto; }
+  .song-item { padding: 12px 16px; border-bottom: 1px solid var(--border); cursor: pointer; transition: 0.15s; }
+  .song-item:hover { background: #202533; }
+  .song-item.active { background: #262c3d; border-left: 4px solid var(--gold); }
+  .song-title { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 4px; }
+  .song-meta { font-size: 0.8rem; color: var(--muted); display: flex; justify-content: space-between; }
+  .badge { background: rgba(212, 175, 55, 0.15); color: var(--gold-light); padding: 2px 7px; border-radius: 4px; font-size: 0.75rem; }
+  .workspace { flex: 1; display: flex; flex-direction: column; padding: 20px; overflow-y: auto; justify-content: space-between; }
+  .info-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin-bottom: 16px; }
+  .info-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+  .info-header h2 { color: var(--gold-light); font-size: 1.4rem; }
+  .scale-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .pill { background: #232836; border: 1px solid var(--border); padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; }
+  .pill.quarter { border-color: var(--quarter); color: #6ee7b7; }
+  .motif-box { background: #12151e; border: 1px dashed var(--border); padding: 12px; border-radius: 8px; margin-top: 10px; font-family: monospace; color: var(--gold-light); font-size: 0.95rem; }
+  .keyboard-container { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+  .kb-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .keyboard { position: relative; height: 190px; display: flex; user-select: none; margin: 0 auto; max-width: 840px; }
+  .key-white { flex: 1; background: #f8fafc; border: 1px solid #94a3b8; border-radius: 0 0 6px 6px; position: relative; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 10px; color: #0f172a; font-weight: 600; font-size: 0.8rem; transition: 0.08s; }
+  .key-white:active, .key-white.pressed { background: #fde68a; transform: translateY(2px); }
+  .key-white.in-scale { background: #fef9c3; box-shadow: inset 0 -5px 0 var(--gold); }
+  .key-white.quarter-active { background: #d1fae5; box-shadow: inset 0 -5px 0 var(--quarter); }
+  .key-black { position: absolute; width: 4.2%; height: 115px; background: #1e293b; border: 1px solid #0f172a; border-radius: 0 0 5px 5px; z-index: 2; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 8px; color: #f8fafc; font-size: 0.7rem; }
+  .key-black:active, .key-black.pressed { background: #d97706; }
+  .key-black.in-scale { border-bottom: 4px solid var(--gold); }
+  .qt-tag { font-size: 0.65rem; background: var(--quarter); color: #000; padding: 1px 4px; border-radius: 3px; margin-bottom: 3px; font-weight: bold; }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Talal Maddah — Maqam Keyboard <span class="ar">طلال مداح</span></h1></div>
+  <div class="controls">
+    <select id="timbreSelect">
+      <option value="oud">Oud / Qanun Pluck</option>
+      <option value="nay">Nay / String Sustain</option>
+      <option value="sine">Pure Reference Tone</option>
+    </select>
+    <button class="primary" onclick="playScale()">▶ Play Maqam Scale</button>
+    <button onclick="playMotif()">♪ Play Opening Phrase</button>
+  </div>
+</header>
+<div class="main">
+  <div class="sidebar">
+    <div class="search-box"><input type="text" id="searchInput" placeholder="Search 15 Talal Maddah classics or maqam..." oninput="renderList()"></div>
+    <div class="song-list" id="songList"></div>
+  </div>
+  <div class="workspace">
+    <div class="info-card" id="songDetails"></div>
+    <div class="keyboard-container">
+      <div class="kb-top">
+        <span style="font-weight:600; color:var(--gold-light);">Interactive Arabic Quarter-Tone Keyboard (C4 – B5)</span>
+        <span style="font-size:0.8rem; color:var(--muted);">Click keys to hear exact maqam intervals</span>
+      </div>
+      <div class="keyboard" id="keyboard"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const SONGS = [
+  { id: 1, title: "Maqadir", ar: "مقادير", composer: "Siraj Omar", year: 1973, maqam: "Bayati", tonic: "D4", scale: ["D4","Eqb4","F4","G4","A4","Bb4","C5","D5"], quarters: ["Eqb4"], motif: ["D4","F4","Eqb4","D4","G4","F4","Eqb4","D4"], notes: "Pan-Arab Khaliji milestone written by Prince Mohammed Al-Abdullah Al-Faisal and composed by Siraj Omar in soulful Bayati." },
+  { id: 2, title: "Watani Al-Habib", ar: "وطني الحبيب", composer: "Talal Maddah", year: 1961, maqam: "Rast", tonic: "C4", scale: ["C4","D4","Eqb4","F4","G4","A4","Bqb4","C5"], quarters: ["Eqb4","Bqb4"], motif: ["C4","D4","Eqb4","F4","G4","A4","G4","F4","Eqb4","D4","C4"], notes: "Beloved Saudi national classic composed and sung by Talal Maddah in bright, noble Maqam Rast." },
+  { id: 3, title: "Zaman Al-Samt", ar: "زمان الصمت", composer: "Talal Maddah", year: 1979, maqam: "Nahawand", tonic: "C4", scale: ["C4","D4","Eb4","F4","G4","Ab4","B4","C5"], quarters: [], motif: ["G4","Ab4","G4","F4","Eb4","D4","C4","G4","C5"], notes: "Poetic collaboration with Prince Badr bin Abdulmohsen set in expressive, introspective Nahawand." },
+  { id: 4, title: "Agool Lak Eh", ar: "أقول لك إيه", composer: "Mohammed Abdelwahab", year: 1976, maqam: "Bayati", tonic: "D4", scale: ["D4","Eqb4","F4","G4","A4","Bb4","C5","D5"], quarters: ["Eqb4"], motif: ["A4","G4","F4","Eqb4","D4","F4","G4","A4"], notes: "Historic Cairo collaboration composed by Mohammed Abdelwahab in rich Maqam Bayati." },
+  { id: 5, title: "Wardak Ya Zare' Al-Ward", ar: "وردك يا زارع الورد", composer: "Talal Maddah", year: 1957, maqam: "Rast", tonic: "C4", scale: ["C4","D4","Eqb4","F4","G4","A4","Bqb4","C5"], quarters: ["Eqb4","Bqb4"], motif: ["G4","A4","Bqb4","C5","Bqb4","A4","G4","F4","Eqb4","D4","C4"], notes: "Talal Maddah's breakthrough hit blending Hijazi folk charm with classical Rast phrasing." },
+  { id: 6, title: "Sawalif Leil", ar: "سوالف ليل", composer: "Talal Maddah", year: 1975, maqam: "Hijaz", tonic: "D4", scale: ["D4","Eb4","F#4","G4","A4","Bb4","C5","D5"], quarters: [], motif: ["D4","Eb4","F#4","G4","A4","G4","F#4","Eb4","D4"], notes: "Intimate oud-driven Hijaz composition showcasing Talal's signature Taqasim and vocal warmth." },
+  { id: 7, title: "La Ta'tezer", ar: "لا تعتذر", composer: "Talal Maddah", year: 1981, maqam: "Kurd", tonic: "D4", scale: ["D4","Eb4","F4","G4","A4","Bb4","C5","D5"], quarters: [], motif: ["A4","Bb4","A4","G4","F4","Eb4","D4"], notes: "Lyrical modern ballad anchored in smooth Maqam Kurd on D." },
+  { id: 8, title: "Mirtah", ar: "مرتاح", composer: "Talal Maddah", year: 1978, maqam: "Sikah", tonic: "Eqb4", scale: ["Eqb4","F4","G4","A4","Bqb4","C5","D5","Eqb5"], quarters: ["Eqb4","Bqb4","Eqb5"], motif: ["Eqb4","F4","G4","A4","G4","F4","Eqb4"], notes: "Traditional Hijazi danah rhythm set in luminous Maqam Sikah." },
+  { id: 9, title: "Ya Sahibi", ar: "يا صاحبي", composer: "Talal Maddah", year: 1974, maqam: "Saba", tonic: "D4", scale: ["D4","Eqb4","F4","Gb4","A4","Bb4","C5","D5"], quarters: ["Eqb4"], motif: ["D4","Eqb4","F4","Gb4","F4","Eqb4","D4"], notes: "Deeply emotional Maqam Saba reflection highlighting expressive microtonal nuances." },
+  { id: 10, title: "Aghrab", ar: "أغراب", composer: "Siraj Omar", year: 1976, maqam: "Nahawand", tonic: "D4", scale: ["D4","E4","F4","G4","A4","Bb4","C#5","D5"], quarters: [], motif: ["D4","F4","A4","Bb4","A4","G4","F4","E4","D4"], notes: "Orchestral Khaliji classic composed by Siraj Omar in dramatic Nahawand." },
+  { id: 11, title: "Ma'ad Li Qalb", ar: "ماعاد لي قلب", composer: "Talal Maddah", year: 1980, maqam: "Huzam", tonic: "Eqb4", scale: ["Eqb4","F4","G4","Ab4","B4","C5","D5","Eqb5"], quarters: ["Eqb4","Eqb5"], motif: ["G4","Ab4","G4","F4","Eqb4","G4","B4","C5"], notes: "Tender Huzam ballad built on E half-flat (Sikah) with classic string responses." },
+  { id: 12, title: "Ya Bint", ar: "يا بنت", composer: "Talal Maddah", year: 1968, maqam: "Ajam", tonic: "Bb3", scale: ["C4","D4","E4","F4","G4","A4","B4","C5"], quarters: [], motif: ["C4","E4","G4","C5","B4","A4","G4","E4","C4"], notes: "Upbeat, joyful Hijazi song in bright Maqam Ajam." },
+  { id: 13, title: "Kasr Al-Khawatir", ar: "كسر الخواطر", composer: "Talal Maddah", year: 1977, maqam: "Bayati Shuri", tonic: "D4", scale: ["D4","Eqb4","F4","G4","Ab4","B4","C5","D5"], quarters: ["Eqb4"], motif: ["D4","Eqb4","F4","G4","Ab4","B4","C5","B4","Ab4","G4"], notes: "Pairs lower Bayati tetrachord with Hijaz on G (Bayati Shuri)." },
+  { id: 14, title: "Tala' Al-Badr Alayna (Folk / Hijazi)", ar: "عزف العود وموال حجازي", composer: "Talal Maddah", year: 1972, maqam: "Hijaz Kar", tonic: "C4", scale: ["C4","Db4","E4","F4","G4","Ab4","B4","C5"], quarters: [], motif: ["C5","B4","Ab4","G4","F4","E4","Db4","C4"], notes: "Showcases Talal Maddah's mastery of Hijazi oud improvisation in Hijaz Kar." },
+  { id: 15, title: "Qassat Ghram", ar: "قصة غرام", composer: "Talal Maddah", year: 1983, maqam: "Bayati", tonic: "D4", scale: ["D4","Eqb4","F4","G4","A4","Bb4","C5","D5"], quarters: ["Eqb4"], motif: ["D4","Eqb4","F4","G4","F4","Eqb4","D4"], notes: "Late-career romantic classic anchored in warm, conversational Maqam Bayati." }
+];
+
+const NOTES = [
+  { name: "C4", freq: 261.63, type: "white" },
+  { name: "C#4", alt: "Db4", freq: 277.18, type: "black", pos: 4.8 },
+  { name: "D4", freq: 293.66, type: "white" },
+  { name: "Eb4", alt: "D#4", freq: 311.13, type: "black", pos: 11.9 },
+  { name: "E4", freq: 329.63, type: "white", qFreq: 320.24, qName: "Eqb4" },
+  { name: "F4", freq: 349.23, type: "white" },
+  { name: "F#4", alt: "Gb4", freq: 369.99, type: "black", pos: 26.2 },
+  { name: "G4", freq: 392.00, type: "white" },
+  { name: "Ab4", alt: "G#4", freq: 415.30, type: "black", pos: 33.4 },
+  { name: "A4", freq: 440.00, type: "white" },
+  { name: "Bb4", alt: "A#4", freq: 466.16, type: "black", pos: 40.5 },
+  { name: "B4", freq: 493.88, type: "white", qFreq: 479.82, qName: "Bqb4" },
+  { name: "C5", freq: 523.25, type: "white" },
+  { name: "C#5", alt: "Db5", freq: 554.37, type: "black", pos: 54.8 },
+  { name: "D5", freq: 587.33, type: "white" },
+  { name: "Eb5", alt: "D#5", freq: 622.25, type: "black", pos: 61.9 },
+  { name: "E5", freq: 659.25, type: "white", qFreq: 640.49, qName: "Eqb5" },
+  { name: "F5", freq: 698.46, type: "white" },
+  { name: "F#5", alt: "Gb5", freq: 739.99, type: "black", pos: 76.2 },
+  { name: "G5", freq: 783.99, type: "white" },
+  { name: "Ab5", alt: "G#5", freq: 830.61, type: "black", pos: 83.4 },
+  { name: "A5", freq: 880.00, type: "white" },
+  { name: "Bb5", alt: "A#5", freq: 932.33, type: "black", pos: 90.5 },
+  { name: "B5", freq: 987.77, type: "white", qFreq: 959.64, qName: "Bqb5" }
+];
+
+let currentSong = SONGS[0];
+let audioCtx = null;
+
+function playTone(freq, duration = 0.55) {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  const timbre = document.getElementById("timbreSelect").value;
+  osc.type = timbre === "oud" ? "triangle" : timbre === "nay" ? "sawtooth" : "sine";
+  osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+  gain.gain.setValueAtTime(0.28, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+  osc.start();
+  osc.stop(audioCtx.currentTime + duration);
+}
+
+function getFreq(noteLabel) {
+  for (const n of NOTES) {
+    if (n.name === noteLabel || n.alt === noteLabel) return n.freq;
+    if (n.qName === noteLabel) return n.qFreq;
+  }
+  return 440;
+}
+
+function renderList() {
+  const q = document.getElementById("searchInput").value.toLowerCase();
+  const list = document.getElementById("songList");
+  list.innerHTML = "";
+  SONGS.filter(s => s.title.toLowerCase().includes(q) || s.ar.includes(q) || s.maqam.toLowerCase().includes(q) || s.composer.toLowerCase().includes(q))
+    .forEach(s => {
+      const div = document.createElement("div");
+      div.className = "song-item" + (s.id === currentSong.id ? " active" : "");
+      div.innerHTML = `<div class="song-title"><span>${s.id}. ${s.title}</span><span style="color:var(--gold-light)">${s.ar}</span></div>
+        <div class="song-meta"><span>${s.composer} (${s.year})</span><span class="badge">${s.maqam}</span></div>`;
+      div.onclick = () => selectSong(s);
+      list.appendChild(div);
+    });
+}
+
+function selectSong(song) {
+  currentSong = song;
+  renderList();
+  renderDetails();
+  renderKeyboard();
+}
+
+function renderDetails() {
+  const s = currentSong;
+  const pills = s.scale.map(n => `<span class="pill ${s.quarters.includes(n) ? 'quarter' : ''}">${n.replace('qb','½♭')}</span>`).join("");
+  document.getElementById("songDetails").innerHTML = `
+    <div class="info-header">
+      <div><h2>${s.title} — ${s.ar}</h2><p style="color:var(--muted); margin-top:4px;">Composer: ${s.composer} • Year: ${s.year} • Tonic: ${s.tonic}</p></div>
+      <span class="badge" style="font-size:0.95rem; padding:6px 12px;">Maqam ${s.maqam}</span>
+    </div>
+    <p style="font-size:0.92rem; line-height:1.5;">${s.notes}</p>
+    <div class="scale-pills">${pills}</div>
+    <div class="motif-box">Opening Phrase Notes: ${s.motif.map(n => n.replace('qb','½♭')).join(" → ")}</div>`;
+}
+
+function renderKeyboard() {
+  const kb = document.getElementById("keyboard");
+  kb.innerHTML = "";
+  NOTES.forEach(n => {
+    const inScale = currentSong.scale.includes(n.name) || (n.alt && currentSong.scale.includes(n.alt));
+    const isQuarter = n.qName && currentSong.quarters.includes(n.qName);
+    const el = document.createElement("div");
+    if (n.type === "white") {
+      el.className = "key-white" + (isQuarter ? " quarter-active" : inScale ? " in-scale" : "");
+      el.innerHTML = `${isQuarter ? '<span class="qt-tag">½♭</span>' : ''}<span>${n.name}</span>`;
+    } else {
+      el.className = "key-black" + (inScale ? " in-scale" : "");
+      el.style.left = n.pos + "%";
+      el.innerHTML = `<span>${n.name}</span>`;
+    }
+    el.dataset.note = isQuarter ? n.qName : n.name;
+    el.onclick = () => {
+      playTone(isQuarter ? n.qFreq : n.freq);
+      el.classList.add("pressed");
+      setTimeout(() => el.classList.remove("pressed"), 180);
+    };
+    kb.appendChild(el);
+  });
+}
+
+function playSequence(seq, tempo = 340) {
+  seq.forEach((note, i) => {
+    setTimeout(() => {
+      playTone(getFreq(note), 0.45);
+      document.querySelectorAll("[data-note]").forEach(el => {
+        if (el.dataset.note === note || (note.includes("b") && el.dataset.note.startsWith(note[0]))) {
+          el.classList.add("pressed");
+          setTimeout(() => el.classList.remove("pressed"), 220);
+        }
+      });
+    }, i * tempo);
+  });
+}
+
+function playScale() { playSequence(currentSong.scale, 320); }
+function playMotif() { playSequence(currentSong.motif, 300); }
+
+renderList();
+renderDetails();
+renderKeyboard();
+</script>
+<script src="maqam_audio_engine.js"></script>
+<script src="maqam_tempo_control.js"></script>
+<script src="maqam_youtube_links.js"></script>
+<script src="maqam_rhythm_box.js"></script>
+<script src="maqam_practice_tools.js"></script>
+<script src="maqam_song_dossier.js"></script>
+</body>
+</html>

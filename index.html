@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arabic Maqam Keyboard — Master Portal (35 Artists)</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --panel: #181b24;
+    --card-hover: #212634;
+    --border: #2a2f3d;
+    --gold: #d4af37;
+    --gold-light: #f3d576;
+    --text: #e6e8f0;
+    --muted: #8b92a5;
+    --quarter: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
+  header { background: var(--panel); border-bottom: 1px solid var(--border); padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+  .brand h1 { font-size: 1.55rem; color: var(--gold); letter-spacing: 0.4px; }
+  .brand p { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+  .stats { display: flex; gap: 16px; }
+  .stat-box { background: #12151e; border: 1px solid var(--border); padding: 10px 16px; border-radius: 8px; text-align: center; }
+  .stat-box strong { display: block; font-size: 1.2rem; color: var(--gold-light); }
+  .stat-box span { font-size: 0.78rem; color: var(--muted); }
+  .toolbar { max-width: 1240px; width: 100%; margin: 24px auto 0; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filter-btn { background: var(--panel); color: var(--text); border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; cursor: pointer; font-size: 0.88rem; transition: 0.15s; }
+  .filter-btn:hover, .filter-btn.active { background: var(--gold); color: #000; font-weight: 600; border-color: var(--gold); }
+  .search-input { background: var(--panel); color: var(--text); border: 1px solid var(--border); padding: 9px 14px; border-radius: 8px; width: 280px; font-size: 0.9rem; }
+  .grid { max-width: 1240px; width: 100%; margin: 20px auto 40px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.18s; }
+  .card:hover { border-color: var(--gold); background: var(--card-hover); transform: translateY(-2px); }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+  .card-top h2 { font-size: 1.18rem; color: var(--gold-light); }
+  .card-top .ar { font-size: 1.2rem; color: var(--gold); font-weight: 600; }
+  .meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .tag { font-size: 0.76rem; padding: 3px 9px; border-radius: 4px; background: rgba(212, 175, 55, 0.14); color: var(--gold-light); }
+  .tag.region { background: rgba(16, 185, 129, 0.14); color: #6ee7b7; }
+  .desc { font-size: 0.88rem; color: var(--muted); line-height: 1.45; margin-bottom: 16px; }
+  .file-row { background: #10131a; border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .file-row input { background: transparent; border: none; color: #94a3b8; font-family: monospace; font-size: 0.8rem; width: 100%; outline: none; }
+  .launch-btn { display: block; text-align: center; background: var(--gold); color: #000; text-decoration: none; font-weight: 600; padding: 10px; border-radius: 8px; font-size: 0.92rem; transition: 0.15s; }
+  .launch-btn:hover { background: var(--gold-light); }
+  footer { margin-top: auto; text-align: center; padding: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Arabic Maqam Quarter-Tone Keyboard — Master Portal</h1>
+    <p>Unified offline launcher for all 35 interactive artist repertoire players</p>
+  </div>
+  <div class="stats">
+    <div class="stat-box"><strong>35</strong><span>Artists</span></div>
+    <div class="stat-box"><strong>885</strong><span>Total Songs</span></div>
+    <div class="stat-box"><strong>24-TET</strong><span>Quarter-Tone Engine</span></div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="filters" id="filterBar">
+    <button class="filter-btn active" onclick="setRegion('All', this)">All Regions (35)</button>
+    <button class="filter-btn" onclick="setRegion('Maghreb', this)">Maghreb (12)</button>
+    <button class="filter-btn" onclick="setRegion('Egypt', this)">Egypt (10)</button>
+    <button class="filter-btn" onclick="setRegion('Levant', this)">Levant (9)</button>
+    <button class="filter-btn" onclick="setRegion('Gulf', this)">Gulf (2)</button>
+    <button class="filter-btn" onclick="setRegion('Iraq', this)">Iraq (2)</button>
+  </div>
+  <input type="text" class="search-input" id="searchBox" placeholder="Filter by artist name or repertoire..." oninput="renderCards()">
+</div>
+
+<div class="grid" id="artistGrid"></div>
+
+<footer>
+  Place this HTML file in the same folder as your individual artist HTML files. Click any filename field to customize if needed.
+</footer>
+
+<script>
+const ARTISTS = [
+  { id: "umm_kulthum", name: "Umm Kulthum", ar: "أم كلثوم", region: "Egypt", count: "50 Songs", file: "Umm_Kulthum_Maqam_Keyboard.html", desc: "Golden-era Egyptian tarab epics across Rast, Bayati, Nahawand, Huzam, Saba, and Hijaz Kar." },
+  { id: "fairuz", name: "Fairuz", ar: "فيروز", region: "Levant", count: "50 Songs", file: "Fairuz_Maqam_Keyboard.html", desc: "Rahbani Brothers, Ziad Rahbani, and Philemon Wehbe classics spanning Nahawand, Kurd, Bayati, and Rast." },
+  { id: "farid", name: "Farid Al Atrash", ar: "فريد الأطرش", region: "Egypt", count: "50 Songs", file: "Farid_Al_Atrash_Maqam_Keyboard.html", desc: "King of the Oud cinema suites, tangos, and instrumental taqasim in Nahawand, Rast, Hijaz Kar, and Bayati." },
+  { id: "abdelwahab", name: "Mohammed Abdelwahab", ar: "محمد عبد الوهاب", region: "Egypt", count: "50 Songs", file: "Mohammed_Abdelwahab_Maqam_Keyboard.html", desc: "Symphonic qasa'id, romantic cinema classics, and solo oud pieces across Rast, Nahawand, and Saba." },
+  { id: "abdelhalim", name: "Abdelhalim Hafez", ar: "عبد الحليم حافظ", region: "Egypt", count: "50 Songs", file: "Abdelhalim_Hafez_Maqam_Keyboard.html", desc: "Baligh Hamdi, El Mougi, and Kamal Al Taweel concert epics in Bayati, Nahawand, Rast, and Kurd." },
+  { id: "sabah_fakhri", name: "Sabah Fakhri", ar: "صباح فخري", region: "Levant", count: "40 Songs", file: "Sabah_Fakhri_Maqam_Keyboard.html", desc: "Aleppine muwashshahat, qudud, and classical waslat in Hijaz, Rast, Bayati, and Sikah." },
+  { id: "belkhayat", name: "Abdelhadi Belkhayat", ar: "عبد الهادي بلخياط", region: "Maghreb", count: "30 Songs", file: "Abdelhadi_Belkhayat_Maqam_Keyboard.html", desc: "Moroccan orchestral tarab masterpieces composed by Abdessalam Amer, Sekkat, and Belkhayat." },
+  { id: "doukkali", name: "Abdelwahab Doukkali", ar: "عبد الوهاب الدكالي", region: "Maghreb", count: "30 Songs", file: "Abdelwahab_Doukkali_Maqam_Keyboard.html", desc: "Pan-Arab Moroccan classics and qasa'id spanning Nahawand, Bayati, Rast, and Kurd." },
+  { id: "el_hayani", name: "Mohammed El Hayani", ar: "محمد الحياني", region: "Maghreb", count: "25 Songs", file: "Mohammed_El_Hayani_Maqam_Keyboard.html", desc: "Velvety Moroccan tenor classics including Rahila and Bard W Skhoun across Nahawand and Bayati." },
+  { id: "naima_samih", name: "Naima Samih", ar: "نعيمة سميح", region: "Maghreb", count: "25 Songs", file: "Naima_Samih_Maqam_Keyboard.html", desc: "Soulful Moroccan tarab ballads including Jrit W Jarit and Ya Kassi in Bayati, Saba, and Rast." },
+  { id: "amr_diab", name: "Amr Diab", ar: "عمرو دياب", region: "Egypt", count: "20 Songs", file: "Amr_Diab_Maqam_Keyboard.html", desc: "Mediterranean-Arabic classics including Tamally Ma'ak, Nour El-Ain, Amarain, We Yloumouni, and Wayah in Nahawand, Kurd, Hijaz, and Rast." },
+  { id: "sayed_darwish", name: "Sayed Darwish", ar: "سيد درويش", region: "Egypt", count: "20 Songs", file: "Sayed_Darwish_Maqam_Keyboard.html", desc: "Father of modern Egyptian music featuring Zourouni Kol Sana Marra, El-Helwa Di, Ana Haweit, Salma Ya Salama, and Biladi in Ajam, Bayati, Kurd, and Hijaz." },
+  { id: "ahmed_adaweya", name: "Ahmed Adaweya", ar: "أحمد عدوية", region: "Egypt", count: "20 Songs", file: "Ahmed_Adaweya_Maqam_Keyboard.html", desc: "Pioneer of Egyptian shaabi-tarab including Bint El Sultan, Zahma Ya Donia Zahma, Salametha Umm Hassan, and Sabah El-Sabah in Bayati, Rast, and Nahawand." },
+  { id: "ahmed_bidaoui", name: "Ahmed El Bidaoui", ar: "أحمد البيضاوي", region: "Maghreb", count: "20 Songs", file: "Ahmed_El_Bidaoui_Maqam_Keyboard.html", desc: "Dean of Moroccan classical song featuring Habibi Ta'ala, Ya Sahib Al-Sawla, Qol Liman Sadda Wa Khane, and Ya Ghazalan in Rast, Bayati, and Nahawand." },
+  { id: "fathallah_lamghari", name: "Fathallah Lamghari", ar: "فتح الله المغاري", region: "Maghreb", count: "20 Songs", file: "Fathallah_Lamghari_Maqam_Keyboard.html", desc: "Fez singer-composer-poet classics including Wallah Ma Nta Ma'ana, Rijal Allah, Allah Ala Raha, and Kass El Bellar in Bayati, Rast, and Nahawand." },
+  { id: "brahim_alami", name: "Brahim El Alami", ar: "إبراهيم العلمي", region: "Maghreb", count: "20 Songs", file: "Brahim_El_Alami_Maqam_Keyboard.html", desc: "Moroccan golden-age singer-composer classics including Hada Chhal, Allah Yessameh, Yalli Sourtek Bin Ainiya, and Mahla Ifrane in Bayati, Rast, and Ajam." },
+  { id: "maati_belkacem", name: "Maati Belkacem (Benkacem)", ar: "المعطي بنقاسم", region: "Maghreb", count: "20 Songs", file: "Maati_Belkacem_Maqam_Keyboard.html", desc: "Salé pioneer classics including Alach Ya Ghzali, Ya Bent Lemdina, Kan Qalbi Khali, and Ayam El Rabi' in Bayati, Rast, and Nahawand." },
+  { id: "ismail_ahmed", name: "Ismail Ahmed", ar: "إسماعيل أحمد", region: "Maghreb", count: "20 Songs", file: "Ismail_Ahmed_Maqam_Keyboard.html", desc: "Moroccan golden-era classics including Soult Alik El Oud W El Nay and Habibi Lamma Aad in Bayati, Rast, and Nahawand." },
+  { id: "aziza_jalal", name: "Aziza Jalal", ar: "عزيزة جلال", region: "Maghreb", count: "20 Songs", file: "Aziza_Jalal_Maqam_Keyboard.html", desc: "Iconic live concert tours de force including Mistanyak and Howa El Hob Le'ba in Nahawand and Bayati." },
+  { id: "saber", name: "Saber Rebai", ar: "صابر الرباعي", region: "Maghreb", count: "20 Songs", file: "Saber_Rebai_Maqam_Keyboard.html", desc: "Tunisian and pan-Arab hits including Sidi Mansour, Atahadda Al-Alam, and Barsha Barsha in Bayati, Nahawand, and Rast." },
+  { id: "thekra", name: "Thekra (Dhikra)", ar: "ذكرى", region: "Maghreb", count: "20 Songs", file: "Thekra_Dhikra_Maqam_Keyboard.html", desc: "Tunisian-Egyptian tarab masterpieces including Wahyati Andak, Al-Asami, and Yawm Aleik Wa Yawm Ma'ak in Nahawand, Bayati, and Rast." },
+  { id: "kazem", name: "Kazem Al Saher", ar: "كاظم الساهر", region: "Iraq", count: "20 Songs", file: "Kazem_Al_Saher_Maqam_Keyboard.html", desc: "Nizar Qabbani qasa'id and Iraqi classics including Ana Wa Laila and Zidini Ishqan in Nahawand, Kurd, and Bayati." },
+  { id: "majida", name: "Majida El Roumi", ar: "ماجدة الرومي", region: "Levant", count: "20 Songs", file: "Majida_El_Roumi_Maqam_Keyboard.html", desc: "Operatic Lebanese classics and Nizar Qabbani qasa'id including Kalimat and Beirut Set El Donia in Nahawand, Kurd, and Bayati." },
+  { id: "melhem", name: "Melhem Barakat", ar: "ملحم بركات", region: "Levant", count: "20 Songs", file: "Melhem_Barakat_Maqam_Keyboard.html", desc: "Lebanese tarab-pop classics including Ala Babi Waqef Qamarein and Abouha Radi in Bayati, Rast, and Nahawand." },
+  { id: "george", name: "George Wassouf", ar: "جورج وسوف", region: "Levant", count: "20 Songs", file: "George_Wassouf_Maqam_Keyboard.html", desc: "Sultan El-Tarab classics including El-Hawa Sultan and Kalam El Nas across Bayati, Nahawand, Rast, and Kurd." },
+  { id: "sabah", name: "Sabah", ar: "صباح", region: "Levant", count: "20 Songs", file: "Sabah_Maqam_Keyboard.html", desc: "Shahroura classics including Zayy El Assal, Sa'at Sa'at, and Yana Yana across Rast, Nahawand, Bayati, and Ajam." },
+  { id: "assala", name: "Assala Nasri", ar: "أصالة نصري", region: "Levant", count: "20 Songs", file: "Assala_Nasri_Maqam_Keyboard.html", desc: "Syrian-Egyptian tarab and modern classics including Law Ta'rafou, Ya Majnoun, and Aktar in Bayati, Rast, and Nahawand." },
+  { id: "asmahan", name: "Asmahan", ar: "أسمهان", region: "Levant", count: "15 Songs", file: "Asmahan_Maqam_Keyboard.html", desc: "Operatic classical gems including Layali El Ouns Fi Vienna and Ya Toyour in Nahawand, Rast, and Ajam." },
+  { id: "warda", name: "Warda Al-Jazairia", ar: "وردة الجزائرية", region: "Egypt", count: "15 Songs", file: "Warda_Maqam_Keyboard.html", desc: "Baligh Hamdi and Abdelwahab concert classics including Fi Youm Wa Leila and Batwanes Beek." },
+  { id: "fayza_ahmed", name: "Fayza Ahmed", ar: "فايزة أحمد", region: "Egypt", count: "15 Songs", file: "Fayza_Ahmed_Maqam_Keyboard.html", desc: "Expressive classics including Sett El Habayeb and Ana Albi Leek Mayyal in Bayati, Rast, and Huzam." },
+  { id: "najat", name: "Najat Al Saghira", ar: "نجاة الصغيرة", region: "Egypt", count: "15 Songs", file: "Najat_Al_Saghira_Maqam_Keyboard.html", desc: "Poetic qasa'id and ballads including Eyoun El Alb and La Takzibi in Bayati, Kurd, and Nahawand." },
+  { id: "wadih", name: "Wadih El Safi", ar: "وديع الصافي", region: "Levant", count: "15 Songs", file: "Wadih_El_Safi_Maqam_Keyboard.html", desc: "Mountain ballads, mijana, and Lebanese anthems including El Leil Ya Leila in Bayati, Rast, and Saba." },
+  { id: "talal_maddah", name: "Talal Maddah", ar: "طلال مداح", region: "Gulf", count: "15 Songs", file: "Talal_Maddah_Maqam_Keyboard.html", desc: "Hijazi and Khaliji classics including Maqadir and Zaman Al-Samt in Hijaz, Bayati, and Rast." },
+  { id: "mohammed_abdu", name: "Mohammed Abdu", ar: "محمد عبده", region: "Gulf", count: "15 Songs", file: "Mohammed_Abdu_Maqam_Keyboard.html", desc: "Saudi and Gulf tarab epics including Al-Amaken and Leilat Khamis in Kurd, Rast, and Bayati." },
+  { id: "nathem", name: "Nathem Al-Ghazali", ar: "ناظم الغزالي", region: "Iraq", count: "15 Songs", file: "Nathem_Al_Ghazali_Maqam_Keyboard.html", desc: "Baghdadi maqamat and pestat including Fog El Nakhal and Tal'a Min Beit Abuha in Hijaz, Rast, and Saba." }
+];
+
+let activeRegion = "All";
+
+function getSavedFile(artist) {
+  return localStorage.getItem("maqam_file_" + artist.id) || artist.file;
+}
+
+function saveFile(id, val) {
+  localStorage.setItem("maqam_file_" + id, val.trim());
+  const link = document.getElementById("link_" + id);
+  if (link) link.href = val.trim();
+}
+
+function setRegion(region, btn) {
+  activeRegion = region;
+  document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderCards();
+}
+
+function renderCards() {
+  const q = document.getElementById("searchBox").value.toLowerCase();
+  const grid = document.getElementById("artistGrid");
+  grid.innerHTML = "";
+  ARTISTS.filter(a => (activeRegion === "All" || a.region === activeRegion) &&
+    (a.name.toLowerCase().includes(q) || a.ar.includes(q) || a.desc.toLowerCase().includes(q)))
+    .forEach(a => {
+      const currentFile = getSavedFile(a);
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <div>
+          <div class="card-top">
+            <h2>${a.name}</h2>
+            <span class="ar">${a.ar}</span>
+          </div>
+          <div class="meta-row">
+            <span class="tag">${a.count}</span>
+            <span class="tag region">${a.region}</span>
+          </div>
+          <p class="desc">${a.desc}</p>
+        </div>
+        <div>
+          <div class="file-row" title="Click to edit target filename if needed">
+            <span style="font-size:0.75rem; color:var(--muted);">File:</span>
+            <input type="text" value="${currentFile}" oninput="saveFile('${a.id}', this.value)">
+          </div>
+          <a id="link_${a.id}" class="launch-btn" href="${currentFile}" target="_blank">Open Keyboard Player →</a>
+        </div>`;
+      grid.appendChild(card);
+    });
+}
+
+renderCards();
+</script>
+</body>
+</html>
