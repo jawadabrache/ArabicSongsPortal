@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arabic Maqam Master Portal — 35 Artists & 885 Songs</title>
+<title>Arabic Maqam Master Portal — 36 Artists & 935 Songs</title>
 <style>
   :root {
     --bg: #0d1017;
@@ -339,10 +339,10 @@
 <header>
   <div class="ornament-line">✦ ❖ ✦</div>
   <h1>Arabic Maqam Interactive Keyboard Archive</h1>
-  <p class="subtitle">35 Master Vocalists & Composers • 885 Songs • 100% Self-Contained Offline Cover Art & Microtonal Studio</p>
+  <p class="subtitle">36 Master Vocalists & Composers • 935 Songs</p>
   <div class="stats-ribbon">
-    <div class="stat-pill">🎙️ <strong>35</strong> Master Artists</div>
-    <div class="stat-pill">🎼 <strong>885</strong> Curated Songs</div>
+    <div class="stat-pill">🎙️ <strong>36</strong> Master Artists</div>
+    <div class="stat-pill">🎼 <strong>935</strong> Curated Songs</div>
     <div class="stat-pill">🌍 <strong>5</strong> Musical Traditions</div>
     <div class="stat-pill" id="lastOpenedPill" style="display:none;">🕒 Last Opened: <strong id="lastOpenedName">—</strong></div>
   </div>
@@ -350,10 +350,10 @@
 
 <div class="toolbar">
   <div class="filter-tabs" id="regionTabs">
-    <button class="tab-btn active" data-region="ALL">All Artists (35)</button>
+    <button class="tab-btn active" data-region="ALL">All Artists (36)</button>
     <button class="tab-btn" data-region="Maghreb">🇲🇦🇹🇳🇩🇿 Maghreb (12)</button>
     <button class="tab-btn" data-region="Levant">🇱🇧🇸🇾 Levant (11)</button>
-    <button class="tab-btn" data-region="Egypt">🇪🇬 Egypt (8)</button>
+    <button class="tab-btn" data-region="Egypt">🇪🇬 Egypt (9)</button>
     <button class="tab-btn" data-region="Gulf">🇸🇦 Gulf (2)</button>
     <button class="tab-btn" data-region="Iraq">🇮🇶 Iraq (2)</button>
     <button class="tab-btn" data-region="FAV">★ Favorites (<span id="favCount">0</span>)</button>
@@ -899,6 +899,21 @@ const ARTISTS = [
       "#0c2136",
       "#38bdf8"
     ]
+  },
+  {
+    "id": 36,
+    "name": "Hany Shaker",
+    "ar": "هاني شاكر",
+    "region": "Egypt",
+    "songs": 50,
+    "file": "Hany_Shaker_Maqam_Keyboard.html",
+    "years": "b. 1952",
+    "title": "Amir Al-Ghina Al-Arabi",
+    "motif": "violin",
+    "palette": [
+      "#1b2a4a",
+      "#e2b857"
+    ]
   }
 ];
 
@@ -915,7 +930,6 @@ function buildEmbeddedAlbumCover(artist) {
 
   let motifArt = "";
   if (motif === "zellige") {
-    // Moroccan 8-pointed Zellige & Archway geometry
     motifArt = `
       <g transform="translate(200, 96)" stroke="${c2}" fill="none">
         <path d="M-75,65 L-75,-15 Q-75,-68 0,-78 Q75,-68 75,-15 L75,65" stroke-opacity="0.32" stroke-width="1.6"/>
@@ -924,7 +938,6 @@ function buildEmbeddedAlbumCover(artist) {
         <rect x="-34" y="-34" width="68" height="68" rx="2" transform="rotate(22.5)" stroke-opacity="0.2" stroke-width="1"/>
       </g>`;
   } else if (motif === "oud") {
-    // Classical Oud silhouette & rosette sound-hole
     motifArt = `
       <g transform="translate(200, 96)" stroke="${c2}" fill="none">
         <ellipse cx="0" cy="14" rx="44" ry="54" stroke-opacity="0.32" stroke-width="1.6"/>
@@ -934,7 +947,6 @@ function buildEmbeddedAlbumCover(artist) {
         <line x1="-18" y1="36" x2="18" y2="36" stroke-opacity="0.45" stroke-width="2"/>
       </g>`;
   } else if (motif === "qanun") {
-    // Trapezoidal Qanun zither & shimmering strings
     motifArt = `
       <g transform="translate(200, 96)" stroke="${c2}" fill="none">
         <polygon points="-68,42 68,42 42,-44 -68,-44" stroke-opacity="0.32" stroke-width="1.6"/>
@@ -944,7 +956,6 @@ function buildEmbeddedAlbumCover(artist) {
         <line x1="-60" y1="22" x2="62" y2="22" stroke-opacity="0.24" stroke-width="1"/>
       </g>`;
   } else if (motif === "nay") {
-    // Diagonal Bamboo Nay flute & breath rings
     motifArt = `
       <g transform="translate(200, 96)" stroke="${c2}" fill="none">
         <circle cx="0" cy="0" r="56" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="5 4"/>
@@ -955,14 +966,12 @@ function buildEmbeddedAlbumCover(artist) {
         <circle cx="24" cy="-21" r="2.5" fill="${c2}" fill-opacity="0.6"/>
       </g>`;
   } else if (motif === "violin") {
-    // Bowed Kamanjah / Violin curves & f-holes
     motifArt = `
       <g transform="translate(200, 96)" stroke="${c2}" fill="none">
         <path d="M-26,-34 C-42,-34 -42,-8 -24,0 C-46,10 -46,46 -22,46 L22,46 C46,46 46,10 24,0 C42,-8 42,-34 26,-34 Z" stroke-opacity="0.32" stroke-width="1.6"/>
         <line x1="0" y1="-65" x2="0" y2="56" stroke-opacity="0.35" stroke-width="2"/>
       </g>`;
   } else {
-    // Celestial 12-ray Tarab Starburst
     motifArt = `
       <g transform="translate(200, 96)" stroke="${c2}" fill="none">
         <circle cx="0" cy="0" r="64" stroke-opacity="0.22" stroke-width="1.2"/>
