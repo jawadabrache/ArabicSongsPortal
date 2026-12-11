@@ -3,173 +3,1148 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arabic Maqam Keyboard — Master Portal (35 Artists)</title>
+<title>Arabic Maqam Master Portal — 35 Artists & 885 Songs</title>
 <style>
   :root {
-    --bg: #0f1117;
-    --panel: #181b24;
-    --card-hover: #212634;
-    --border: #2a2f3d;
+    --bg: #0d1017;
+    --surface: #161a24;
+    --border: #2a3142;
     --gold: #d4af37;
     --gold-light: #f3d576;
-    --text: #e6e8f0;
-    --muted: #8b92a5;
-    --quarter: #10b981;
+    --text: #eef1f8;
+    --muted: #8e97ad;
+    --emerald: #10b981;
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-  body { background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
-  header { background: var(--panel); border-bottom: 1px solid var(--border); padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
-  .brand h1 { font-size: 1.55rem; color: var(--gold); letter-spacing: 0.4px; }
-  .brand p { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
-  .stats { display: flex; gap: 16px; }
-  .stat-box { background: #12151e; border: 1px solid var(--border); padding: 10px 16px; border-radius: 8px; text-align: center; }
-  .stat-box strong { display: block; font-size: 1.2rem; color: var(--gold-light); }
-  .stat-box span { font-size: 0.78rem; color: var(--muted); }
-  .toolbar { max-width: 1240px; width: 100%; margin: 24px auto 0; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
-  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-  .filter-btn { background: var(--panel); color: var(--text); border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; cursor: pointer; font-size: 0.88rem; transition: 0.15s; }
-  .filter-btn:hover, .filter-btn.active { background: var(--gold); color: #000; font-weight: 600; border-color: var(--gold); }
-  .search-input { background: var(--panel); color: var(--text); border: 1px solid var(--border); padding: 9px 14px; border-radius: 8px; width: 280px; font-size: 0.9rem; }
-  .grid { max-width: 1240px; width: 100%; margin: 20px auto 40px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; }
-  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.18s; }
-  .card:hover { border-color: var(--gold); background: var(--card-hover); transform: translateY(-2px); }
-  .card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
-  .card-top h2 { font-size: 1.18rem; color: var(--gold-light); }
-  .card-top .ar { font-size: 1.2rem; color: var(--gold); font-weight: 600; }
-  .meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-  .tag { font-size: 0.76rem; padding: 3px 9px; border-radius: 4px; background: rgba(212, 175, 55, 0.14); color: var(--gold-light); }
-  .tag.region { background: rgba(16, 185, 129, 0.14); color: #6ee7b7; }
-  .desc { font-size: 0.88rem; color: var(--muted); line-height: 1.45; margin-bottom: 16px; }
-  .file-row { background: #10131a; border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .file-row input { background: transparent; border: none; color: #94a3b8; font-family: monospace; font-size: 0.8rem; width: 100%; outline: none; }
-  .launch-btn { display: block; text-align: center; background: var(--gold); color: #000; text-decoration: none; font-weight: 600; padding: 10px; border-radius: 8px; font-size: 0.92rem; transition: 0.15s; }
-  .launch-btn:hover { background: var(--gold-light); }
-  footer { margin-top: auto; text-align: center; padding: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: radial-gradient(circle at top center, #181e2c 0%, var(--bg) 65%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 60px;
+  }
+
+  header {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.14) 0%, rgba(16, 20, 30, 0.96) 65%);
+    border-bottom: 1px solid var(--border);
+    padding: 36px 24px 28px;
+    text-align: center;
+  }
+
+  .ornament-line {
+    color: var(--gold);
+    letter-spacing: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    opacity: 0.85;
+  }
+
+  header h1 {
+    font-size: clamp(1.7rem, 3.2vw, 2.45rem);
+    font-weight: 800;
+    background: linear-gradient(90deg, #ffffff, var(--gold-light), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+  }
+
+  header .subtitle {
+    color: var(--muted);
+    font-size: 0.98rem;
+    max-width: 740px;
+    margin: 0 auto 22px;
+  }
+
+  .stats-ribbon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .stat-pill {
+    background: rgba(22, 26, 36, 0.88);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 7px 16px;
+    font-size: 0.84rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .stat-pill strong {
+    color: var(--gold-light);
+    font-size: 0.95rem;
+  }
+
+  .toolbar {
+    max-width: 1360px;
+    margin: 24px auto 18px;
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tab-btn {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+
+  .tab-btn:hover {
+    border-color: var(--gold);
+    color: var(--text);
+  }
+
+  .tab-btn.active {
+    background: var(--gold);
+    color: #0b0e14;
+    border-color: var(--gold);
+  }
+
+  .right-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .search-input {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    min-width: 245px;
+    outline: none;
+  }
+
+  .search-input:focus { border-color: var(--gold); }
+
+  .sort-select, .action-chip {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+
+  .action-chip:hover {
+    border-color: var(--gold);
+    color: var(--gold-light);
+  }
+
+  .grid {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  }
+
+  /* Built-in Self-Contained Album Cover Art */
+  .cover-box {
+    height: 195px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .cover-art-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.35s ease;
+  }
+
+  .card:hover .cover-art-svg {
+    transform: scale(1.04);
+  }
+
+  .region-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(13, 16, 23, 0.82);
+    backdrop-filter: blur(4px);
+    color: var(--gold-light);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    z-index: 2;
+  }
+
+  .fav-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(13, 16, 23, 0.82);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2;
+  }
+
+  .fav-btn.is-fav {
+    color: #fbbf24;
+    border-color: #fbbf24;
+    background: rgba(251, 191, 36, 0.15);
+  }
+
+  .cover-caption {
+    position: absolute;
+    bottom: 10px;
+    left: 14px;
+    right: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .honorific {
+    font-size: 0.74rem;
+    font-style: italic;
+    color: #e2e8f0;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.85);
+  }
+
+  .song-count-pill {
+    background: rgba(16, 185, 129, 0.22);
+    border: 1px solid rgba(16, 185, 129, 0.5);
+    color: #6ee7b7;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+
+  .card-body {
+    padding: 15px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+
+  .name-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .artist-en { font-size: 1.08rem; font-weight: 700; color: var(--text); }
+  .artist-ar { font-size: 1.05rem; font-weight: 700; color: var(--gold-light); direction: rtl; }
+
+  .meta-sub {
+    font-size: 0.78rem;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 8px;
+    padding-top: 6px;
+  }
+
+  .launch-btn {
+    flex: 1;
+    background: linear-gradient(135deg, var(--gold) 0%, #b89024 100%);
+    color: #0b0e14;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.86rem;
+    padding: 9px 12px;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .launch-btn:hover { opacity: 0.92; }
+
+  .edit-btn {
+    background: #232836;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+  }
+
+  .edit-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold-light);
+  }
 </style>
 </head>
 <body>
+
 <header>
-  <div class="brand">
-    <h1>Arabic Maqam Quarter-Tone Keyboard — Master Portal</h1>
-    <p>Unified offline launcher for all 35 interactive artist repertoire players</p>
-  </div>
-  <div class="stats">
-    <div class="stat-box"><strong>35</strong><span>Artists</span></div>
-    <div class="stat-box"><strong>885</strong><span>Total Songs</span></div>
-    <div class="stat-box"><strong>24-TET</strong><span>Quarter-Tone Engine</span></div>
+  <div class="ornament-line">✦ ❖ ✦</div>
+  <h1>Arabic Maqam Interactive Keyboard Archive</h1>
+  <p class="subtitle">35 Master Vocalists & Composers • 885 Songs • 100% Self-Contained Offline Cover Art & Microtonal Studio</p>
+  <div class="stats-ribbon">
+    <div class="stat-pill">🎙️ <strong>35</strong> Master Artists</div>
+    <div class="stat-pill">🎼 <strong>885</strong> Curated Songs</div>
+    <div class="stat-pill">🌍 <strong>5</strong> Musical Traditions</div>
+    <div class="stat-pill" id="lastOpenedPill" style="display:none;">🕒 Last Opened: <strong id="lastOpenedName">—</strong></div>
   </div>
 </header>
 
 <div class="toolbar">
-  <div class="filters" id="filterBar">
-    <button class="filter-btn active" onclick="setRegion('All', this)">All Regions (35)</button>
-    <button class="filter-btn" onclick="setRegion('Maghreb', this)">Maghreb (12)</button>
-    <button class="filter-btn" onclick="setRegion('Egypt', this)">Egypt (10)</button>
-    <button class="filter-btn" onclick="setRegion('Levant', this)">Levant (9)</button>
-    <button class="filter-btn" onclick="setRegion('Gulf', this)">Gulf (2)</button>
-    <button class="filter-btn" onclick="setRegion('Iraq', this)">Iraq (2)</button>
+  <div class="filter-tabs" id="regionTabs">
+    <button class="tab-btn active" data-region="ALL">All Artists (35)</button>
+    <button class="tab-btn" data-region="Maghreb">🇲🇦🇹🇳🇩🇿 Maghreb (12)</button>
+    <button class="tab-btn" data-region="Levant">🇱🇧🇸🇾 Levant (11)</button>
+    <button class="tab-btn" data-region="Egypt">🇪🇬 Egypt (8)</button>
+    <button class="tab-btn" data-region="Gulf">🇸🇦 Gulf (2)</button>
+    <button class="tab-btn" data-region="Iraq">🇮🇶 Iraq (2)</button>
+    <button class="tab-btn" data-region="FAV">★ Favorites (<span id="favCount">0</span>)</button>
   </div>
-  <input type="text" class="search-input" id="searchBox" placeholder="Filter by artist name or repertoire..." oninput="renderCards()">
+
+  <div class="right-tools">
+    <input type="text" id="searchInput" class="search-input" placeholder="Search artist in English or العربية...">
+    <select id="sortSelect" class="sort-select">
+      <option value="default">Sort: Curated Order</option>
+      <option value="songs_desc">Sort: Most Songs (50 → 15)</option>
+      <option value="alpha">Sort: Alphabetical (A → Z)</option>
+      <option value="region">Sort: By Region</option>
+    </select>
+    <button class="action-chip" id="randomArtistBtn">🎲 Random Artist</button>
+  </div>
 </div>
 
-<div class="grid" id="artistGrid"></div>
-
-<footer>
-  Place this HTML file in the same folder as your individual artist HTML files. Click any filename field to customize if needed.
-</footer>
+<main class="grid" id="artistGrid"></main>
 
 <script>
 const ARTISTS = [
-  { id: "umm_kulthum", name: "Umm Kulthum", ar: "أم كلثوم", region: "Egypt", count: "50 Songs", file: "Umm_Kulthum_Maqam_Keyboard.html", desc: "Golden-era Egyptian tarab epics across Rast, Bayati, Nahawand, Huzam, Saba, and Hijaz Kar." },
-  { id: "fairuz", name: "Fairuz", ar: "فيروز", region: "Levant", count: "50 Songs", file: "Fairuz_Maqam_Keyboard.html", desc: "Rahbani Brothers, Ziad Rahbani, and Philemon Wehbe classics spanning Nahawand, Kurd, Bayati, and Rast." },
-  { id: "farid", name: "Farid Al Atrash", ar: "فريد الأطرش", region: "Egypt", count: "50 Songs", file: "Farid_Al_Atrash_Maqam_Keyboard.html", desc: "King of the Oud cinema suites, tangos, and instrumental taqasim in Nahawand, Rast, Hijaz Kar, and Bayati." },
-  { id: "abdelwahab", name: "Mohammed Abdelwahab", ar: "محمد عبد الوهاب", region: "Egypt", count: "50 Songs", file: "Mohammed_Abdelwahab_Maqam_Keyboard.html", desc: "Symphonic qasa'id, romantic cinema classics, and solo oud pieces across Rast, Nahawand, and Saba." },
-  { id: "abdelhalim", name: "Abdelhalim Hafez", ar: "عبد الحليم حافظ", region: "Egypt", count: "50 Songs", file: "Abdelhalim_Hafez_Maqam_Keyboard.html", desc: "Baligh Hamdi, El Mougi, and Kamal Al Taweel concert epics in Bayati, Nahawand, Rast, and Kurd." },
-  { id: "sabah_fakhri", name: "Sabah Fakhri", ar: "صباح فخري", region: "Levant", count: "40 Songs", file: "Sabah_Fakhri_Maqam_Keyboard.html", desc: "Aleppine muwashshahat, qudud, and classical waslat in Hijaz, Rast, Bayati, and Sikah." },
-  { id: "belkhayat", name: "Abdelhadi Belkhayat", ar: "عبد الهادي بلخياط", region: "Maghreb", count: "30 Songs", file: "Abdelhadi_Belkhayat_Maqam_Keyboard.html", desc: "Moroccan orchestral tarab masterpieces composed by Abdessalam Amer, Sekkat, and Belkhayat." },
-  { id: "doukkali", name: "Abdelwahab Doukkali", ar: "عبد الوهاب الدكالي", region: "Maghreb", count: "30 Songs", file: "Abdelwahab_Doukkali_Maqam_Keyboard.html", desc: "Pan-Arab Moroccan classics and qasa'id spanning Nahawand, Bayati, Rast, and Kurd." },
-  { id: "el_hayani", name: "Mohammed El Hayani", ar: "محمد الحياني", region: "Maghreb", count: "25 Songs", file: "Mohammed_El_Hayani_Maqam_Keyboard.html", desc: "Velvety Moroccan tenor classics including Rahila and Bard W Skhoun across Nahawand and Bayati." },
-  { id: "naima_samih", name: "Naima Samih", ar: "نعيمة سميح", region: "Maghreb", count: "25 Songs", file: "Naima_Samih_Maqam_Keyboard.html", desc: "Soulful Moroccan tarab ballads including Jrit W Jarit and Ya Kassi in Bayati, Saba, and Rast." },
-  { id: "amr_diab", name: "Amr Diab", ar: "عمرو دياب", region: "Egypt", count: "20 Songs", file: "Amr_Diab_Maqam_Keyboard.html", desc: "Mediterranean-Arabic classics including Tamally Ma'ak, Nour El-Ain, Amarain, We Yloumouni, and Wayah in Nahawand, Kurd, Hijaz, and Rast." },
-  { id: "sayed_darwish", name: "Sayed Darwish", ar: "سيد درويش", region: "Egypt", count: "20 Songs", file: "Sayed_Darwish_Maqam_Keyboard.html", desc: "Father of modern Egyptian music featuring Zourouni Kol Sana Marra, El-Helwa Di, Ana Haweit, Salma Ya Salama, and Biladi in Ajam, Bayati, Kurd, and Hijaz." },
-  { id: "ahmed_adaweya", name: "Ahmed Adaweya", ar: "أحمد عدوية", region: "Egypt", count: "20 Songs", file: "Ahmed_Adaweya_Maqam_Keyboard.html", desc: "Pioneer of Egyptian shaabi-tarab including Bint El Sultan, Zahma Ya Donia Zahma, Salametha Umm Hassan, and Sabah El-Sabah in Bayati, Rast, and Nahawand." },
-  { id: "ahmed_bidaoui", name: "Ahmed El Bidaoui", ar: "أحمد البيضاوي", region: "Maghreb", count: "20 Songs", file: "Ahmed_El_Bidaoui_Maqam_Keyboard.html", desc: "Dean of Moroccan classical song featuring Habibi Ta'ala, Ya Sahib Al-Sawla, Qol Liman Sadda Wa Khane, and Ya Ghazalan in Rast, Bayati, and Nahawand." },
-  { id: "fathallah_lamghari", name: "Fathallah Lamghari", ar: "فتح الله المغاري", region: "Maghreb", count: "20 Songs", file: "Fathallah_Lamghari_Maqam_Keyboard.html", desc: "Fez singer-composer-poet classics including Wallah Ma Nta Ma'ana, Rijal Allah, Allah Ala Raha, and Kass El Bellar in Bayati, Rast, and Nahawand." },
-  { id: "brahim_alami", name: "Brahim El Alami", ar: "إبراهيم العلمي", region: "Maghreb", count: "20 Songs", file: "Brahim_El_Alami_Maqam_Keyboard.html", desc: "Moroccan golden-age singer-composer classics including Hada Chhal, Allah Yessameh, Yalli Sourtek Bin Ainiya, and Mahla Ifrane in Bayati, Rast, and Ajam." },
-  { id: "maati_belkacem", name: "Maati Belkacem (Benkacem)", ar: "المعطي بنقاسم", region: "Maghreb", count: "20 Songs", file: "Maati_Belkacem_Maqam_Keyboard.html", desc: "Salé pioneer classics including Alach Ya Ghzali, Ya Bent Lemdina, Kan Qalbi Khali, and Ayam El Rabi' in Bayati, Rast, and Nahawand." },
-  { id: "ismail_ahmed", name: "Ismail Ahmed", ar: "إسماعيل أحمد", region: "Maghreb", count: "20 Songs", file: "Ismail_Ahmed_Maqam_Keyboard.html", desc: "Moroccan golden-era classics including Soult Alik El Oud W El Nay and Habibi Lamma Aad in Bayati, Rast, and Nahawand." },
-  { id: "aziza_jalal", name: "Aziza Jalal", ar: "عزيزة جلال", region: "Maghreb", count: "20 Songs", file: "Aziza_Jalal_Maqam_Keyboard.html", desc: "Iconic live concert tours de force including Mistanyak and Howa El Hob Le'ba in Nahawand and Bayati." },
-  { id: "saber", name: "Saber Rebai", ar: "صابر الرباعي", region: "Maghreb", count: "20 Songs", file: "Saber_Rebai_Maqam_Keyboard.html", desc: "Tunisian and pan-Arab hits including Sidi Mansour, Atahadda Al-Alam, and Barsha Barsha in Bayati, Nahawand, and Rast." },
-  { id: "thekra", name: "Thekra (Dhikra)", ar: "ذكرى", region: "Maghreb", count: "20 Songs", file: "Thekra_Dhikra_Maqam_Keyboard.html", desc: "Tunisian-Egyptian tarab masterpieces including Wahyati Andak, Al-Asami, and Yawm Aleik Wa Yawm Ma'ak in Nahawand, Bayati, and Rast." },
-  { id: "kazem", name: "Kazem Al Saher", ar: "كاظم الساهر", region: "Iraq", count: "20 Songs", file: "Kazem_Al_Saher_Maqam_Keyboard.html", desc: "Nizar Qabbani qasa'id and Iraqi classics including Ana Wa Laila and Zidini Ishqan in Nahawand, Kurd, and Bayati." },
-  { id: "majida", name: "Majida El Roumi", ar: "ماجدة الرومي", region: "Levant", count: "20 Songs", file: "Majida_El_Roumi_Maqam_Keyboard.html", desc: "Operatic Lebanese classics and Nizar Qabbani qasa'id including Kalimat and Beirut Set El Donia in Nahawand, Kurd, and Bayati." },
-  { id: "melhem", name: "Melhem Barakat", ar: "ملحم بركات", region: "Levant", count: "20 Songs", file: "Melhem_Barakat_Maqam_Keyboard.html", desc: "Lebanese tarab-pop classics including Ala Babi Waqef Qamarein and Abouha Radi in Bayati, Rast, and Nahawand." },
-  { id: "george", name: "George Wassouf", ar: "جورج وسوف", region: "Levant", count: "20 Songs", file: "George_Wassouf_Maqam_Keyboard.html", desc: "Sultan El-Tarab classics including El-Hawa Sultan and Kalam El Nas across Bayati, Nahawand, Rast, and Kurd." },
-  { id: "sabah", name: "Sabah", ar: "صباح", region: "Levant", count: "20 Songs", file: "Sabah_Maqam_Keyboard.html", desc: "Shahroura classics including Zayy El Assal, Sa'at Sa'at, and Yana Yana across Rast, Nahawand, Bayati, and Ajam." },
-  { id: "assala", name: "Assala Nasri", ar: "أصالة نصري", region: "Levant", count: "20 Songs", file: "Assala_Nasri_Maqam_Keyboard.html", desc: "Syrian-Egyptian tarab and modern classics including Law Ta'rafou, Ya Majnoun, and Aktar in Bayati, Rast, and Nahawand." },
-  { id: "asmahan", name: "Asmahan", ar: "أسمهان", region: "Levant", count: "15 Songs", file: "Asmahan_Maqam_Keyboard.html", desc: "Operatic classical gems including Layali El Ouns Fi Vienna and Ya Toyour in Nahawand, Rast, and Ajam." },
-  { id: "warda", name: "Warda Al-Jazairia", ar: "وردة الجزائرية", region: "Egypt", count: "15 Songs", file: "Warda_Maqam_Keyboard.html", desc: "Baligh Hamdi and Abdelwahab concert classics including Fi Youm Wa Leila and Batwanes Beek." },
-  { id: "fayza_ahmed", name: "Fayza Ahmed", ar: "فايزة أحمد", region: "Egypt", count: "15 Songs", file: "Fayza_Ahmed_Maqam_Keyboard.html", desc: "Expressive classics including Sett El Habayeb and Ana Albi Leek Mayyal in Bayati, Rast, and Huzam." },
-  { id: "najat", name: "Najat Al Saghira", ar: "نجاة الصغيرة", region: "Egypt", count: "15 Songs", file: "Najat_Al_Saghira_Maqam_Keyboard.html", desc: "Poetic qasa'id and ballads including Eyoun El Alb and La Takzibi in Bayati, Kurd, and Nahawand." },
-  { id: "wadih", name: "Wadih El Safi", ar: "وديع الصافي", region: "Levant", count: "15 Songs", file: "Wadih_El_Safi_Maqam_Keyboard.html", desc: "Mountain ballads, mijana, and Lebanese anthems including El Leil Ya Leila in Bayati, Rast, and Saba." },
-  { id: "talal_maddah", name: "Talal Maddah", ar: "طلال مداح", region: "Gulf", count: "15 Songs", file: "Talal_Maddah_Maqam_Keyboard.html", desc: "Hijazi and Khaliji classics including Maqadir and Zaman Al-Samt in Hijaz, Bayati, and Rast." },
-  { id: "mohammed_abdu", name: "Mohammed Abdu", ar: "محمد عبده", region: "Gulf", count: "15 Songs", file: "Mohammed_Abdu_Maqam_Keyboard.html", desc: "Saudi and Gulf tarab epics including Al-Amaken and Leilat Khamis in Kurd, Rast, and Bayati." },
-  { id: "nathem", name: "Nathem Al-Ghazali", ar: "ناظم الغزالي", region: "Iraq", count: "15 Songs", file: "Nathem_Al_Ghazali_Maqam_Keyboard.html", desc: "Baghdadi maqamat and pestat including Fog El Nakhal and Tal'a Min Beit Abuha in Hijaz, Rast, and Saba." }
+  {
+    "id": 1,
+    "name": "Umm Kulthum",
+    "ar": "أم كلثوم",
+    "region": "Egypt",
+    "songs": 50,
+    "file": "Umm_Kulthum_Maqam_Keyboard.html",
+    "years": "1898–1975",
+    "title": "Kawkab Al-Sharq",
+    "motif": "oud",
+    "palette": [
+      "#4a1216",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Fairuz",
+    "ar": "فيروز",
+    "region": "Levant",
+    "songs": 50,
+    "file": "Fairuz_Maqam_Keyboard.html",
+    "years": "b. 1934",
+    "title": "Safiratuna Ila Al-Nujum",
+    "motif": "nay",
+    "palette": [
+      "#16324f",
+      "#6ee7b7"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Farid Al Atrash",
+    "ar": "فريد الأطرش",
+    "region": "Levant",
+    "songs": 50,
+    "file": "Farid_Al_Atrash_Maqam_Keyboard.html",
+    "years": "1910–1974",
+    "title": "Malik Al-Oud",
+    "motif": "oud",
+    "palette": [
+      "#3d2110",
+      "#f59e0b"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Mohammed Abdelwahab",
+    "ar": "محمد عبد الوهاب",
+    "region": "Egypt",
+    "songs": 50,
+    "file": "Mohammed_Abdelwahab_Maqam_Keyboard.html",
+    "years": "1902–1991",
+    "title": "Mousiqar Al-Ajyal",
+    "motif": "oud",
+    "palette": [
+      "#27193d",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Abdelhalim Hafez",
+    "ar": "عبد الحليم حافظ",
+    "region": "Egypt",
+    "songs": 50,
+    "file": "Abdelhalim_Hafez_Maqam_Keyboard.html",
+    "years": "1929–1977",
+    "title": "Al-Andalib Al-Asmar",
+    "motif": "violin",
+    "palette": [
+      "#162f42",
+      "#93c5fd"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sabah Fakhri",
+    "ar": "صباح فخري",
+    "region": "Levant",
+    "songs": 40,
+    "file": "Sabah_Fakhri_Maqam_Keyboard.html",
+    "years": "1933–2021",
+    "title": "Qal'at Al-Qudud",
+    "motif": "qanun",
+    "palette": [
+      "#4a1928",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Abdelhadi Belkhayat",
+    "ar": "عبد الهادي بلخياط",
+    "region": "Maghreb",
+    "songs": 30,
+    "file": "Abdelhadi_Belkhayat_Maqam_Keyboard.html",
+    "years": "b. 1940",
+    "title": "Amid Al-Oughniya Al-Maghribiya",
+    "motif": "zellige",
+    "palette": [
+      "#0b3d2e",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Abdelwahab Doukkali",
+    "ar": "عبد الوهاب الدكالي",
+    "region": "Maghreb",
+    "songs": 30,
+    "file": "Abdelwahab_Doukkali_Maqam_Keyboard.html",
+    "years": "b. 1941",
+    "title": "Mousiqar Al-Maghrib",
+    "motif": "oud",
+    "palette": [
+      "#571818",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Mohammed El Hayani",
+    "ar": "محمد الحياني",
+    "region": "Maghreb",
+    "songs": 25,
+    "file": "Mohammed_El_Hayani_Maqam_Keyboard.html",
+    "years": "1945–1996",
+    "title": "Andalib Al-Maghrib",
+    "motif": "zellige",
+    "palette": [
+      "#182f4d",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Naima Samih",
+    "ar": "نعيمة سميح",
+    "region": "Maghreb",
+    "songs": 25,
+    "file": "Naima_Samih_Maqam_Keyboard.html",
+    "years": "b. 1953",
+    "title": "Sayidat Al-Tarab Al-Maghribi",
+    "motif": "zellige",
+    "palette": [
+      "#3d1533",
+      "#f9a8d4"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Aziza Jalal",
+    "ar": "عزيزة جلال",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Aziza_Jalal_Maqam_Keyboard.html",
+    "years": "b. 1958",
+    "title": "Sawt Al-Asala",
+    "motif": "zellige",
+    "palette": [
+      "#252266",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Asmahan",
+    "ar": "أسمهان",
+    "region": "Levant",
+    "songs": 15,
+    "file": "Asmahan_Maqam_Keyboard.html",
+    "years": "1912–1944",
+    "title": "Amirat Al-Tarab",
+    "motif": "star",
+    "palette": [
+      "#31183d",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Warda Al-Jazairia",
+    "ar": "وردة الجزائرية",
+    "region": "Maghreb",
+    "songs": 15,
+    "file": "Warda_Maqam_Keyboard.html",
+    "years": "1939–2012",
+    "title": "Amirat Al-Tarab Al-Arabi",
+    "motif": "star",
+    "palette": [
+      "#591524",
+      "#fbbf24"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Fayza Ahmed",
+    "ar": "فايزة أحمد",
+    "region": "Levant",
+    "songs": 15,
+    "file": "Fayza_Ahmed_Maqam_Keyboard.html",
+    "years": "1934–1983",
+    "title": "Karawan Al-Sharq",
+    "motif": "star",
+    "palette": [
+      "#382012",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Najat Al Saghira",
+    "ar": "نجاة الصغيرة",
+    "region": "Egypt",
+    "songs": 15,
+    "file": "Najat_Al_Saghira_Maqam_Keyboard.html",
+    "years": "b. 1938",
+    "title": "Qitharat Al-Sharq",
+    "motif": "qanun",
+    "palette": [
+      "#182f4d",
+      "#93c5fd"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Wadih El Safi",
+    "ar": "وديع الصافي",
+    "region": "Levant",
+    "songs": 15,
+    "file": "Wadih_El_Safi_Maqam_Keyboard.html",
+    "years": "1921–2013",
+    "title": "Sawt Lubnan",
+    "motif": "oud",
+    "palette": [
+      "#104022",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Talal Maddah",
+    "ar": "طلال مداح",
+    "region": "Gulf",
+    "songs": 15,
+    "file": "Talal_Maddah_Maqam_Keyboard.html",
+    "years": "1940–2000",
+    "title": "Sawt Al-Ard",
+    "motif": "oud",
+    "palette": [
+      "#3d2b18",
+      "#fbbf24"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Mohammed Abdu",
+    "ar": "محمد عبده",
+    "region": "Gulf",
+    "songs": 15,
+    "file": "Mohammed_Abdu_Maqam_Keyboard.html",
+    "years": "b. 1949",
+    "title": "Fannan Al-Arab",
+    "motif": "oud",
+    "palette": [
+      "#103831",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Nathem Al-Ghazali",
+    "ar": "ناظم الغزالي",
+    "region": "Iraq",
+    "songs": 15,
+    "file": "Nathem_Al_Ghazali_Maqam_Keyboard.html",
+    "years": "1921–1963",
+    "title": "Safir Al-Maqam Al-Iraqi",
+    "motif": "qanun",
+    "palette": [
+      "#2e2323",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Kazem Al Saher",
+    "ar": "كاظم الساهر",
+    "region": "Iraq",
+    "songs": 20,
+    "file": "Kazem_Al_Saher_Maqam_Keyboard.html",
+    "years": "b. 1957",
+    "title": "Qaysar Al-Oughniya",
+    "motif": "qanun",
+    "palette": [
+      "#182230",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Majida El Roumi",
+    "ar": "ماجدة الرومي",
+    "region": "Levant",
+    "songs": 20,
+    "file": "Majida_El_Roumi_Maqam_Keyboard.html",
+    "years": "b. 1956",
+    "title": "Malikat Al-Qasida",
+    "motif": "violin",
+    "palette": [
+      "#30162b",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Melhem Barakat",
+    "ar": "ملحم بركات",
+    "region": "Levant",
+    "songs": 20,
+    "file": "Melhem_Barakat_Maqam_Keyboard.html",
+    "years": "1945–2016",
+    "title": "Mousiqar Lubnan",
+    "motif": "oud",
+    "palette": [
+      "#3d1616",
+      "#fbbf24"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "George Wassouf",
+    "ar": "جورج وسوف",
+    "region": "Levant",
+    "songs": 20,
+    "file": "George_Wassouf_Maqam_Keyboard.html",
+    "years": "b. 1961",
+    "title": "Sultan Al-Tarab",
+    "motif": "star",
+    "palette": [
+      "#23172e",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Sabah",
+    "ar": "صباح",
+    "region": "Levant",
+    "songs": 20,
+    "file": "Sabah_Maqam_Keyboard.html",
+    "years": "1927–2014",
+    "title": "Al-Shahroura",
+    "motif": "star",
+    "palette": [
+      "#47163d",
+      "#fde047"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Assala Nasri",
+    "ar": "أصالة نصري",
+    "region": "Levant",
+    "songs": 20,
+    "file": "Assala_Nasri_Maqam_Keyboard.html",
+    "years": "b. 1969",
+    "title": "Taq Al-Tarab",
+    "motif": "star",
+    "palette": [
+      "#3d161c",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Saber Rebai",
+    "ar": "صابر الرباعي",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Saber_Rebai_Maqam_Keyboard.html",
+    "years": "b. 1967",
+    "title": "Amir Al-Tarab Al-Arabi",
+    "motif": "violin",
+    "palette": [
+      "#182f4d",
+      "#fbbf24"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Thekra (Dhikra)",
+    "ar": "ذكرى",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Thekra_Dhikra_Maqam_Keyboard.html",
+    "years": "1966–2003",
+    "title": "Sawt Al-Qarar",
+    "motif": "star",
+    "palette": [
+      "#30163b",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Ismail Ahmed",
+    "ar": "إسماعيل أحمد",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Ismail_Ahmed_Maqam_Keyboard.html",
+    "years": "1932–1986",
+    "title": "Ra'id Al-Oughniya Al-Maghribiya",
+    "motif": "zellige",
+    "palette": [
+      "#0f3d39",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Maati Belkacem",
+    "ar": "المعطي بلقاسم",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Maati_Belkacem_Maqam_Keyboard.html",
+    "years": "1928–1993",
+    "title": "Safir Al-Oughniya Al-Asriya",
+    "motif": "zellige",
+    "palette": [
+      "#4a2211",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Brahim El Alami",
+    "ar": "إبراهيم العلمي",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Brahim_El_Alami_Maqam_Keyboard.html",
+    "years": "1930–2002",
+    "title": "Mousiqar Al-Rihla",
+    "motif": "zellige",
+    "palette": [
+      "#182f4d",
+      "#6ee7b7"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Fathallah Lamghari",
+    "ar": "فتح الله المغاري",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Fathallah_Lamghari_Maqam_Keyboard.html",
+    "years": "1940–2022",
+    "title": "Sha'ir Wa Mulahhin Al-Watan",
+    "motif": "zellige",
+    "palette": [
+      "#571616",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Ahmed El Bidaoui",
+    "ar": "أحمد البيضاوي",
+    "region": "Maghreb",
+    "songs": 20,
+    "file": "Ahmed_El_Bidaoui_Maqam_Keyboard.html",
+    "years": "1918–1989",
+    "title": "Ustadh Al-Qasida Al-Maghribiya",
+    "motif": "oud",
+    "palette": [
+      "#252266",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Ahmed Adaweya",
+    "ar": "أحمد عدوية",
+    "region": "Egypt",
+    "songs": 20,
+    "file": "Ahmed_Adaweya_Maqam_Keyboard.html",
+    "years": "1945–2024",
+    "title": "Sultan Al-Shaabi",
+    "motif": "star",
+    "palette": [
+      "#3d1e0d",
+      "#fbbf24"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Sayed Darwish",
+    "ar": "سيد درويش",
+    "region": "Egypt",
+    "songs": 20,
+    "file": "Sayed_Darwish_Maqam_Keyboard.html",
+    "years": "1892–1923",
+    "title": "Fannan Al-Sha'b",
+    "motif": "oud",
+    "palette": [
+      "#18202b",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Amr Diab",
+    "ar": "عمرو دياب",
+    "region": "Egypt",
+    "songs": 20,
+    "file": "Amr_Diab_Maqam_Keyboard.html",
+    "years": "b. 1961",
+    "title": "Al-Hadaba",
+    "motif": "star",
+    "palette": [
+      "#0c2136",
+      "#38bdf8"
+    ]
+  }
 ];
 
-let activeRegion = "All";
+let activeRegion = "ALL";
+let searchQuery = "";
+let sortMode = "default";
+let favorites = JSON.parse(localStorage.getItem("maqam_portal_favorites") || "[]");
+let customFiles = JSON.parse(localStorage.getItem("maqam_portal_files") || "{}");
 
-function getSavedFile(artist) {
-  return localStorage.getItem("maqam_file_" + artist.id) || artist.file;
+// Generates a rich, 100% offline bespoke album cover illustration for each artist
+function buildEmbeddedAlbumCover(artist) {
+  const [c1, c2] = artist.palette || ["#1e293b", "#d4af37"];
+  const motif = artist.motif || "star";
+
+  let motifArt = "";
+  if (motif === "zellige") {
+    // Moroccan 8-pointed Zellige & Archway geometry
+    motifArt = `
+      <g transform="translate(200, 96)" stroke="${c2}" fill="none">
+        <path d="M-75,65 L-75,-15 Q-75,-68 0,-78 Q75,-68 75,-15 L75,65" stroke-opacity="0.32" stroke-width="1.6"/>
+        <rect x="-46" y="-46" width="92" height="92" rx="3" stroke-opacity="0.28" stroke-width="1.4"/>
+        <rect x="-46" y="-46" width="92" height="92" rx="3" transform="rotate(45)" stroke-opacity="0.28" stroke-width="1.4"/>
+        <rect x="-34" y="-34" width="68" height="68" rx="2" transform="rotate(22.5)" stroke-opacity="0.2" stroke-width="1"/>
+      </g>`;
+  } else if (motif === "oud") {
+    // Classical Oud silhouette & rosette sound-hole
+    motifArt = `
+      <g transform="translate(200, 96)" stroke="${c2}" fill="none">
+        <ellipse cx="0" cy="14" rx="44" ry="54" stroke-opacity="0.32" stroke-width="1.6"/>
+        <line x1="0" y1="-40" x2="0" y2="-82" stroke-opacity="0.4" stroke-width="4"/>
+        <circle cx="0" cy="4" r="18" stroke-opacity="0.45" stroke-width="1.5"/>
+        <circle cx="0" cy="4" r="11" stroke-dasharray="3 2" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line x1="-18" y1="36" x2="18" y2="36" stroke-opacity="0.45" stroke-width="2"/>
+      </g>`;
+  } else if (motif === "qanun") {
+    // Trapezoidal Qanun zither & shimmering strings
+    motifArt = `
+      <g transform="translate(200, 96)" stroke="${c2}" fill="none">
+        <polygon points="-68,42 68,42 42,-44 -68,-44" stroke-opacity="0.32" stroke-width="1.6"/>
+        <line x1="-60" y1="-26" x2="46" y2="-26" stroke-opacity="0.24" stroke-width="1"/>
+        <line x1="-60" y1="-10" x2="52" y2="-10" stroke-opacity="0.24" stroke-width="1"/>
+        <line x1="-60" y1="6" x2="57" y2="6" stroke-opacity="0.24" stroke-width="1"/>
+        <line x1="-60" y1="22" x2="62" y2="22" stroke-opacity="0.24" stroke-width="1"/>
+      </g>`;
+  } else if (motif === "nay") {
+    // Diagonal Bamboo Nay flute & breath rings
+    motifArt = `
+      <g transform="translate(200, 96)" stroke="${c2}" fill="none">
+        <circle cx="0" cy="0" r="56" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="5 4"/>
+        <line x1="-54" y1="48" x2="54" y2="-48" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="-24" cy="21" r="2.5" fill="${c2}" fill-opacity="0.6"/>
+        <circle cx="-8" cy="7" r="2.5" fill="${c2}" fill-opacity="0.6"/>
+        <circle cx="8" cy="-7" r="2.5" fill="${c2}" fill-opacity="0.6"/>
+        <circle cx="24" cy="-21" r="2.5" fill="${c2}" fill-opacity="0.6"/>
+      </g>`;
+  } else if (motif === "violin") {
+    // Bowed Kamanjah / Violin curves & f-holes
+    motifArt = `
+      <g transform="translate(200, 96)" stroke="${c2}" fill="none">
+        <path d="M-26,-34 C-42,-34 -42,-8 -24,0 C-46,10 -46,46 -22,46 L22,46 C46,46 46,10 24,0 C42,-8 42,-34 26,-34 Z" stroke-opacity="0.32" stroke-width="1.6"/>
+        <line x1="0" y1="-65" x2="0" y2="56" stroke-opacity="0.35" stroke-width="2"/>
+      </g>`;
+  } else {
+    // Celestial 12-ray Tarab Starburst
+    motifArt = `
+      <g transform="translate(200, 96)" stroke="${c2}" fill="none">
+        <circle cx="0" cy="0" r="64" stroke-opacity="0.22" stroke-width="1.2"/>
+        <polygon points="0,-62 15,-15 62,0 15,15 0,62 -15,15 -62,0 -15,-15" stroke-opacity="0.32" stroke-width="1.4"/>
+        <polygon points="0,-62 15,-15 62,0 15,15 0,62 -15,15 -62,0 -15,-15" transform="rotate(45)" stroke-opacity="0.22" stroke-width="1.2"/>
+      </g>`;
+  }
+
+  const svg = `
+    <svg class="cover-art-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="g_${artist.id}" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="${c1}"/>
+          <stop offset="65%" stop-color="#131722"/>
+          <stop offset="100%" stop-color="#0b0e14"/>
+        </linearGradient>
+        <radialGradient id="r_${artist.id}" cx="50%" cy="44%" r="55%">
+          <stop offset="0%" stop-color="${c2}" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="${c2}" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="fade_${artist.id}" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="55%" stop-color="#0d1017" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#0d1017" stop-opacity="0.92"/>
+        </linearGradient>
+      </defs>
+      <rect width="400" height="220" fill="url(#g_${artist.id})"/>
+      <rect width="400" height="220" fill="url(#r_${artist.id})"/>
+      ${motifArt}
+      <!-- Center Calligraphy Medallion -->
+      <circle cx="200" cy="96" r="46" fill="rgba(13,16,23,0.78)" stroke="${c2}" stroke-width="1.8"/>
+      <circle cx="200" cy="96" r="41" fill="none" stroke="${c2}" stroke-opacity="0.35" stroke-width="0.9"/>
+      <text x="200" y="103" text-anchor="middle" fill="${c2}" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold">${artist.ar}</text>
+      <rect width="400" height="220" fill="url(#fade_${artist.id})"/>
+    </svg>
+  `.trim();
+  return svg;
 }
 
-function saveFile(id, val) {
-  localStorage.setItem("maqam_file_" + id, val.trim());
-  const link = document.getElementById("link_" + id);
-  if (link) link.href = val.trim();
+function toggleFavorite(id) {
+  if (favorites.includes(id)) {
+    favorites = favorites.filter(x => x !== id);
+  } else {
+    favorites.push(id);
+  }
+  localStorage.setItem("maqam_portal_favorites", JSON.stringify(favorites));
+  updateFavCount();
+  renderGrid();
 }
 
-function setRegion(region, btn) {
-  activeRegion = region;
-  document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
-  btn.classList.add("active");
-  renderCards();
+function updateFavCount() {
+  const el = document.getElementById("favCount");
+  if (el) el.textContent = favorites.length;
 }
 
-function renderCards() {
-  const q = document.getElementById("searchBox").value.toLowerCase();
+function recordLastOpened(artist) {
+  localStorage.setItem("maqam_portal_last_opened", JSON.stringify({
+    name: artist.name,
+    ar: artist.ar,
+    file: customFiles[artist.id] || artist.file
+  }));
+}
+
+function loadLastOpenedBanner() {
+  try {
+    const raw = localStorage.getItem("maqam_portal_last_opened");
+    if (!raw) return;
+    const data = JSON.parse(raw);
+    const pill = document.getElementById("lastOpenedPill");
+    const nameEl = document.getElementById("lastOpenedName");
+    if (pill && nameEl && data.name) {
+      nameEl.innerHTML = `<a href="${data.file}" style="color:var(--gold-light);text-decoration:underline;">${data.name} (${data.ar})</a>`;
+      pill.style.display = "inline-flex";
+    }
+  } catch (e) {}
+}
+
+function editFilename(artist) {
+  const currentFile = customFiles[artist.id] || artist.file;
+  const newFile = prompt(
+    `HTML filename for ${artist.name} in your local folder:`,
+    currentFile
+  );
+  if (newFile !== null && newFile.trim()) {
+    customFiles[artist.id] = newFile.trim();
+    localStorage.setItem("maqam_portal_files", JSON.stringify(customFiles));
+    renderGrid();
+  }
+}
+
+function renderGrid() {
   const grid = document.getElementById("artistGrid");
   grid.innerHTML = "";
-  ARTISTS.filter(a => (activeRegion === "All" || a.region === activeRegion) &&
-    (a.name.toLowerCase().includes(q) || a.ar.includes(q) || a.desc.toLowerCase().includes(q)))
-    .forEach(a => {
-      const currentFile = getSavedFile(a);
-      const card = document.createElement("div");
-      card.className = "card";
-      card.innerHTML = `
-        <div>
-          <div class="card-top">
-            <h2>${a.name}</h2>
-            <span class="ar">${a.ar}</span>
-          </div>
-          <div class="meta-row">
-            <span class="tag">${a.count}</span>
-            <span class="tag region">${a.region}</span>
-          </div>
-          <p class="desc">${a.desc}</p>
+
+  let filtered = ARTISTS.filter(a => {
+    if (activeRegion === "FAV" && !favorites.includes(a.id)) return false;
+    if (activeRegion !== "ALL" && activeRegion !== "FAV" && a.region !== activeRegion) return false;
+    if (searchQuery) {
+      const q = searchQuery.toLowerCase();
+      const hay = `${a.name} ${a.ar} ${a.region} ${a.title}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (sortMode === "songs_desc") {
+    filtered.sort((a, b) => b.songs - a.songs);
+  } else if (sortMode === "alpha") {
+    filtered.sort((a, b) => a.name.localeCompare(b.name));
+  } else if (sortMode === "region") {
+    filtered.sort((a, b) => a.region.localeCompare(b.region) || a.id - b.id);
+  }
+
+  filtered.forEach(artist => {
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const targetFile = customFiles[artist.id] || artist.file;
+    const isFav = favorites.includes(artist.id);
+    const coverSvg = buildEmbeddedAlbumCover(artist);
+
+    card.innerHTML = `
+      <div class="cover-box">
+        <span class="region-badge">${artist.region}</span>
+        <button class="fav-btn ${isFav ? "is-fav" : ""}" title="Bookmark Favorite Artist">${isFav ? "★" : "☆"}</button>
+        ${coverSvg}
+        <div class="cover-caption">
+          <span class="honorific">${artist.title}</span>
+          <span class="song-count-pill">${artist.songs} Songs</span>
         </div>
-        <div>
-          <div class="file-row" title="Click to edit target filename if needed">
-            <span style="font-size:0.75rem; color:var(--muted);">File:</span>
-            <input type="text" value="${currentFile}" oninput="saveFile('${a.id}', this.value)">
-          </div>
-          <a id="link_${a.id}" class="launch-btn" href="${currentFile}" target="_blank">Open Keyboard Player →</a>
-        </div>`;
-      grid.appendChild(card);
-    });
+      </div>
+      <div class="card-body">
+        <div class="name-row">
+          <span class="artist-en">${artist.name}</span>
+          <span class="artist-ar">${artist.ar}</span>
+        </div>
+        <div class="meta-sub">
+          <span>${artist.years}</span>
+          <span>#${String(artist.id).padStart(2, "0")}</span>
+        </div>
+        <div class="card-actions">
+          <a class="launch-btn" href="${targetFile}">🎹 Open Maqam Keyboard</a>
+          <button class="edit-btn" title="Edit target HTML filename">⚙️</button>
+        </div>
+      </div>
+    `;
+
+    card.querySelector(".fav-btn").onclick = () => toggleFavorite(artist.id);
+    card.querySelector(".launch-btn").onclick = () => recordLastOpened(artist);
+    card.querySelector(".edit-btn").onclick = () => editFilename(artist);
+
+    grid.appendChild(card);
+  });
 }
 
-renderCards();
+document.querySelectorAll("#regionTabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#regionTabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeRegion = btn.dataset.region;
+    renderGrid();
+  });
+});
+
+document.getElementById("searchInput").addEventListener("input", (e) => {
+  searchQuery = e.target.value.trim();
+  renderGrid();
+});
+
+document.getElementById("sortSelect").addEventListener("change", (e) => {
+  sortMode = e.target.value;
+  renderGrid();
+});
+
+document.getElementById("randomArtistBtn").addEventListener("click", () => {
+  const pick = ARTISTS[Math.floor(Math.random() * ARTISTS.length)];
+  recordLastOpened(pick);
+  window.location.href = customFiles[pick.id] || pick.file;
+});
+
+updateFavCount();
+loadLastOpenedBanner();
+renderGrid();
 </script>
 </body>
 </html>
