@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arabic Maqam Master Portal — 62 Artists & 1320 Songs</title>
+<title>Arabic Maqam Master Portal — 65 Artists & 1365 Songs</title>
 <style>
   :root {
     --bg: #0d1017;
@@ -289,6 +289,17 @@
   .artist-en { font-size: 1.08rem; font-weight: 700; color: var(--text); }
   .artist-ar { font-size: 1.05rem; font-weight: 700; color: var(--gold-light); direction: rtl; }
 
+  .artist-en a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.45);
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+  .artist-en a:hover {
+    color: var(--gold-light);
+    border-bottom-color: var(--gold-light);
+  }
+
   .meta-sub {
     font-size: 0.78rem;
     color: var(--muted);
@@ -339,10 +350,10 @@
 <header>
   <div class="ornament-line">✦ ❖ ✦</div>
   <h1>Arabic Maqam Interactive Keyboard Archive</h1>
-  <p class="subtitle">62 Master Vocalists & Composers • 1320 Songs</p>
+  <p class="subtitle">65 Master Vocalists & Composers • 1365 Songs</p>
   <div class="stats-ribbon">
-    <div class="stat-pill">🎙️ <strong>62</strong> Master Artists</div>
-    <div class="stat-pill">🎼 <strong>1320</strong> Curated Songs</div>
+    <div class="stat-pill">🎙️ <strong>65</strong> Master Artists</div>
+    <div class="stat-pill">🎼 <strong>1365</strong> Curated Songs</div>
     <div class="stat-pill">🌍 <strong>5</strong> Musical Traditions</div>
     <div class="stat-pill" id="lastOpenedPill" style="display:none;">🕒 Last Opened: <strong id="lastOpenedName">—</strong></div>
   </div>
@@ -350,9 +361,9 @@
 
 <div class="toolbar">
   <div class="filter-tabs" id="regionTabs">
-    <button class="tab-btn active" data-region="ALL">All Artists (62)</button>
+    <button class="tab-btn active" data-region="ALL">All Artists (65)</button>
     <button class="tab-btn" data-region="Maghreb">🇲🇦🇹🇳🇩🇿 Maghreb (22)</button>
-    <button class="tab-btn" data-region="Levant">🇱🇧🇸🇾 Levant (18)</button>
+    <button class="tab-btn" data-region="Levant">🇱🇧🇸🇾 Levant (21)</button>
     <button class="tab-btn" data-region="Egypt">🇪🇬 Egypt (13)</button>
     <button class="tab-btn" data-region="Gulf">🇸🇦 Gulf (7)</button>
     <button class="tab-btn" data-region="Iraq">🇮🇶 Iraq (2)</button>
@@ -1304,8 +1315,128 @@ const ARTISTS = [
       "#16333d",
       "#f3d576"
     ]
+  },
+  {
+    "id": 63,
+    "name": "Elissa",
+    "ar": "إليسا",
+    "region": "Levant",
+    "songs": 15,
+    "file": "Elissa_Maqam_Keyboard.html",
+    "years": "1972–present",
+    "title": "Malikat Al-Ihsas",
+    "motif": "strings",
+    "palette": [
+      "#3d1628",
+      "#f3d576"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Nasri Shamseddine",
+    "ar": "نصري شمس الدين",
+    "region": "Levant",
+    "songs": 15,
+    "file": "Nasri_Shamseddine_Maqam_Keyboard.html",
+    "years": "1927–1983",
+    "title": "Shams Al-Oughniya Al-Jabaliya",
+    "motif": "oud",
+    "palette": [
+      "#183828",
+      "#d4af37"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Salwa Al Katrib",
+    "ar": "سلوى القطريب",
+    "region": "Levant",
+    "songs": 15,
+    "file": "Salwa_Al_Katrib_Maqam_Keyboard.html",
+    "years": "1953–2009",
+    "title": "Sayyidat Al-Masrah Al-Ghina'i",
+    "motif": "strings",
+    "palette": [
+      "#2b1a42",
+      "#f3d576"
+    ]
   }
 ];
+
+const ARTIST_TITLES = {
+  1:  { en: "Kawkab Al-Sharq", ar: "كوكب الشرق" },
+  2:  { en: "Safiratuna Ila Al-Nujoum", ar: "سفيرتنا إلى النجوم" },
+  3:  { en: "Malik Al-Oud", ar: "ملك العود" },
+  4:  { en: "Mousiqar Al-Ajyal", ar: "موسيقار الأجيال" },
+  5:  { en: "Al-Andalib Al-Asmar", ar: "العندليب الأسمر" },
+  6:  { en: "Malik Al-Qudoud Wal-Muwashahat", ar: "ملك القدود والموشحات" },
+  7:  { en: "Haram Al-Oughniya Al-Maghribiya", ar: "هرم الأغنية المغربية" },
+  8:  { en: "Amid Al-Oughniya Al-Maghribiya", ar: "عميد الأغنية المغربية" },
+  9:  { en: "Andalib Al-Maghrib", ar: "عندليب المغرب" },
+  10: { en: "Sayyidat Al-Tarab Al-Maghribi", ar: "سيدة الطرب المغربي" },
+  11: { en: "Sawt Al-Malakout", ar: "صوت الملكوت" },
+  12: { en: "Amirat Al-Tarab", ar: "أميرة الطرب" },
+  13: { en: "Amirat Al-Tarab Al-Arabi", ar: "أميرة الطرب العربي" },
+  14: { en: "Kawkab Al-Tarab", ar: "كوكب الطرب" },
+  15: { en: "Qitharat Al-Sharq", ar: "قيثارة الشرق" },
+  16: { en: "Sawt Libnan", ar: "صوت لبنان" },
+  17: { en: "Sawt Al-Ard", ar: "صوت الأرض" },
+  18: { en: "Fannan Al-Arab", ar: "فنان العرب" },
+  19: { en: "Safir Al-Oughniya Al-Iraqiya", ar: "سفير الأغنية العراقية" },
+  20: { en: "Qaysar Al-Oughniya Al-Arabiya", ar: "قيصر الأغنية العربية" },
+  21: { en: "Malikat Al-Ghena' Al-Classiki", ar: "ملاك الطرب العربي" },
+  22: { en: "Mousiqar Libnan", ar: "موسيقار لبنان" },
+  23: { en: "Sultan Al-Tarab", ar: "سلطان الطرب" },
+  24: { en: "Al-Shahroura", ar: "الشحرورة" },
+  25: { en: "Aykounat Al-Sharq", ar: "أيقونة الشرق" },
+  26: { en: "Amir Al-Tarab Al-Arabi", ar: "أمير الطرب العربي" },
+  27: { en: "Kawkab Tounes", ar: "كوكب تونس" },
+  28: { en: "Sawt Al-Qasida Al-Maghribiya", ar: "صوت القصيدة المغربية" },
+  29: { en: "Ra'id Al-Oughniya Al-Asriya", ar: "رائد الأغنية المغربية العصرية" },
+  30: { en: "Fannan Al-Tarab Al-Maghribi", ar: "فنان الطرب المغربي" },
+  31: { en: "Sha'ir Al-Lahn Al-Maghribi", ar: "شاعر اللحن المغربي" },
+  32: { en: "Sheikh Al-Mutribin Al-Maghariba", ar: "شيخ المطربين المغاربة" },
+  33: { en: "Sultan Al-Sha'bi Al-Masri", ar: "سلطان الشعبي المصري" },
+  34: { en: "Fannan Al-Sha'b", ar: "فنان الشعب" },
+  35: { en: "Al-Hadaba", ar: "الهضبة" },
+  36: { en: "Amir Al-Ghena' Al-Arabi", ar: "أمير الغناء العربي" },
+  37: { en: "Mutribat Al-Jeel", ar: "مطربة الجيل" },
+  38: { en: "Malikat Al-Masrah", ar: "ملكة المسرح" },
+  39: { en: "Dalou'at Al-Cinema", ar: "دلوعة السينما العربية" },
+  40: { en: "Amid Al-Andalusi Al-Tetouani", ar: "عميد الأندلسي التطواني" },
+  41: { en: "Malik Al-Raï", ar: "ملك الراي" },
+  42: { en: "Sheikh Al-Malhoun Al-Meknesi", ar: "شيخ الملحون المكناسي" },
+  43: { en: "Qitharat Al-Ghena'", ar: "قيثارة الغناء" },
+  44: { en: "Fannan Al-UNESCO Lil-Salam", ar: "فنان اليونسكو للسلام" },
+  45: { en: "Ruwwad Al-Oughniya Al-Ghiwaniya", ar: "رواد الأغنية الغيوانية" },
+  46: { en: "Shams Al-Oughniya Al-Lebnaniya", ar: "شمس الأغنية اللبنانية" },
+  47: { en: "Fannan Al-Madina Al-Maghribiya", ar: "فنان المدينة المغربية" },
+  48: { en: "Muhandis Al-Oughniya Al-Arabiya", ar: "مهندس الأغنية العربية" },
+  49: { en: "Amir Al-Tarab Al-Khaliji", ar: "أمير الطرب الخليجي" },
+  50: { en: "El-Superstar", ar: "السوبر ستار" },
+  51: { en: "Fannanat Al-Tarab Al-Fassi", ar: "فنانة الطرب الفاسي" },
+  52: { en: "Sawt Al-Watan Al-Maghribi", ar: "صوت الوطن المغربي" },
+  53: { en: "Sayyidat Al-Oughniya Al-Maghribiya", ar: "سيدة الأغنية المغربية" },
+  54: { en: "Al-Diva", ar: "الديفا" },
+  55: { en: "Malikat Al-Oughniya Al-Badawiya", ar: "ملكة الأغنية البدوية" },
+  56: { en: "Sawt Al-Muqawama Wal-Watan", ar: "صوت المقاومة والوطن" },
+  57: { en: "Malik Al-Romansiyya", ar: "ملك الرومانسية" },
+  58: { en: "Fannan Al-Bahja Wal-Cinema", ar: "فنان البهجة والسينما" },
+  59: { en: "Mutrib Al-Asala", ar: "مطرب الأصالة" },
+  60: { en: "Sawt Al-Nil", ar: "صوت النيل" },
+  61: { en: "Al-Jabal", ar: "الجبل" },
+  62: { en: "Bulbul Al-Khaleej", ar: "بلبل الخليج" },
+  63: { en: "Malikat Al-Ihsas", ar: "ملكة الإحساس" },
+  64: { en: "Shams Al-Oughniya Al-Jabaliya", ar: "شمس الأغنية الجبلية" },
+  65: { en: "Sayyidat Al-Masrah Al-Ghina'i", ar: "سيدة المسرح الغنائي" }
+};
+
+ARTISTS.forEach(a => {
+  if (ARTIST_TITLES[a.id]) {
+    a.title = `${ARTIST_TITLES[a.id].ar}`;
+    a.titleAr = ARTIST_TITLES[a.id].ar;
+  }
+});
 
 let activeRegion = "ALL";
 let searchQuery = "";
@@ -1390,10 +1521,10 @@ function buildEmbeddedAlbumCover(artist) {
       <rect width="400" height="220" fill="url(#g_${artist.id})"/>
       <rect width="400" height="220" fill="url(#r_${artist.id})"/>
       ${motifArt}
-      <!-- Center Calligraphy Medallion -->
-      <circle cx="200" cy="96" r="46" fill="rgba(13,16,23,0.78)" stroke="${c2}" stroke-width="1.8"/>
-      <circle cx="200" cy="96" r="41" fill="none" stroke="${c2}" stroke-opacity="0.35" stroke-width="0.9"/>
-      <text x="200" y="103" text-anchor="middle" fill="${c2}" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold">${artist.ar}</text>
+      <!-- Center Calligraphy Medallion (Ellipse so long Arabic names never clip) -->
+      <ellipse cx="200" cy="96" rx="115" ry="42" fill="rgba(13,16,23,0.78)" stroke="${c2}" stroke-width="1.8"/>
+      <ellipse cx="200" cy="96" rx="108" ry="36" fill="none" stroke="${c2}" stroke-opacity="0.35" stroke-width="0.9"/>
+      <text x="200" y="103" text-anchor="middle" fill="${c2}" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold">${artist.ar}</text>
       <rect width="400" height="220" fill="url(#fade_${artist.id})"/>
     </svg>
   `.trim();
@@ -1478,6 +1609,12 @@ function renderGrid() {
     const card = document.createElement("article");
     card.className = "card";
 
+    const cleanName = artist.name.replace(/\s*\(.*?\)/g, "").trim();
+    const wikiBase = ["https://", "en", ".wikipedia.org", "/w/index.php?search="].join("");
+    const arWikiBase = ["https://", "ar", ".wikipedia.org", "/w/index.php?search="].join("");
+    const wikiUrl = wikiBase + encodeURIComponent(cleanName);
+    const arWikiUrl = arWikiBase + encodeURIComponent(artist.ar);
+
     const targetFile = customFiles[artist.id] || artist.file;
     const isFav = favorites.includes(artist.id);
     const coverSvg = buildEmbeddedAlbumCover(artist);
@@ -1494,9 +1631,13 @@ function renderGrid() {
       </div>
       <div class="card-body">
         <div class="name-row">
-          <span class="artist-en">${artist.name}</span>
-          <span class="artist-ar">${artist.ar}</span>
-        </div>
+  <span class="artist-en">
+    <a href="${wikiUrl}" target="_blank" rel="noopener noreferrer" title="Search ${artist.name} on Wikipedia" onclick="event.stopPropagation()">${artist.name}</a>
+  </span>
+  <span class="artist-ar">
+    <a href="${arWikiUrl}" target="_blank" rel="noopener noreferrer" title="ابحث عن ${artist.ar} في ويكيبيديا" onclick="event.stopPropagation()" style="color:inherit; text-decoration:none;">${artist.ar}</a>
+  </span>
+</div>
         <div class="meta-sub">
           <span>${artist.years}</span>
           <span>#${String(artist.id).padStart(2, "0")}</span>
