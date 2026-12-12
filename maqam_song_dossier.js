@@ -6439,6 +6439,156 @@ backstory: "Composed by Mounir Mourad in 1952 on lyrics by Maamoun El Shennawi, 
     lyricist: "Mohamed Hamza (محمد حمزة)",
     form: "Expressive Baligh Hamdi Tarab (أغنية طربية)",
     backstory: "Composed by Baligh Hamdi in 1967, 'Bte'mel Eih Ya Qalbi' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+    "Boshret Kheir": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Pan-Arab Egyptian Dance-Pop Phenomenon (أغنية مصرية إيقاعية)",
+    backstory: "Composed by Amr Mostafa on lyrics by Ayman Bahgat Kamar in 2014, 'Boshret Kheir' ('Good Omen') became one of the most viewed and celebrated Arabic songs of all time, uniting infectious Cairene street rhythm with Hussain Al Jassmi's radiant delivery in Maqam Ajam."
+  },
+  "Bawada'ak": {
+    lyricist: "Sami Al-Jumaan (سامي الجمعان)",
+    form: "Breakthrough Emirati-Khaliji Ballad (أغنية خليجية طربية)",
+    backstory: "Composed and sung by Khor Fakkan-born Hussain Al Jassmi in 2002 on lyrics by Sami Al-Jumaan, 'Bawada'ak' ('I Bid You Farewell') launched him to pan-Arab stardom with its deeply expressive vocal ornaments in Maqam Bayati on D."
+  },
+  "Bel Bont El-Areed": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Modern Egyptian Pop-Tarab Hit (أغنية عصرية)",
+    backstory: "Composed by Hussain Al Jassmi himself in 2020 on witty lyrics by Ayman Bahgat Kamar, 'Bel Bont El-Areed' ('In Bold Print') topped charts across the Arab world, pairing sunny acoustic guitar grooves with Maqam Nahawand."
+  },
+  "Sittah El-Sobh": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "2000s Romantic Ballad Classic (أغنية رومانسية)",
+    backstory: "Composed by Walid Saad in 2009 on lyrics by Ayman Bahgat Kamar, 'Sittah El-Sobh' ('Six in the Morning') became an enduring romantic staple across the Arab world in smooth Maqam Kurd on D."
+  },
+  "Wallah Ma Yeswa": {
+    lyricist: "Ali Al-Khuwar (علي الخوار)",
+    form: "Iconic Khaliji Tarab Classic (أغنية خليجية طربية)",
+    backstory: "Composed by Fayez Al-Saeed in 2004 on lyrics by Emirati poet Ali Al-Khuwar, 'Wallah Ma Yeswa' ('By God, It's Not Worth It') showcases Hussain Al Jassmi's commanding vocal warmth in noble Maqam Rast on C."
+  },
+  "Bahebak Wahashtini": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Cinema Romantic Ballad (أغنية سينمائية)",
+    backstory: "Composed by Walid Saad for the 2006 film 'El-Rahina', 'Bahebak Wahashtini' ('I Love You, I Missed You') highlights Hussain Al Jassmi's emotional sincerity and soaring string accompaniment in Maqam Nahawand on D."
+  },
+  "El-Jabal": {
+    lyricist: "Ali Al-Khuwar (علي الخوار)",
+    form: "Signature Poetic Ode (قصيدة مغناة)",
+    backstory: "Composed by Hussain Al Jassmi in 2011 on verses by Ali Al-Khuwar, 'El-Jabal' ('The Mountain') earned him his beloved nickname across the Arab world, celebrating dignity and steadfastness in Maqam Bayati."
+  },
+  "Abashrek": {
+    lyricist: "Ali Al-Khuwar (علي الخوار)",
+    form: "Emirati Wedding & Celebration Anthem (أغنية إماراتية احتفالية)",
+    backstory: "Composed by Hussain Al Jassmi in 2015 on lyrics by Ali Al-Khuwar, 'Abashrek' ('I Bring You Good News') became an indispensable celebration anthem at Gulf weddings in bright Maqam Rast on C."
+  },
+  "Qased": {
+    lyricist: "Ali Al-Khuwar (علي الخوار)",
+    form: "Poetic Khaliji Tarab Gem (أغنية خليجية طربية)",
+    backstory: "Composed by Hussain Al Jassmi in 2003, 'Qased' ('Intending / Heading Toward') highlights his refined classical phrasing over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Ama Barawa": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Live Concert Tarab Tribute (حفلة حية)",
+    backstory: "Performed live in 2010 in tribute to Sayed Makkawi and Najat Al Saghira, Hussain Al Jassmi's spirited rendition of 'Ama Barawa' highlights his mastery of classical Cairene tarab in Maqam Hijaz on D."
+  },
+  "Faqedak": {
+    lyricist: "Ahmed Al-Sanea (أحمد الصانع)",
+    form: "Poetic Ballad of Absence (أغنية طربية)",
+    backstory: "Composed by Hussain Al Jassmi in 2007 on lyrics by Kuwaiti poet Ahmed Al-Sanea, 'Faqedak' ('Missing You') channels quiet heartbreak through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Hatta Qalbi": {
+    lyricist: "Anwar Al-Mashiri (أنور المشيري)",
+    form: "Modern Khaliji-Arabic Ballad (أغنية خليجية عصرية)",
+    backstory: "Composed by Hussain Al Jassmi in 2018 on lyrics by Anwar Al-Mashiri, 'Hatta Qalbi' pairs intimate acoustic instrumentation with smooth melodic lines in Maqam Kurd."
+  },
+  "Mawal Emirati (Ya Dar Zayid)": {
+    lyricist: "Traditional Emirati Patriotic Verse (موال إماراتي وطني)",
+    form: "Improvised Emirati Mawwal (موال إماراتي)",
+    backstory: "Performed in 2008 in tribute to the United Arab Emirates and Sheikh Zayed, this free-rhythm mawwal showcases Hussain Al Jassmi's vocal power and authentic quarter-tone control in Maqam Sikah."
+  },
+  "Al-Hasas": {
+    lyricist: "Alia (عالية)",
+    form: "Modern Khaliji Tarab Piece (أغنية خليجية طربية)",
+    backstory: "Composed by Saham in 2019 on poetic lyrics by Alia, 'Al-Hasas' ('The Sensitive One') pairs a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Dala'et El-Hilween": {
+    lyricist: "Tamer Hussein (تامر حسين)",
+    form: "Contemporary Celebration Song (أغنية احتفالية عصرية)",
+    backstory: "Composed by Hussain Al Jassmi in 2023 on lyrics by Tamer Hussein, 'Dala'et El-Hilween' radiates summer joy and playful Cairene rhythm in bright Maqam Ajam."
+  },
+  "Sikat Safar": {
+    lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
+    form: "Epochal Kuwaiti Breakthrough Classic (أغنية كويتية خالدة)",
+    backstory: "Composed by Rashed Al-Khader in 1981 on poetic lyrics by Abdel Latif Al-Bannai, 'Sikat Safar' ('Road of Travel') launched 19-year-old Nabil Shuail to instant stardom across Kuwait and the Gulf, earning him the lifelong title 'Bulbul Al-Khaleej' in Maqam Bayati on D."
+  },
+  "Ma Arwa'ak": {
+    lyricist: "Badr Bouresli / Mishaal Al-Arouj (مشعل العروج)",
+    form: "Pan-Arab Romantic Masterpiece (أغنية رومانسية خالدة)",
+    backstory: "Composed by Mishaal Al-Arouj in 1998, 'Ma Arwa'ak' ('How Magnificent You Are') became one of the most celebrated romantic songs across the Arab world, showcasing Nabil Shuail's soaring upper register over sweeping strings in Maqam Nahawand."
+  },
+  "Ya Shams": {
+    lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
+    form: "1980s Kuwaiti Tarab Classic (أغنية كويتية طربية)",
+    backstory: "Composed by Rashed Al-Khader in 1987 on lyrics by Abdel Latif Al-Bannai, 'Ya Shams' ('O Sun') radiates warmth, optimism, and crisp quarter-tone precision in noble Maqam Rast on C."
+  },
+  "Men Yensak": {
+    lyricist: "Saad Al-Musallam (سعد المسلم)",
+    form: "2000s Khaliji Romantic Ballad (أغنية خليجية عاطفية)",
+    backstory: "Composed by Mishaal Al-Arouj in 2002 on lyrics by Saad Al-Musallam, 'Men Yensak' ('Who Could Forget You?') highlights Nabil Shuail's velvety legato phrasing and emotional restraint in Maqam Kurd on D."
+  },
+  "Nadamah": {
+    lyricist: "Saad Al-Musallam (سعد المسلم)",
+    form: "Khaliji Tarab Hit (أغنية خليجية طربية)",
+    backstory: "Composed by Mishaal Al-Arouj in 2000 on lyrics by Saad Al-Musallam, 'Nadman' ('Regretful') pairs heartfelt Gulf dialect lyricism with Nabil Shuail's unmistakable vocal ornaments in Maqam Bayati."
+  },
+  "Kollo Tamam": {
+    lyricist: "Saad Al-Musallam (سعد المسلم)",
+    form: "Upbeat Gulf Celebration Anthem (أغنية احتفالية)",
+    backstory: "Composed by Fahad Al-Nasser in 2004 on lyrics by Saad Al-Musallam, 'Kollo Tamam' ('Everything Is Great') became a staple at Gulf weddings and celebrations in bright, uplifting Maqam Ajam."
+  },
+  "Allah Ya Khouya": {
+    lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
+    form: "Fraternal Kuwaiti Classic (أغنية إنسانية)",
+    backstory: "Composed by Bahraini maestro Anwar Abdallah in 1995 on lyrics by Abdel Latif Al-Bannai, 'Allah Ya Khouya' celebrates brotherhood and loyalty over noble intervals in Maqam Rast on C."
+  },
+  "Jani": {
+    lyricist: "Saad Al-Musallam (سعد المسلم)",
+    form: "Modern Khaliji-Arabic Hit (أغنية خليجية معاصرة)",
+    backstory: "Composed by Mishaal Al-Arouj in 2007 on lyrics by Saad Al-Musallam, 'Jani' ('He Came to Me') blends infectious contemporary Gulf rhythms with smooth melodic lines in Maqam Kurd."
+  },
+  "El-Leila Ghair": {
+    lyricist: "Saad Al-Musallam (سعد المسلم)",
+    form: "Romantic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Mishaal Al-Arouj in 2005, 'El-Leila Ghair' ('Tonight Is Different') surrounds Nabil Shuail's expressive tenor with lush string countermelodies in Maqam Nahawand on D."
+  },
+  "Ahebbak": {
+    lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
+    form: "1980s Kuwaiti Tarab Gem (أغنية كويتية أصيلة)",
+    backstory: "Composed by Rashed Al-Khader in 1985 on lyrics by Abdel Latif Al-Bannai, 'Ahebbak' showcases Nabil Shuail's early mastery of classical Gulf phrasing over the E half-flat scale of Maqam Huzam."
+  },
+  "Ba'd El-Foraq (Gharib)": {
+    lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
+    form: "Poetic Ballad of Alienation (أغنية طربية)",
+    backstory: "Composed by Rashed Al-Khader in 1983 on lyrics by Abdel Latif Al-Bannai, 'Gharib' ('Stranger') channels quiet emotional pathos through the microtonal intervals of Maqam Saba on D."
+  },
+  "Ya Asmar": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Egyptian-Kuwaiti Crossover Hit (أغنية عربية معاصرة)",
+    backstory: "Composed by Walid Saad in 2003 on lyrics by Ayman Bahgat Kamar, 'Ya Asmar' bridged Cairene and Gulf audiences with vibrant augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Sawt Kuwaiti (Mawal)": {
+    lyricist: "Traditional Kuwaiti Sawt Heritage (تراث الصوت الكويتي)",
+    form: "Traditional Kuwaiti Sawt & Mawwal (صوت وموال كويتي)",
+    backstory: "Recorded in 1990, this acoustic performance honors Kuwait's classical pearl-diving and maritime Sawt tradition in authentic Maqam Sikah."
+  },
+  "Nadman (El-Mahabba)": {
+    lyricist: "Saad Al-Musallam (سعد المسلم)",
+    form: "Modern Khaliji Tarab Song (أغنية خليجية طربية)",
+    backstory: "Composed by Fahad Al-Nasser in 2012 on lyrics by Saad Al-Musallam ('El-Mahabba Wala Shay'), this expressive song pairs a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Ya Dar": {
+    lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
+    form: "Iconic Kuwaiti Patriotic Anthem (نشيد وطني كويتي)",
+    backstory: "Composed by Anwar Abdallah in 1991 on stirring verses by Abdel Latif Al-Bannai following Kuwait's liberation, 'Ya Dar' ('O Homeland') became an enduring national anthem in bright Maqam Ajam."
   }
   };
 
