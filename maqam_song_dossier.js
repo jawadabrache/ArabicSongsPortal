@@ -6589,6 +6589,231 @@ backstory: "Composed by Mounir Mourad in 1952 on lyrics by Maamoun El Shennawi, 
     lyricist: "Abdel Latif Al-Bannai (عبد اللطيف البناي)",
     form: "Iconic Kuwaiti Patriotic Anthem (نشيد وطني كويتي)",
     backstory: "Composed by Anwar Abdallah in 1991 on stirring verses by Abdel Latif Al-Bannai following Kuwait's liberation, 'Ya Dar' ('O Homeland') became an enduring national anthem in bright Maqam Ajam."
+  },
+    "Ayshalak": {
+    lyricist: "Elias Nasser (إلياس ناصر)",
+    form: "Breakthrough Pan-Arab Pop Ballad (أغنية رومانسية معاصرة)",
+    backstory: "Arranged by Jean-Marie Riachi in 2002 on lyrics by Elias Nasser, 'Ayshalak' ('I Live for You') propelled Elissa to pan-Arab superstardom, defining her signature 'Malikat Al-Ihsas' (Queen of Emotion) style in Maqam Nahawand."
+  },
+  "Baddi Doub": {
+    lyricist: "Elias Nasser (إلياس ناصر)",
+    form: "Mediterranean-Arabic Pop Fusion (أغنية بوب متوسطية)",
+    backstory: "Released in 1998 as Elissa's debut solo single with flamenco-guitar accompaniment arranged by Jean-Marie Riachi, 'Baddi Doub' ('I Want to Melt') became an instant Mediterranean-Arabic hit in smooth Maqam Kurd on D."
+  },
+  "Bastanak": {
+    lyricist: "Mohamed Refai (محمد رفاعي)",
+    form: "Orchestral Romantic Ballad (أغنية رومانسية أوركسترالية)",
+    backstory: "Composed by Tamer Ali in 2006 on lyrics by Mohamed Refai, 'Bastanak' ('I Wait for You') anchored Elissa's second World Music Award-winning album with lush string writing in Maqam Nahawand on D."
+  },
+  "Betmoun": {
+    lyricist: "Marwan Khoury (مارون خوري)",
+    form: "Poetic Lebanese Romantic Classic (أغنية لبنانية عاطفية)",
+    backstory: "Written and composed by Marwan Khoury in 2007, 'Betmoun' ('You Command My Heart') became one of modern Lebanese pop's most beloved ballads, showcasing Elissa's intimate phrasing in Maqam Kurd."
+  },
+  "Ajmal Ihssas": {
+    lyricist: "Mohamed Refai (محمد رفاعي)",
+    form: "Uplifting Romantic Anthem (أغنية رومانسية)",
+    backstory: "Composed by Mohamed Rahim in 2002 on lyrics by Mohamed Refai, 'Ajmal Ihssas' ('Most Beautiful Feeling') radiates tender romantic optimism in bright Maqam Ajam."
+  },
+  "Awakher El-Shita": {
+    lyricist: "Nader Abdallah (نادر عبد الله)",
+    form: "Atmospheric Piano & String Ballad (أغنية عاطفية)",
+    backstory: "Composed by Tamer Ali in 2007 on lyrics by Nader Abdallah, 'Awakher El-Shita' ('Late Winter') pairs delicate piano motifs with sweeping strings in minor-toned Maqam Nahawand."
+  },
+  "As'ad Wahda": {
+    lyricist: "Salama Ali (سلامة علي)",
+    form: "Celebratory Pop-Tarab Hit (أغنية إيقاعية عصرية)",
+    backstory: "Composed by Mohamed Yehia in 2012 on lyrics by Salama Ali, 'As'ad Wahda' ('Happiest Woman') became a wedding and radio staple across the Arab world, infused with warm Cairene phrasing in Maqam Bayati."
+  },
+  "Halet Hob": {
+    lyricist: "Nader Abdallah (نادر عبد الله)",
+    form: "Sweeping Romantic Anthem (أغنية رومانسية)",
+    backstory: "Released in 2014 on Arabic lyrics by Nader Abdallah, 'Halet Hob' ('A State of Love') became one of the defining Arabic romantic songs of the 2010s in smooth Maqam Kurd on D."
+  },
+  "Hob Kol Hayati": {
+    lyricist: "Ahmad Madi (أحمد ماضي)",
+    form: "Joyous Lebanese Romantic Hit (أغنية لبنانية)",
+    backstory: "Composed by Ziad Bourji in 2014 on lyrics by Ahmad Madi, 'Hob Kol Hayati' ('Love of My Whole Life') sparkles with Lebanese melodic charm in bright Maqam Rast on C."
+  },
+  "Ila Kol Elli Bihebbouni": {
+    lyricist: "Shadi Nour (شادي نور)",
+    form: "Triumphant Personal Anthem (أغنية وجدانية معاصرة)",
+    backstory: "Composed by Mohamed Yehia in 2018 on lyrics by Shadi Nour, 'Ila Kol Elli Bihebbouni' ('To Everyone Who Loves Me') served as Elissa's deeply personal message of gratitude and resilience in bright Maqam Ajam."
+  },
+  "Law Ta'rafoh": {
+    lyricist: "Nader Abdallah (نادر عبد الله)",
+    form: "Poetic Ballad of Longing (أغنية طربية)",
+    backstory: "Composed by Tamer Ali in 2006 on lyrics by Nader Abdallah, 'Law Ta'rafoh' ('If You Knew Him') channels quiet heartbreak through the microtonal intervals of Maqam Saba on D."
+  },
+  "Kermalak": {
+    lyricist: "Marwan Khoury (مارون خوري)",
+    form: "Dramatic Lebanese Ballad (أغنية درامية)",
+    backstory: "Written and composed by Marwan Khoury in 2004, 'Kermalak' ('For Your Sake') pairs passionate poetic devotion with vibrant augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Aaks Elli Shayfenha": {
+    lyricist: "Amir Teima (أمير طعيمة)",
+    form: "Dramatic Biographical Ballad (أغنية درامية)",
+    backstory: "Composed by Walid Saad in 2016 on lyrics by Amir Teima, 'Aaks Elli Shayfenha' ('The Opposite of What They See') explores the private vulnerability behind public fame in Maqam Nahawand."
+  },
+  "Ya Mrayti": {
+    lyricist: "Ahmad Madi (أحمد ماضي)",
+    form: "Introspective Ballad (أغنية وجدانية)",
+    backstory: "Composed by Salah El Kurdi in 2014 on lyrics by Ahmad Madi, 'Ya Mrayti' ('O My Mirror') highlights Elissa's subtle emotional delivery over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Min Awal Dekika (with Saad Lamjarred)": {
+    lyricist: "Amir Teima (أمير طعيمة)",
+    form: "Record-Breaking Pan-Arab Duet (دويتو عربي معاصر)",
+    backstory: "Composed by Rami Gamal in 2022 on lyrics by Amir Teima, 'Min Awal Dekika' ('From the First Minute') united Elissa and Moroccan star Saad Lamjarred in a historic streaming phenomenon pairing lower Bayati on D with Hijaz on G (Bayati Shuri)."
+  },
+    "Ya Mareq Al-Tawahin": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Rahbani Theatrical Folk Anthem (أغنية مسرحية رحبانية)",
+    backstory: "Written and composed by the Rahbani Brothers in 1966, 'Ya Mareq Al-Tawahin' ('O Passerby at the Watermills') became Nasri Shamseddine's signature song across the Arab world, showcasing his commanding Chouf mountain baritone in vibrant Maqam Bayati on D."
+  },
+  "Mahboubeti Libnan": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lebanese Patriotic Anthem (نشيد وطني لبناني)",
+    backstory: "Composed by the Rahbani Brothers in 1970, 'Mahboubeti Libnan' ('My Beloved Lebanon') unites majestic orchestral brass with Nasri Shamseddine's noble, resonant vocal delivery in Maqam Rast on C."
+  },
+  "Dabket Libnan (La'younak Ya Libnan)": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Baalbek Festival Dabke Anthem (دبكة مهرجانات بعلبك)",
+    backstory: "Performed at the Baalbek International Festival in 1968, 'Dabket Libnan' exemplifies Nasri Shamseddine's legendary stage presence as the towering pillar of Rahbani musical theater in Maqam Bayati."
+  },
+  "Badi'a (Ya Bint El-Jiran)": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Lebanese Village Folk Classic (أغنية فولكلورية لبنانية)",
+    backstory: "Composed by Philemon Wehbe in 1972 on witty lyrics by Maroun Karam, 'Badi'a' captures the humor and warmth of Lebanese village life in bright, buoyant Maqam Rast."
+  },
+  "Tla'i Ya Arousa": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lebanese Mountain Wedding Anthem (زفة عروس لبنانية)",
+    backstory: "Composed by the Rahbani Brothers in 1967, 'Tla'i Ya Arousa' ('Step Forth, O Bride') remains an indispensable wedding procession anthem across Lebanon and the Levant in bright Maqam Ajam."
+  },
+  "Nihna Wel Qamar Jiran (Duet with Fairuz)": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Rahbani Theatrical Classic (أغنية مسرحية)",
+    backstory: "Composed by the Rahbani Brothers in 1965, this poetic dialogue pairs pastoral moonlit imagery with sweeping orchestral strings in minor-toned Maqam Nahawand."
+  },
+  "Ya Teir El-Werwar": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Pastoral Rahbani Ballad (أغنية رحبانية)",
+    backstory: "Composed by the Rahbani Brothers in 1971, 'Ya Teir El-Werwar' ('O Bee-Eater Bird') highlights the lyrical tenderness beneath Nasri Shamseddine's powerful baritone in smooth Maqam Kurd."
+  },
+  "Mawal Ataba & Mijana (Jabal Libnan)": {
+    lyricist: "Traditional Mount Lebanon Zajal (موال عتابا وميجانا جبلي)",
+    form: "Improvised Mount Lebanon Mawwal (موال جبلي)",
+    backstory: "Recorded in 1969, this free-rhythm Ataba and Mijana showcase honors Nasri Shamseddine's roots in Joun (Chouf), displaying breathtaking vocal projection in Maqam Bayati on D."
+  },
+  "Hallaqitlak B'il-Mandi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Rahbani Musical Theater Piece (أغنية مسرحية)",
+    backstory: "Composed by the Rahbani Brothers in 1973, this theatrical ensemble number blends dramatic storytelling with expressive phrasing in Maqam Nahawand on D."
+  },
+  "Ya Dar Douri Fina": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Festive Village Circle Dance (أغنية فولكلورية)",
+    backstory: "Composed by the Rahbani Brothers in 1974, 'Ya Dar Douri Fina' celebrates communal homecoming over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Khatem El-Sabr": {
+    lyricist: "Zaki Nassif (زكي ناصيف)",
+    form: "Classical Lebanese Tarab Song (أغنية طربية لبنانية)",
+    backstory: "Written and composed by Lebanese folkloric master Zaki Nassif in 1975, 'Khatem El-Sabr' channels quiet dignity and endurance through the poignant intervals of Maqam Saba on D."
+  },
+  "Bayya' El-Khawatem (El-Mukhtar)": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Theatrical Character Aria (أغنية من مسرحية بياع الخواتم)",
+    backstory: "Created for the iconic 1964 Rahbani musical 'Bayya' El-Khawatem' ('The Ring Seller'), Nasri Shamseddine's portrayal of the village Mukhtar became legendary in Arabic theater, driven by bold Maqam Hijaz on D."
+  },
+  "Shams El-Shamousa": {
+    lyricist: "Zaki Nassif (زكي ناصيف)",
+    form: "Lebanese Harvest & Dawn Anthem (أغنية فولكلورية)",
+    backstory: "Composed by Zaki Nassif in 1972, 'Shams El-Shamousa' radiates morning optimism and Lebanese mountain camaraderie in bright Maqam Ajam."
+  },
+  "Al-Quds El-Atiqa (Tribute)": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Rahbani Village Travel Song (أغنية رحبانية)",
+    backstory: "Composed by the Rahbani Brothers in 1969 ('Ya Rayhin A Kfar Hala'), this beloved ensemble piece sparkles with authentic quarter-tone intervals in Maqam Sikah."
+  },
+  "A'tini El-Ghena'": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Lebanese Tarab Masterpiece (أغنية طربية)",
+    backstory: "Composed by Philemon Wehbe in 1977 on lyrics by Maroun Karam, 'A'tini El-Ghena'' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+    "Khodni Ma'ak": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Iconic Lebanese Musical Theater Ballad (أغنية مسرحية خالدة)",
+    backstory: "Written and directed by Romeo Lahoud in 1978, 'Khodni Ma'ak' ('Take Me With You') became Salwa Al Katrib's immortal signature masterpiece—celebrated across generations (including by her daughter Aline Lahoud)—in sweeping Maqam Nahawand."
+  },
+  "Alouly El-Eid": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Lebanese Festive Classic (أغنية العيد والفرح)",
+    backstory: "Created for Romeo Lahoud's musical theater stage in 1976, 'Alouly El-Eid' ('They Told Me It's Eid') radiates warmth, nostalgia, and festive Lebanese joy in bright Maqam Ajam."
+  },
+  "Ya Habibi": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Theatrical Romantic Ballad (أغنية من مسرحية بنت الجبل)",
+    backstory: "Introduced in the landmark 1977 musical 'Bint El-Jabal' at the Casino du Liban, 'Ya Habibi' showcases Salwa Al Katrib's crystalline soprano phrasing in smooth Maqam Kurd on D."
+  },
+  "Aatini El-Nay (Bint El-Jabal Suite)": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Musical Theater Centerpiece (أغنية مسرحية لبنانية)",
+    backstory: "Written for the 1977 hit musical 'Bint El-Jabal', this signature number celebrates Lebanese mountain pride and poetic wit over lively rhythms in Maqam Bayati on D."
+  },
+  "Tal El-Sahar": {
+    lyricist: "Elias Rahbani (إلياس الرحباني)",
+    form: "1970s Lebanese Pop-Theater Classic (أغنية لبنانية)",
+    backstory: "Written and composed by Elias Rahbani in 1975, 'Tal El-Sahar' ('The Evening Grew Long') pairs sparkling orchestral arrangements with crisp quarter-tone intervals in Maqam Rast on C."
+  },
+  "La Tinsani": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Theatrical Romantic Aria (أغنية مسرحية)",
+    backstory: "Composed for Romeo Lahoud's stage repertoire in 1979, 'La Tinsani' ('Do Not Forget Me') surrounds Salwa Al Katrib's tender vocal delivery with lush strings in Maqam Nahawand on D."
+  },
+  "Shou Fi Khalf El-Bahr": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Lyrical Stage Ballad (أغنية من مسرحية ياسمين)",
+    backstory: "Performed in the 1980 musical 'Yasmine', 'Shou Fi Khalf El-Bahr' ('What Lies Beyond the Sea?') highlights Salwa's effortless legato control in smooth Maqam Kurd."
+  },
+  "Ya Qamar": {
+    lyricist: "Zaki Nassif (زكي ناصيف)",
+    form: "Folk-Theatrical Song (أغنية فولكلورية)",
+    backstory: "Composed by Zaki Nassif in 1974, 'Ya Qamar' ('O Moon') blends traditional Mount Lebanon melodic warmth with Salwa Al Katrib's poised diction in Maqam Bayati."
+  },
+  "Singari": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Breakthrough Musical Theater Aria (أغنية من مسرحية سنجاري)",
+    backstory: "Written for the 1974 musical 'Singari', this breakout showpiece introduced Salwa Al Katrib as the leading lady of Lebanese musical theater in bright Maqam Rast on C."
+  },
+  "Wada'an Ya Habibi": {
+    lyricist: "Elias Rahbani (إلياس الرحباني)",
+    form: "Theatrical Farewell Aria (أغنية درامية)",
+    backstory: "Composed by Elias Rahbani in 1981, 'Wada'an Ya Habibi' ('Farewell, My Love') channels poignant dramatic emotion through the microtonal intervals of Maqam Saba on D."
+  },
+  "Mawal Libnani (Ya Leil)": {
+    lyricist: "Traditional Mount Lebanon Verse (موال لبناني تراثي)",
+    form: "Improvised Stage Mawwal (موال مسرحي)",
+    backstory: "Performed live on stage in 1978, this free-rhythm mawwal demonstrates Salwa Al Katrib's conservatory-trained vocal agility over the E half-flat scale of Maqam Huzam."
+  },
+  "Ya Marhaba": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Theatrical Welcome Chorus (أغنية ترحيب مسرحية)",
+    backstory: "Composed for Romeo Lahoud's stage production in 1982, 'Ya Marhaba' radiates Lebanese hospitality and ensemble energy in bright Maqam Ajam."
+  },
+  "Fi Al-Layl": {
+    lyricist: "Elias Rahbani (إلياس الرحباني)",
+    form: "Dramatic Nocturnal Piece (أغنية ليلية)",
+    backstory: "Composed by Elias Rahbani in 1976, 'Fi Al-Layl' ('In the Night') pairs dramatic orchestral swells with vibrant augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Hakaya El-Qamar": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Theatrical Romance (أغنية مسرحية)",
+    backstory: "Composed in 1984, 'Hakaya El-Qamar' ('Tales of the Moon') showcases Salwa Al Katrib's refined phrasing and authentic quarter-tone control in Maqam Sikah."
+  },
+  "Libnan Ya Qit'at Sama": {
+    lyricist: "Romeo Lahoud (روميو لحود)",
+    form: "Patriotic Stage Finale (نشيد وطني مسرحي)",
+    backstory: "Composed in 1985 as a stirring theatrical tribute to Lebanon, 'Libnan Ya Qit'at Sama' pairs a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
   }
   };
 
