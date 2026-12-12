@@ -95,66 +95,4296 @@
       form: "Long-Form Orchestral Tarab (أغنية طويلة)",
       backstory: "Composed by Baligh Hamdi in 1969, its iconic orchestral overture blends symphonic strings, accordion, and qanun solo breaks before Umm Kulthum enters on a radiant Maqam Nahawand."
     },
-    "Aatini Al Nay Wa Ghanni": {
-      lyricist: "Gibran Khalil Gibran (جبران خليل جبران)",
-      form: "Philosophical Qasida (قصيدة فلسفية)",
-      backstory: "Adapted from Gibran's poem 'Al-Mawakib' (The Processions) and set to music by Najib Hankash, Fairuz's crystalline delivery turns the reed flute (Nay) into a symbol of eternal spiritual freedom."
-    },
-    "Li Beirut": {
-      lyricist: "Joseph Harb (جوزيف حرب)",
-      form: "Symphonic Elegy / Anthem (نشيد أوبرالي)",
-      backstory: "Set by the Rahbani school over the Adagio movement of Joaquín Rodrigo's Concierto de Aranjuez, this deeply moving tribute to Beirut became an enduring symbol of resilience across the Arab world."
-    },
-    "Al-Rabie": {
-      lyricist: "Mamoun El-Shenawy (مأمون الشناوي)",
-      form: "Seasonal Tarab Suite (قصيدة غنائية)",
-      backstory: "Composed and sung by Farid Al Atrash in 1949, 'Spring' showcases his virtuosic oud phrasing and multi-maqam storytelling across changing seasons and emotions."
-    },
+    "Siret El Hob": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1964, this luminous Maqam Sikah classic became famous for its playful qanun-and-accordion call-and-response and Umm Kulthum's effortless, joyful improvisation."
+  },
+  "El Hob Kolloh": {
+    lyricist: "Ahmed Shafik Kamel (أحمد شفيق كامل)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Premiered in 1971 with music by Baligh Hamdi, 'El Hob Kolloh' opens with triumphant brass and string fanfares in Maqam Rast on C, celebrating unconditional love with commanding vocal radiance."
+  },
+  "Fakkarouni": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed Abdelwahab in 1966, this grand work pairs sweeping symphonic overtures in Maqam Rast with intimate, reflective vocal passages reminiscing on a past love."
+  },
+  "Amal Hayati": {
+    lyricist: "Ahmed Shafik Kamel (أحمد شفيق كامل)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Marking the third collaboration between Umm Kulthum and Mohammed Abdelwahab in 1965, 'Amal Hayati' radiates optimism through its bright Maqam Ajam melody and lush romantic strings."
+  },
+  "Baeed Annak": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1965, its unforgettable nay and string introduction in Maqam Bayati sets the stage for one of Umm Kulthum's most beloved live concert staples."
+  },
+  "Ghanili Shwayya Shwayya": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Taqtuqa / Folk-Tarab Gem (طقطوقة)",
+    backstory: "Written for the 1945 film 'Sallama' and composed by Zakariya Ahmad, this pure Maqam Rast gem captures authentic Cairene folk spirit and remains a cornerstone of Arabic vocal training."
+  },
+  "Enta El Hob": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed Abdelwahab in 1965 on lyrics by lifelong collaborator Ahmed Rami, this deeply expressive Maqam Bayati work balances modern orchestration with intricate traditional takht solos."
+  },
+  "Daret El Ayam": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Released in 1970 with music by Mohammed Abdelwahab, 'Daret El Ayam' launches with dramatic accordion and string phrasing in Maqam Nahawand before unfolding into soaring tarab refrains."
+  },
+  "Arouh Le Meen": {
+    lyricist: "Abdel Moneim El-Sebai (عبد المنعم السباعي)",
+    form: "Classical Monologue / Tarab (مونولوج غنائي)",
+    backstory: "Composed by Riad Al Sunbati in 1958, this soulful Maqam Rast meditation showcases Umm Kulthum's unmatched ability to convey quiet vulnerability and spiritual longing."
+  },
+  "Lessah Faker": {
+    lyricist: "Abdel Fattah Mostafa (عبد الفتاح مصطفى)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Riad Al Sunbati in 1960, 'Lessah Faker' begins with a tender Maqam Ajam melody that seamlessly modulates into emotional Huzam refrains as memories resurface."
+  },
+  "Fat El Ma'ad": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Premiered in 1967 with music by Baligh Hamdi, this rhythmic Maqam Sikah tour de force pairs punchy brass accents with defiant, high-energy vocal lines."
+  },
+  "Hazihi Laylati": {
+    lyricist: "George Jordac (جورج جرداق)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Mohammed Abdelwahab in 1968 from verses by Lebanese poet George Jordac, 'Hazihi Laylati' sets passionate classical Arabic poetry against a dramatic Maqam Kurd backdrop."
+  },
+  "Habib El Alb": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Classical Tarab (أغنية طربية)",
+    backstory: "Composed by Riad Al Sunbati in 1961 on poetic verses by Ahmed Rami, this refined Maqam Bayati piece highlights traditional Cairene phrasing and subtle dynamic shading."
+  },
+  "Rubaiyat Al Khayyam": {
+    lyricist: "Omar Khayyam / Trans. Ahmed Rami (عمر الخيام / ترجمة أحمد رامي)",
+    form: "Philosophical Qasida (قصيدة فلسفية)",
+    backstory: "Composed by Riad Al Sunbati in 1950 from Ahmed Rami's celebrated Arabic translation of Omar Khayyam's quatrains, rendering existential philosophy in contemplative Maqam Rast."
+  },
+  "Ana Fi Intizarak": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Taqtuqa / Takht Classic (طقطوقة)",
+    backstory: "Composed by Zakariya Ahmad in 1943, this timeless Maqam Hijaz favorite captures the restless anticipation of waiting for a beloved with vivid colloquial imagery."
+  },
+  "El Ahat": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Extended Takht Tarab (أغنية طربية)",
+    backstory: "Created in 1943 by Zakariya Ahmad and Bayram Al-Tunisi, 'El Ahat' is famed for its extended live improvisations on Maqam Huzam and Umm Kulthum's expressive command of vocal sighs."
+  },
+  "Hayyart Albi Ma'ak": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Riad Al Sunbati in 1961, this lyrical Maqam Nahawand masterpiece features an intimate musical conversation between solo violin, qanun, and Umm Kulthum's voice."
+  },
+  "Zalamna El Hob": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1962, 'Zalamna El Hob' draws on the poignant diminished-fourth intervals of Maqam Saba to reflect on heartbreak and misunderstanding."
+  },
+  "Hobb Eih": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed in 1960 when Baligh Hamdi was still a rising young musician, 'Hobb Eih' launched his historic partnership with Umm Kulthum through its vibrant Maqam Bayati energy."
+  },
+  "Ansak Ya Salam": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1961, this spirited Maqam Rast anthem became legendary for its lively takht improvisations and playful audience interaction during Thursday night concerts."
+  },
+  "Es'al Rouhak": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed El Mougi in 1970, this theatrical masterpiece moves through rich Maqam Huzam modulations as Umm Kulthum delivers a dramatic monologue of reproach."
+  },
+  "Lil-Sabr Hodoud": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed El Mougi in 1964, 'Lil-Sabr Hodoud' builds suspense with tense rhythmic ostinatos in Maqam Nahawand before erupting into soaring vocal climaxes."
+  },
+  "Raq El Habib": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Modernist Takht Masterwork (أغنية طربية)",
+    backstory: "Composed by Mohammed El Qasabgi in 1941, 'Raq El Habib' revolutionized Arabic song structure with its delicate Maqam Nahawand lyricism, subtle tempo shifts, and orchestral color."
+  },
+  "Ya Msaharni": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Marked the sole collaboration between Umm Kulthum and composer Sayed Mekawy in 1972, blending warm, conversational Maqam Rast phrasing with authentic Cairene folk charm."
+  },
+  "Leilet Hob": {
+    lyricist: "Ahmed Shafik Kamel (أحمد شفيق كامل)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Recorded in 1973 with music by Mohammed Abdelwahab, 'Leilet Hob' stands as Umm Kulthum's final studio recording, opening in lush Maqam Nahawand on D."
+  },
+  "Agghadan Alqak": {
+    lyricist: "Al-Hadi Adam (الهادي آدم)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Set to verses by Sudanese poet Al-Hadi Adam and composed by Mohammed Abdelwahab in 1971, this radiant Maqam Ajam qasida overflows with joyful anticipation."
+  },
+  "El Ward Gamil": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Film Song / Takht Classic (أغنية سينمائية)",
+    backstory: "Composed by Zakariya Ahmad for the 1946 film 'Fatma', this beloved ode to nature pairs Bayram Al-Tunisi's imagery with sweet, flowing Maqam Huzam phrasing."
+  },
+  "Oulouli": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Classical Tarab (أغنية طربية)",
+    backstory: "Composed by Riad Al Sunbati in 1957, 'Oulouli' showcases classical Maqam Bayati phrasing with expressive improvisational cadences."
+  },
+  "Awedt Eini": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Riad Al Sunbati in 1958, this serene Maqam Kurd masterpiece explores quiet devotion and acceptance through poised, unhurried melodic development."
+  },
+  "Dalili Ehtar": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Riad Al Sunbati in 1955, 'Dalili Ehtar' highlights Umm Kulthum's extraordinary breath control and subtle dynamic shading within Maqam Kurd."
+  },
+  "Sahran Liwahdi": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Classical Monologue (مونولوج غنائي)",
+    backstory: "Composed by Riad Al Sunbati in 1950, this nocturnal Maqam Saba meditation evokes the stillness of late-night solitude and unspoken longing."
+  },
+  "Ya Zalemni": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Premiered in 1954 with music by Riad Al Sunbati, 'Ya Zalemni' became one of Umm Kulthum's greatest live concert triumphs, celebrated for its ecstatic Maqam Kurd improvisations."
+  },
+  "Gaddedt Hobbak Leih": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Riad Al Sunbati in 1952, this rhythmic Maqam Nahawand classic stages a poignant dialogue between Umm Kulthum's voice and the traditional takht."
+  },
+  "Haseebak Lil-Zaman": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Riad Al Sunbati in 1962, 'Haseebak Lil-Zaman' pairs dignified Maqam Bayati melodies with classic qanun taqasim and measured emotional restraint."
+  },
+  "Thawrat Al-Shakk": {
+    lyricist: "Prince Abdullah Al-Faisal (الأمير عبد الله الفيصل)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Riad Al Sunbati in 1962 from verses by Saudi poet Prince Abdullah Al-Faisal, capturing inner turmoil and jealousy through turbulent Maqam Nahawand shifts."
+  },
+  "Arak Asiyya Al-Dam'i": {
+    lyricist: "Abu Firas Al-Hamdani (أبو فراس الحمداني)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Setting 10th-century Abbasid poet Abu Firas al-Hamdani's timeless verses to music by Riad Al Sunbati in 1964, this noble Maqam Bayati qasida exemplifies classical Arabic pride and tenderness."
+  },
+  "Nahj Al-Burda": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Devotional Qasida (قصيدة دينية)",
+    backstory: "Composed by Riad Al Sunbati in 1946 from Prince of Poets Ahmed Shawqi's famous panegyric, 'Nahj Al-Burda' elevates devotional poetry through reverent Maqam Rast modulations."
+  },
+  "Salou Qalbi": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Riad Al Sunbati in 1946 on verses by Ahmed Shawqi, this monumental qasida blends spiritual gravity and philosophical reflection with soaring Maqam Rast refrains."
+  },
+  "Wulida Al-Huda": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Devotional Qasida (قصيدة دينية)",
+    backstory: "Composed by Riad Al Sunbati in 1949 from Ahmed Shawqi's celebratory poem on the birth of the Prophet, anchored in luminous, uplifting Maqam Rast."
+  },
+  "Al-Qalb Ya'shaq Kull Gamil": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Devotional Song (أنشودة روحية)",
+    backstory: "Composed by Riad Al Sunbati in 1971 from Bayram Al-Tunisi's spiritual lyrics, this late-career masterpiece radiates serene devotion in pure Maqam Bayati."
+  },
+  "Min Agl Einayk": {
+    lyricist: "Prince Abdullah Al-Faisal (الأمير عبد الله الفيصل)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Riad Al Sunbati in 1972, this late-career qasida pairs Prince Abdullah Al-Faisal's romantic verses with poised, aristocratic Maqam Rast phrasing."
+  },
+  "El Amal": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Composed by Zakariya Ahmad in 1946, 'El Amal' weaves the yearning of Maqam Saba with uplifting Bayati passages celebrating resilience and hope."
+  },
+  "Hulm": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Extended Takht Tarab (أغنية طربية)",
+    backstory: "Composed by Zakariya Ahmad in 1946, 'Hulm' is treasured by tarab connoisseurs for its dreamlike Maqam Bayati atmosphere and expansive vocal improvisations."
+  },
+  "El Awwila Fil Gharam": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Taqtuqa / Takht Classic (طقطوقة)",
+    backstory: "Composed by Zakariya Ahmad in 1944, this playful, rhythmic Cairene classic in Maqam Bayati encapsulates the wit and warmth of the golden takht era."
+  },
+  "Howa Sahih El Hawa Ghallab": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Long-Form Tarab (أغنية طويلة)",
+    backstory: "Marking the final collaboration between Umm Kulthum and Zakariya Ahmad in 1960, its iconic Maqam Saba opening remains one of the most recognizable phrases in Arabic music."
+  },
+  "Ya Toul Azabi": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Classical Takht Song (أغنية طربية)",
+    backstory: "Composed by Zakariya Ahmad in 1940 on lyrics by Ahmed Rami, this traditional takht work showcases authentic Maqam Sikah phrasing from Umm Kulthum's classical period."
+  },
+  "Hakim Oyounak": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1973, 'Hakim Oyounak' was the final song Baligh wrote for Umm Kulthum, blending Maqam Bayati with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Aatini El Nay Wa Ghanni": {
+    lyricist: "Gibran Khalil Gibran (جبران خليل جبران)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Drawn from Gibran Khalil Gibran's philosophical poem 'Al-Mawakib' and set to music by Najib Hankash in 1966, this serene Maqam Nahawand piece showcases the pastoral breath of the nay flute."
+  },
+  "Nassam Alayna El Hawa": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Modernist Levantine Song (أغنية رحبانية)",
+    backstory: "Premiered in 1967, this iconic anthem of longing and exile pairs Fairuz's crystalline upper register with an unforgettable Maqam Kurd melody that became a symbol of home across the Arab world."
+  },
+  "Bahebbak Ya Lebnan": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Patriotic Orchestral Anthem (نشيد وطني)",
+    backstory: "Written and composed by the Rahbani Brothers in 1976 during the early years of the Lebanese Civil War, this soaring Maqam Nahawand anthem became an enduring emblem of resilience and devotion to Lebanon."
+  },
+  "Kifak Inta": {
+    lyricist: "Ziad Rahbani (زياد رحباني)",
+    form: "Contemporary Jazz-Oriental Song (أغنية معاصرة)",
+    backstory: "Released in 1991 as the title track of Fairuz's landmark collaboration with her son Ziad Rahbani, its conversational lyrics and jazz-inflected Maqam Nahawand harmonies redefined modern Arabic pop."
+  },
+  "Sa'alouni El Nas": {
+    lyricist: "Mansour Rahbani (منصور رحباني)",
+    form: "Theatrical Ballad (أغنية مسرحية)",
+    backstory: "Composed in 1973 by a 17-year-old Ziad Rahbani while his father Assi Rahbani was hospitalized during the staging of 'Al-Mahatta', this deeply moving Maqam Bayati ballad marked Ziad's debut for his mother."
+  },
+  "Ana La Habibi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Romantic Ballad (أغنية عاطفية)",
+    backstory: "Introduced in 1967, 'Ana La Habibi' exemplifies the Rahbani Brothers' gift for intimate, poetic songwriting, setting tender devotion against a smooth Maqam Kurd accompaniment."
+  },
+  "Habbaytak Bel Saif": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Chanson-Inspired Ballad (أغنية رحبانية)",
+    backstory: "Composed in 1970, this melancholic autumn classic blends French chanson elegance with Levantine Maqam Nahawand lyricism, tracing a love that fades with the passing seasons."
+  },
+  "Zahrat Al Mada'en": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Symphonic Choral Ode (قصيدة سيمفونية)",
+    backstory: "Composed immediately following the June 1967 war and premiered at the Cedars Festival, this monumental ode to Jerusalem opens in solemn Maqam Rast before building into a stirring choral hymn."
+  },
+  "Kan El Zaman W Kan": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Narrative Folk Ballad (موال وقصة غنائية)",
+    backstory: "Featured in the 1968 musical film 'Bint El-Hares', this storybook ballad weaves rural Levantine folklore with poetic Maqam Nahawand modulations."
+  },
+  "Li Beirut": {
+    lyricist: "Joseph Harb (جوزيف حرب)",
+    form: "Elegiac Orchestral Song (أغنية رثائية)",
+    backstory: "Recorded in 1984 with lyrics by Lebanese poet Joseph Harb set to the Adagio from Joaquín Rodrigo's 'Concierto de Aranjuez', 'Li Beirut' became the definitive musical elegy for war-torn Beirut."
+  },
+  "Shadi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Allegorical Folk Song (أغنية رمزية)",
+    backstory: "Released in 1971, 'Shadi' contrasts lively Levantine folk rhythms in Maqam Bayati with the haunting story of a young boy lost to the violence of war."
+  },
+  "Shatti Ya Deni": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Pastoral Folk Song (أغنية فولكلورية)",
+    backstory: "Composed in 1965, this joyous winter song celebrates the arrival of life-giving rain and rural harvest abundance through a radiant Maqam Ajam melody."
+  },
+  "Ya Tayr": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Levantine Folk-Tarab (أغنية تراثية مطورة)",
+    backstory: "Composed in 1962, 'Ya Tayr' draws on traditional Levantine mountain song forms in Maqam Bayati, showcasing the effortless clarity and agility of Fairuz's upper register."
+  },
+  "Bint El Shalabiya": {
+    lyricist: "Traditional / Arr. Rahbani Brothers (تراث / الأخوين رحباني)",
+    form: "Traditional Levantine Song (أغنية تراثية)",
+    backstory: "Arranged by the Rahbani Brothers in 1957 from a beloved Levantine traditional melody, its crisp rhythm and bright Maqam Nahawand phrasing introduced Fairuz to audiences across the Arab world."
+  },
+  "Bektoub Ismak Ya Habibi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lyrical Ballad (أغنية عاطفية)",
+    backstory: "Premiered in 1971, this tender love song pairs evocative imagery of writing a beloved's name on the trees and sky with a warm, flowing Maqam Kurd melody."
+  },
+  "Al-Bosta": {
+    lyricist: "Ziad Rahbani (زياد رحباني)",
+    form: "Oriental Funk / Theatrical Groove (أغنية إيقاعية حديثة)",
+    backstory: "Featured on the 1979 album 'Wahdon', Ziad Rahbani's funky, syncopated Maqam Bayati arrangement turns a humorous bus ride through northern Lebanese villages into a rhythmic tour de force."
+  },
+  "Rej'et El Shatwiyyi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Seasonal Ballad (أغنية رحبانية)",
+    backstory: "Composed in 1972, this atmospheric winter ballad wraps memories of past companionship in warm orchestral Maqam Nahawand harmonies."
+  },
+  "Oudak Rannan": {
+    lyricist: "Ziad Rahbani (زياد رحباني)",
+    form: "Acoustic Tarab Tribute (أغنية طربية حديثة)",
+    backstory: "Composed by Ziad Rahbani in 1979, 'Oudak Rannan' pays affectionate homage to the classical Arabic oud, anchoring Fairuz's poised vocal lines in pure Maqam Rast on C."
+  },
+  "Sanarja'u Yawman": {
+    lyricist: "Harun Hashim Rashid (هارون هاشم رشيد)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by the Rahbani Brothers in 1957 from verses by Palestinian poet Harun Hashim Rashid, this resolute Maqam Hijaz qasida became an enduring hymn of return."
+  },
+  "Habbaytak Ta Nsit El Nawm": {
+    lyricist: "Joseph Harb (جوزيف حرب)",
+    form: "Jazz-Orchestral Ballad (أغنية أوركسترالية حديثة)",
+    backstory: "From the groundbreaking 1979 album 'Wahdon', Ziad Rahbani sets Joseph Harb's poetic lyrics over lush strings, brass, and jazz piano harmonies rooted in Maqam Kurd."
+  },
+  "Ya Ana Ya Ana": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Classical-Oriental Adaptation (اقتباس كلاسيكي)",
+    backstory: "Created in 1972 by adapting the opening theme of Wolfgang Amadeus Mozart's Symphony No. 40 into sparkling Maqam Nahawand on D, highlighting Fairuz's agile vocal precision."
+  },
+  "Lamma Bada Yatathanna": {
+    lyricist: "Traditional Andalusian Muwashshah (موشح أندلسي تراثي)",
+    form: "Andalusian Muwashshah (موشح)",
+    backstory: "Recorded in 1966 for the film 'Safar Barlik', Fairuz's luminous interpretation of this classical Andalusian muwashshah in 10/8 Samai Thaqil rhythm introduced the form to a modern global audience."
+  },
+  "Jadaka Al-Ghaithu": {
+    lyricist: "Lisan Al-Din Ibn Al-Khatib (لسان الدين بن الخطيب)",
+    form: "Andalusian Muwashshah (موشح أندلسي)",
+    backstory: "Setting 14th-century Granadan poet Lisan al-Din Ibn al-Khatib's celebrated verses in refined Maqam Nahawand, Fairuz recorded this muwashshah in 1966 with delicate chamber orchestration."
+  },
+  "Wa Habibi": {
+    lyricist: "Traditional Syriac-Byzantine Hymn / Arr. Rahbani (ترنيمة تقليدية)",
+    form: "Sacred Good Friday Hymn (ترنيمة دينية)",
+    backstory: "Recorded in 1962 as part of Fairuz's Good Friday sacred repertoire, this meditative Maqam Bayati hymn showcases the spiritual purity and stillness of her voice."
+  },
+  "Fayeq Ya Hawa": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Festival Pastoral Song (أغنية مهرجانات)",
+    backstory: "Premiered in 1968, this breezy Maqam Rast classic captures the sunlit nostalgia of Lebanese summer festivals and open-air village evenings."
+  },
+  "Ya Karm El Alali": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lebanese Mountain Folk Song (أغنية جبلية)",
+    backstory: "Composed by Philemon Wehbe in 1963, 'Ya Karm El Alali' pairs earthy Lebanese mountain folk spirit in Maqam Bayati with Fairuz's soaring vocal clarity."
+  },
+  "Tala'ali El Baki": {
+    lyricist: "Joseph Harb (جوزيف حرب)",
+    form: "Levantine Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Philemon Wehbe in 1971 on lyrics by Joseph Harb, this deeply expressive ballad leans into the microtonal pathos of Maqam Saba."
+  },
+  "Aswaret El Arous": {
+    lyricist: "Joseph Harb (جوزيف حرب)",
+    form: "Traditional Bridal Folk Song (أغنية أعراس تراثية)",
+    backstory: "Composed by Philemon Wehbe in 1965, this celebratory bridal song rests on the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "Shayef El Bahr Shou Kbir": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lyrical Ballad (أغنية عاطفية)",
+    backstory: "Composed in 1969, this expansive Maqam Ajam classic measures the immensity of love against the vastness of the Mediterranean sea and sky."
+  },
+  "Sawah (La Inta Habibi)": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Theatrical Dramatic Song (أغنية مسرحية)",
+    backstory: "Introduced in 1965, 'La Inta Habibi' unfolds with dramatic string countermelodies in Maqam Nahawand as the singer confronts sudden estrangement."
+  },
+  "Addeish Kan Fi Nas": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Poetic Ballad (أغنية رحبانية)",
+    backstory: "Composed by Ziad Rahbani in 1974 for the musical play 'Loulou', this reflective Maqam Nahawand piece contrasts bustling crowds with quiet personal solitude."
+  },
+  "Zourouni Kull Sana Marra": {
+    lyricist: "Younis Al-Qadi (يونس القاضي)",
+    form: "Classical Egyptian Taqtuqa (طقطوقة مصرية)",
+    backstory: "Recorded in 1966 as a tribute to Egyptian pioneer Sayed Darwish, Fairuz brings delicate chamber phrasing to this beloved Maqam Ajam classic."
+  },
+  "El Helwa Di": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Egyptian Folk-Theater Classic (طقطوقة تراثية)",
+    backstory: "Also part of Fairuz's 1966 homage to Sayed Darwish, 'El Helwa Di' celebrates early-morning Egyptian artisans with vibrant Maqam Hijaz energy."
+  },
+  "Ya Dara Douri Fina": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Village Dabke Song (أغنية دبكة)",
+    backstory: "Composed by Philemon Wehbe in 1972, this spirited Maqam Rast song evokes the circular energy of traditional Levantine village dabke dances."
+  },
+  "Kanou Ya Habibi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Folk-Inspired Orchestral Ballad (أغنية رحبانية)",
+    backstory: "Released in 1974, this nostalgic Rahbani arrangement adapts a Russian folk melody ('Polyushko-Polye') into dramatic minor-toned Maqam Nahawand."
+  },
+  "Beini W Beinak": {
+    lyricist: "Ziad Rahbani (زياد رحباني)",
+    form: "Bossa-Oriental Fusion (أغنية معاصرة)",
+    backstory: "Featured on the 1987 album 'Maarefti Feek', Ziad Rahbani pairs subtle bossa-nova rhythms with smooth Maqam Kurd phrasing."
+  },
+  "Sabah W Masa": {
+    lyricist: "Ziad Rahbani (زياد رحباني)",
+    form: "Chamber-Pop Ballad (أغنية معاصرة)",
+    backstory: "Released in 2001, 'Sabah W Masa' blends intimate acoustic chamber strings with understated, poetic Maqam Nahawand lyricism."
+  },
+  "Eh Fi Amal": {
+    lyricist: "Ziad Rahbani (زياد رحباني)",
+    form: "Contemporary Acoustic Song (أغنية معاصرة)",
+    backstory: "The title track of Fairuz's 2010 studio album, composed by Ziad Rahbani in breezy, optimistic Maqam Ajam."
+  },
+  "Is'alouni El Nas (Mawal Ya Mariam)": {
+    lyricist: "Traditional Hymn / Arr. Rahbani (ترنيمة مريمية)",
+    form: "Sacred Marian Hymn (ترنيمة دينية)",
+    backstory: "Recorded in 1965, this reverent Marian hymn highlights Fairuz's serene vocal control over the contemplative intervals of Maqam Sikah."
+  },
+  "Ya Rayeh": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Levantine Travel Ballad (أغنية سفر تراثية)",
+    backstory: "Composed in 1964, 'Ya Rayeh' draws on traditional Levantine travel songs in expressive Maqam Bayati on D."
+  },
+  "Raji'oun": {
+    lyricist: "Harun Hashim Rashid / Rahbani (هارون هاشم رشيد / الأخوين رحباني)",
+    form: "Early Orchestral Anthem (نشيد أوركسترالي)",
+    backstory: "Recorded in 1955, this early orchestral work sets themes of homeland and return to a resolute, driving Maqam Hijaz score."
+  },
+  "Bessaha": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Theatrical Village Song (أغنية مسرحية)",
+    backstory: "Composed in 1961, 'Bessaha Talaqayna' captures lively village-square storytelling anchored in bright Maqam Rast."
+  },
+  "Ya Qamar Ana Wiyyak": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Nocturnal Lyrical Ballad (أغنية ليلية)",
+    backstory: "Composed in 1963, this poetic nocturnal dialogue with the moon unfolds through gentle, intimate Maqam Nahawand phrasing."
+  },
+  "Am Be'tini El Shams": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Pastoral Morning Song (أغنية صباحية)",
+    backstory: "Composed in 1967, this sunlit pastoral song greets the morning with radiant Maqam Ajam optimism."
+  },
+  "Hanna El Sakran": {
+    lyricist: "Elias Rahbani (إلياس رحباني)",
+    form: "Theatrical Character Song (أغنية مسرحية)",
+    backstory: "Written and composed by Elias Rahbani in 1972, this lively theatrical portrait pairs witty storytelling with crisp Maqam Nahawand orchestration."
+  },
+  "Tayr El Warwar": {
+    lyricist: "Mansour Rahbani (منصور رحباني)",
+    form: "Folk-Orchestral Song (أغنية فولكلورية)",
+    backstory: "Composed by Elias Rahbani in 1973, 'Tayr El Warwar' blends traditional Levantine Maqam Bayati motifs with lush contemporary strings."
+  },
+  "Ya Mersal El Marasil": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lebanese Mountain Folk Song (أغنية جبلية)",
+    backstory: "Composed in 1966, this iconic mountain folk song in Maqam Bayati evokes messengers carrying letters across Lebanese valleys."
+  },
+  "Sa'altak Habibi": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Theatrical Ballad (أغنية مسرحية)",
+    backstory: "Featured in the 1973 musical play 'Al-Mahatta', this sweeping romantic ballad showcases Fairuz's lyrical poise in Maqam Kurd."
+  },
+  "Layali El Shimal": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Theatrical Ballad (أغنية مسرحية)",
+    backstory: "Also from the 1973 production 'Al-Mahatta', 'Layali El Shimal El Hazina' evokes northern Lebanese nights by pairing Maqam Bayati with Hijaz on G (Bayati Shuri)."
+  },
+  "Wahdon": {
+    lyricist: "Talal Haidar (طلال حيدر)",
+    form: "Symphonic Poetic Ode (قصيدة أوركسترالية)",
+    backstory: "The title piece of Fairuz and Ziad Rahbani's landmark 1979 album, setting Lebanese poet Talal Haidar's haunting verses to dramatic orchestral Maqam Nahawand."
+  },
+      "Al-Rabee' (Spring)": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Seasonal Orchestral Masterpiece (قصيدة غنائية طويلة)",
+    backstory: "Premiered in 1949, 'Al-Rabee'' is Farid Al Atrash's crowning seasonal opus, opening with an unforgettable solo oud taqsim in Maqam Nahawand that traces the cycle of nature and renewal across all four seasons."
+  },
+  "Awal Hamsa": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Symphonic Waltz & Tango Fusion (أغنية أوركسترالية)",
+    backstory: "Composed in 1949, 'Awal Hamsa' showcases Farid Al Atrash's pioneering fusion of European ballroom waltz and tango rhythms with lush Maqam Nahawand lyricism."
+  },
+  "Ya Zahratan Fi Khayali": {
+    lyricist: "Saleh Gawdat (صالح جودت)",
+    form: "Oriental Tango Ballad (تانغو شرقي)",
+    backstory: "Introduced in the 1947 musical film 'Habib Al-Omr', this beloved tango-inflected serenade became one of Farid Al Atrash's signature international hits."
+  },
+  "Hebina Hebina": {
+    lyricist: "Tawfiq Barakat (توفيق بركات)",
+    form: "Levantine-Egyptian Dabke Anthem (أغنية دبكة)",
+    backstory: "Released in 1973 in the film 'Nagham Fi Hayati', this joyous Maqam Bayati anthem unites Levantine dabke energy with Cairene orchestral celebration."
+  },
+  "Noura Ya Noura": {
+    lyricist: "Mahmoud Fahmi Ibrahim (محمود فهمي إبراهيم)",
+    form: "Cinematic Folk-Tarab (أغنية سينمائية)",
+    backstory: "Featured in the 1953 film 'Lahn Hubbi', 'Noura Ya Noura' builds an infectious, celebratory groove around pure Maqam Rast on C."
+  },
+  "Ya Gamil Ya Gamil": {
+    lyricist: "Abdel Aziz Salam (عبد العزيز سلام)",
+    form: "Upbeat Cinema Serenade (أغنية خفيفة)",
+    backstory: "Performed in the 1952 film 'Ayza Atgawez', this buoyant Maqam Ajam serenade highlights Farid Al Atrash's playful charm and crisp rhythmic phrasing."
+  },
+  "El Hayat Helwa": {
+    lyricist: "Ahmed Badrakhan / Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Optimistic Cinema Anthem (أغنية سينمائية)",
+    backstory: "Composed for the 1949 musical 'Ahebbak Inta', 'El Hayat Helwa' radiates postwar optimism through its bright, uplifting Maqam Ajam melody."
+  },
+  "Adnaytani Bel Hagr": {
+    lyricist: "Bishara Al-Khoury / Al-Akhtal Al-Saghir (بشارة الخوري - الأخطل الصغير)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Setting verses by Lebanese poet laureate Bishara Al-Khoury in 1955, this tour de force displays Farid Al Atrash's virtuosic vocal agility across Maqam Hijaz Kar."
+  },
+  "Bannadi Aleik": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Long-Form Cinema Ballad (أغنية طربية)",
+    backstory: "Introduced in the 1952 film 'Ma Tqulsh Lihad', 'Bannadi Aleik' channels deep romantic yearning through resonant Maqam Bayati phrasing."
+  },
+  "Zaman Ya Hob": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Late-Career Orchestral Ballad (أغنية طربية)",
+    backstory: "Title track of Farid Al Atrash's 1973 film 'Zaman Ya Hob', pairing Morsi Gamil Aziz's nostalgic verses with smooth, sweeping Maqam Kurd strings."
+  },
+  "Wayak Wayak": {
+    lyricist: "Abdel Aziz Salam (عبد العزيز سلام)",
+    form: "Rhythmic Cinema Showpiece (أغنية استعراضية)",
+    backstory: "Featured in the 1955 film 'Ahd Al-Hawa', 'Wayak Wayak' delights listeners with brisk tempo shifts and sparkling Maqam Rast instrumentation."
+  },
+  "Lahn El Kholoud": {
+    lyricist: "Kamal El-Shenawy / Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Dramatic Film Theme (أغنية سينمائية)",
+    backstory: "Title piece of the 1952 classic 'Lahn El Kholoud' starring Faten Hamama, blending romantic classical strings with expressive Maqam Nahawand."
+  },
+  "Gamil Gamal": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Musical Comedy Showpiece (أغنية استعراضية)",
+    backstory: "Performed in the 1952 film 'Ayza Atgawez', this spirited Maqam Rast showpiece became famous for its theatrical humor and infectious rhythm."
+  },
+  "Is'al Alayya": {
+    lyricist: "Nour El-Din Mostafa (نور الدين مصطفى)",
+    form: "Intimate Oud & Vocal Ballad (أغنية عاطفية)",
+    backstory: "Released in 1962 in the film 'Yom Bela Ghad', 'Is'al Alayya' pairs tender Maqam Bayati vocals with intimate, conversational solo oud responses."
+  },
+  "Habib El Omr": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Golden-Era Cinema Classic (أغنية سينمائية)",
+    backstory: "Title song of the landmark 1947 film 'Habib Al-Omr' alongside Samia Gamal, anchored in warm, traditional Cairene Maqam Bayati."
+  },
+  "Ya Ritni Tair": {
+    lyricist: "Yehia El-Lababidi (يحيى اللبابيدي)",
+    form: "Early Tarab Breakthrough (أغنية طربية)",
+    backstory: "Recorded in 1941, 'Ya Ritni Tair' was one of the earliest hits to establish Farid Al Atrash's signature blend of poetic longing and Maqam Bayati lyricism."
+  },
+  "Bousat El Reeh": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Pan-Arab Musical Suite (أوبريت استعراضي)",
+    backstory: "Created for the 1951 film 'Afrita Hanem', this celebrated musical suite takes listeners on a flying-carpet tour of Arab capitals woven together in Maqam Rast."
+  },
+  "Albi W Moftaho": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Light Cinema Romance (أغنية خفيفة)",
+    backstory: "Featured in the 1961 film 'Shatie El-Hob', 'Albi W Moftaho' charms with witty lyrics by Fathi Qoura and buoyant Maqam Rast intervals."
+  },
+  "Ahebbak Yaani Ahebbak": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Musical Comedy Number (أغنية استعراضية)",
+    backstory: "Performed in the 1955 film 'Qisset Hobbi', this bright Maqam Ajam piece showcases Farid Al Atrash's effortless command of light cinematic comedy."
+  },
+  "Ya Habaybi Ya Ghaybeen": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Nostalgic Tarab Classic (أغنية طربية)",
+    backstory: "Composed in 1962, 'Ya Habaybi Ya Ghaybeen' leans into the poignant microtonal intervals of Maqam Saba to honor distant family and absent friends."
+  },
+  "Ma Qal W Qult": {
+    lyricist: "Abdel Aziz Salam (عبد العزيز سلام)",
+    form: "Conversational Cinema Duet-Style Song (أغنية خفيفة)",
+    backstory: "Introduced in the 1951 film 'Ta'ala Sallim', this playful Maqam Bayati number captures lighthearted romantic banter."
+  },
+  "Ishhadou Ya Nas": {
+    lyricist: "Youssef Badros (يوسف بدروس)",
+    form: "Theatrical Dramatic Song (أغنية مسرحية)",
+    backstory: "Composed in 1954, 'Ishhadou Ya Nas' channels theatrical heartache through the bold, expressive intervals of Maqam Hijaz on D."
+  },
+  "Ana W Enta W Bas": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Romantic Waltz Ballad (فالس شرقي)",
+    backstory: "Featured in the 1953 film 'Lahn Hubbi', this intimate waltz-style romance unfolds over smooth Maqam Nahawand harmonies."
+  },
+  "Laila": {
+    lyricist: "Youssef Badros (يوسف بدروس)",
+    form: "Orchestral Tango Serenade (تانغو شرقي)",
+    backstory: "Recorded in 1945, 'Laila' exemplifies Farid Al Atrash's early mastery of the Arabic tango idiom set in lush Maqam Nahawand."
+  },
+  "Hekayet Gharami": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Autobiographical Cinema Ballad (أغنية طربية)",
+    backstory: "Featured in the 1962 film 'Hekayet Gharami', this sweeping Maqam Kurd ballad reflects on the highs and sorrows of an artist's romantic life."
+  },
+  "Ta'ala Sallim": {
+    lyricist: "Mahmoud Fahmi Ibrahim (محمود فهمي إبراهيم)",
+    form: "Levantine-Egyptian Cinema Song (أغنية سينمائية)",
+    backstory: "Title track of the 1951 film 'Ta'ala Sallim', blending inviting Levantine rhythmic charm with bright Maqam Rast phrasing."
+  },
+  "Ana W Elly Bahebbo": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Joyous Cinema Classic (أغنية سينمائية)",
+    backstory: "Performed in the 1950 film 'Akher Kedba', this spirited Maqam Rast song radiates carefree musical joy."
+  },
+  "Ba'atlak Ya Habib El Rouh": {
+    lyricist: "Youssef Badros (يوسف بدروس)",
+    form: "Lyrical Tarab Ballad (أغنية طربية)",
+    backstory: "Composed in 1954, this tender musical letter rests on the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "Ya Qalbi Ya Magrouh": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Classical Tarab Lament (أغنية طربية)",
+    backstory: "Featured in the 1948 film 'Bolbol Effendi', 'Ya Qalbi Ya Magrouh' pairs deeply emotive solo oud phrasing with Maqam Saba pathos."
+  },
+  "Khelas Ra'aytak": {
+    lyricist: "Ismail El-Habrouk (إسماعيل الحبروك)",
+    form: "Cairene Tarab Classic (أغنية طربية)",
+    backstory: "Composed in 1957, 'Khelas Ra'aytak' showcases poised, classic Cairene tarab structure in pure Maqam Bayati."
+  },
+  "Oulouli Eih": {
+    lyricist: "Ismail El-Habrouk (إسماعيل الحبروك)",
+    form: "Takht & String Tarab (أغنية طربية)",
+    backstory: "Introduced in 1956, 'Oulouli Eih' highlights delicate dialogues between qanun, strings, and voice within Maqam Sikah."
+  },
+  "Eish Enta": {
+    lyricist: "Ismail El-Habrouk (إسماعيل الحبروك)",
+    form: "Dramatic Film Ballad (أغنية سينمائية)",
+    backstory: "Featured in the 1958 film 'Malish Ghirak', this dramatic ballad builds emotional tension through expressive Maqam Nahawand cadences."
+  },
+  "Ya Salam Al Hob": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Celebratory Cinema Song (أغنية خفيفة)",
+    backstory: "Performed in the 1957 film 'Inta Habibi' alongside Shadia, celebrating romance with vibrant Maqam Rast energy."
+  },
+  "Tala'a El Badr Alayna (Mawal)": {
+    lyricist: "Traditional / Folk Mawwal (موال تراثي)",
+    form: "Improvisational Mawwal & Oud (موال وتقاسيم)",
+    backstory: "Recorded around 1950, this improvisational vocal and oud mawwal demonstrates Farid Al Atrash's deep command of classical Maqam Bayati nuances."
+  },
+  "Sana W Santayn": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Long-Form Tarab Ballad (أغنية طربية)",
+    backstory: "Composed in 1961, 'Sana W Santayn' became an enduring concert favorite for its warm, unhurried Maqam Bayati storytelling."
+  },
+  "Raja'atlak Ya Habibi": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Lyrical Reunion Ballad (أغنية عاطفية)",
+    backstory: "Composed in 1963, this tender reunion song glides through smooth, heartfelt Maqam Kurd phrasing."
+  },
+  "La Wa Einaik": {
+    lyricist: "Kamel El-Shenawy (كامل الشناوي)",
+    form: "Poetic Tarab Pledge (قصيدة غنائية)",
+    backstory: "Setting verses by poet Kamel El-Shenawy in 1960, 'La Wa Einaik' anchors a passionate vow in dramatic Maqam Hijaz on D."
+  },
+  "Maktoub Alayya": {
+    lyricist: "Abdel Aziz Salam (عبد العزيز سلام)",
+    form: "Orchestral Cinema Ballad (أغنية سينمائية)",
+    backstory: "Featured in the 1955 film 'Ahd Al-Hawa', this poetic meditation on fate unfolds over lush orchestral Maqam Nahawand."
+  },
+  "Ahwaak": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Romantic Cinema Classic (أغنية سينمائية)",
+    backstory: "Composed in 1948 on lyrics by Ahmed Rami, 'Ahwaak' pairs classical poetic elegance with radiant Maqam Ajam."
+  },
+  "Ya Malikat El Qalb": {
+    lyricist: "Saleh Gawdat (صالح جودت)",
+    form: "Aristocratic Serenade (أغنية طربية)",
+    backstory: "Recorded in 1946, this stately serenade showcases Farid Al Atrash's refined vocal poise in Maqam Rast."
+  },
+  "Daya't Mustaqbal Hayati": {
+    lyricist: "Youssef Badros (يوسف بدروس)",
+    form: "Dramatic Monologue (مونولوج غنائي)",
+    backstory: "Featured in the 1952 film 'Ma Tqulsh Lihad', this intense dramatic monologue exploits the full emotional gravity of Maqam Saba."
+  },
+  "Ya Bent Baladi": {
+    lyricist: "Mahmoud Fahmi Ibrahim (محمود فهمي إبراهيم)",
+    form: "Folk-Inspired Tribute (أغنية شعبية مطورة)",
+    backstory: "Composed in 1954, 'Ya Bent Baladi' celebrates local charm and authenticity with a lively Maqam Bayati rhythm."
+  },
+  "Ana W Inta Fil Hawa": {
+    lyricist: "Bayram Al-Tunisi (بيرم التونسي)",
+    form: "Lyrical Tarab Song (أغنية طربية)",
+    backstory: "Composed in 1959 on lyrics by Bayram Al-Tunisi, this sweet, flowing duet-inspired piece rests on Maqam Huzam."
+  },
+  "Qalbi Itmanna": {
+    lyricist: "Abdel Aziz Salam (عبد العزيز سلام)",
+    form: "Latin-Inflected Cinema Song (أغنية خفيفة)",
+    backstory: "Introduced in the 1953 film 'Lahn Hubbi', 'Qalbi Itmanna' blends light Latin percussion with graceful Maqam Nahawand."
+  },
+  "Ya Aaz Min Eini": {
+    lyricist: "Nour El-Din Mostafa (نور الدين مصطفى)",
+    form: "Affectionate Tarab Classic (أغنية عاطفية)",
+    backstory: "Composed in 1966, this warm, sincere dedication is anchored in pure, heartfelt Maqam Bayati."
+  },
+  "Fawq Ghosn El Ban": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Pastoral Poetic Song (أغنية طربية)",
+    backstory: "Featured in the 1951 film 'Afrita Hanem', this pastoral melody sets Ahmed Rami's imagery in traditional Maqam Sikah."
+  },
+  "Al-Ashiqin": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Romantic Orchestral Song (أغنية عاطفية)",
+    backstory: "Composed in 1968, 'Al-Ashiqin' highlights Farid Al Atrash's late-career orchestral richness and signature Maqam Kurd lyricism."
+  },
+  "Ma Inharamsh El Omr": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Celebratory Tarab Song (أغنية طربية)",
+    backstory: "Released in 1965 in the film 'Resala Min Imra'a Maghoola', this grateful, uplifting song builds on bright Maqam Rast intervals."
+  },
+  "Wahashtini": {
+    lyricist: "Salah Faiz (صلاح فايز)",
+    form: "Expressive Tarab Ballad (أغنية طربية)",
+    backstory: "Composed in 1958, 'Wahashtini' pairs a yearning lower Bayati tetrachord with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Taqasim Oud (Improvisation)": {
+    lyricist: "Instrumental Solo (تقاسيم عود منفردة)",
+    form: "Solo Oud Taqsim (تقاسيم)",
+    backstory: "Showcasing why Farid Al Atrash was crowned 'Malik Al-Oud' (King of the Oud), this solo improvisation displays his lightning tremolo, sweeping arpeggios, and modal command in Maqam Hijaz Kar."
+  },
     "Ahwak": {
       lyricist: "Hussein El-Sayed (حسين السيد)",
       form: "Romantic Cinema Song (أغنية سينمائية)",
       backstory: "Composed by Mohammed Abdelwahab for the 1953 film 'Banat El-Yom', its intimate guitar-and-string opening helped define modern Egyptian romantic song."
     },
-    "Qareat Al-Fingan": {
-      lyricist: "Nizar Qabbani (نزار قباني)",
-      form: "Dramatic Narrative Qasida (قصيدة درامية)",
-      backstory: "Abdelhalim Hafez's final studio and concert triumph (1976), composed by Mohammed El-Mougi, dramatizes a fortune-teller's prophecy through sweeping modulations across Nahawand, Rast, and Saba."
-    },
-    "Ya Bent Ennas": {
-      lyricist: "Ahmed Tayeb El Alj (أحمد الطيب العلج)",
-      form: "Modern Moroccan Tarab (الأغنية المغربية العصرية)",
-      backstory: "Composed by Abdeslam Amer, this cornerstone of Moroccan modern song pairs Ahmed Tayeb El Alj's poetic Moroccan Darija with Abdelhadi Belkhayat's rich baritone and lush orchestral strings."
-    },
-    "Marsoul El Hob": {
-      lyricist: "Ali El Haddani (علي الحداني)",
-      form: "Modern Moroccan Tarab (الأغنية المغربية العصرية)",
-      backstory: "Composed and performed by Abdelwahab Doukkali, 'Messenger of Love' is revered across North Africa for its unforgettable oud-and-string dialogue and poetic finesse."
-    },
-    "Rahila": {
-      lyricist: "Abderrahim El-Masmoudi (عبد الرحيم المسمودي)",
-      form: "Moroccan Romantic Tarab (طرب مغربي)",
-      backstory: "Composed by Abdeslam Amer for Mohammed El Hayani, 'Rahila' remains one of the most iconic ballads in Moroccan musical history, celebrated for its soaring emotional climax."
-    },
-    "Jrit W Jarit": {
-      lyricist: "Ali El Haddani (علي الحداني)",
-      form: "Moroccan Classical Ballad (الأغنية المغربية العصرية)",
-      backstory: "Composed by Abdelkader Rachdi, Naima Samih's unmistakable raspy, deeply soulful timbre turned 'Jrit W Jarit' into a timeless anthem across the Maghreb and Middle East."
-    },
-    "Tamally Ma'ak": {
-      lyricist: "Ahmed Ali Moussa (أحمد علي موسى)",
-      form: "Mediterranean Latin-Arabic Pop (بوب شرقي)",
-      backstory: "Released in 2000 with music by Sherif Tag and arrangement by Tarek Madkour, 'Always With You' fused Spanish acoustic guitar with Maqam Kurd, becoming one of the most covered Arabic songs worldwide."
-    },
-    "Ana Wa Laila": {
-      lyricist: "Hassan Al-Marwani (حسن المرواني)",
-      form: "Modern Classical Qasida (قصيدة فصحى حديثة)",
-      backstory: "Composed and sung by Kazem Al Saher, this dramatic poetic monologue in Classical Arabic earned international acclaim and revitalized the sung Qasida for modern audiences."
-    },
-    "Zourouni Kol Sana Marra": {
-      lyricist: "Younis Al-Qadi (يونس القاضي)",
-      form: "Nahda Folk-Classical Air (طقطوقة نهضوية)",
-      backstory: "Composed by Sayed Darwish in the early 20th century, this radiant melody in Maqam Ajam exemplifies the Egyptian musical renaissance (Al-Nahda) with direct, heartfelt simplicity."
-    },
+  "Al-Nahr Al-Khaled": {
+    lyricist: "Mahmoud Hassan Ismail (محمود حسن إسماعيل)",
+    form: "Symphonic Poetic Ode (قصيدة سيمفونية)",
+    backstory: "Composed in 1954 from verses by Egyptian poet Mahmoud Hassan Ismail, 'Al-Nahr Al-Khaled' is an epic symphonic tribute to the Nile that blends Western orchestral color with sweeping Maqam Nahawand melodies."
+  },
+  "Al-Karnak": {
+    lyricist: "Ali Mahmoud Taha (علي محمود طه)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Recorded in 1941 from Ali Mahmoud Taha's romantic verses contemplating the ancient temples of Thebes, 'Al-Karnak' showcases Mohammed Abdelwahab's dramatic theatrical orchestration in Maqam Nahawand."
+  },
+  "Cleopatra": {
+    lyricist: "Ali Mahmoud Taha (علي محمود طه)",
+    form: "Theatrical Tone-Poem & Qasida (قصيدة مسرحية)",
+    backstory: "Premiered in 1943, 'Cleopatra' broke new ground in Arabic music by weaving Western waltz sections and programmatic orchestral storytelling into expressive Maqam Nahawand on D."
+  },
+  "Al-Gondol": {
+    lyricist: "Ali Mahmoud Taha (علي محمود طه)",
+    form: "Modernist Qasida (قصيدة حديثة)",
+    backstory: "Released in 1939, this landmark Venetian-inspired ode revolutionized Arabic song form, moving seamlessly from stately Maqam Rast into spirited, dance-like rhythmic episodes."
+  },
+  "Ya Msafer Wahdak": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Rhumba-Inflected Tarab Ballad (أغنية عاطفية)",
+    backstory: "Introduced in the 1946 film 'Mamnou' El-Hob', 'Ya Msafer Wahdak' pairs a subtle Afro-Cuban rhumba pulse with haunting, intimate phrasing in Maqam Hijaz on D."
+  },
+  "Ahwak": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Romantic Cinema Ballad (أغنية سينمائية)",
+    backstory: "Composed in 1953 for Abdelhalim Hafez in the film 'Banat El-Yom' and also recorded by Abdelwahab himself, 'Ahwak' remains one of the most beloved romantic songs in Maqam Nahawand."
+  },
+  "Balash Tebousni Fi Einayya": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Early Cinema Taqtuqa (طقطوقة سينمائية)",
+    backstory: "Featured in the 1935 film 'Doumou' El-Hob', this playful Cairene classic blends witty colloquial lyrics with bright, sparkling Maqam Rast phrasing."
+  },
+  "La Takzibi": {
+    lyricist: "Kamel El-Shenawy (كامل الشناوي)",
+    form: "Dramatic Qasida & Oud Monologue (قصيدة ومونولوج)",
+    backstory: "Composed in 1962 from poet Kamel El-Shenawy's deeply personal verses, Abdelwahab's intimate solo-oud recording in Maqam Bayati became legendary for its raw emotional honesty."
+  },
+  "Min Gheir Leih": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Long-Form Philosophical Tarab (أغنية طويلة)",
+    backstory: "Originally sketched for Abdelhalim Hafez and finally released by Mohammed Abdelwahab in 1989 at age 87, this monumental work opens in philosophical Maqam Bayati."
+  },
+  "Ya Ward Min Yeshterik": {
+    lyricist: "Bishara Al-Khoury / Al-Akhtal Al-Saghir (بشارة الخوري)",
+    form: "Golden-Era Film Classic (أغنية سينمائية)",
+    backstory: "Introduced in 'Al-Warda Al-Bayda' (1933), the first Egyptian musical film, this pure Maqam Bayati masterpiece helped launch Arabic musical cinema."
+  },
+  "Jafnohu Allama Al-Ghazal": {
+    lyricist: "Bishara Al-Khoury / Al-Akhtal Al-Saghir (بشارة الخوري)",
+    form: "Rhumba-Classical Fusion (موشح وقصيدة إيقاعية)",
+    backstory: "Featured in 'Al-Warda Al-Bayda' (1933), Abdelwahab caused a sensation by setting classical Arabic poetry to a lively Latin rhumba rhythm in radiant Maqam Ajam."
+  },
+  "Fi El Leil Lamma Khili": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed in 1927 under the mentorship of Prince of Poets Ahmed Shawqi, this nocturnal meditation in Maqam Rast marked Abdelwahab's arrival as a major classical composer."
+  },
+  "Ya Jarat Al-Wadi": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Written by Ahmed Shawqi in tribute to the Lebanese town of Zahle and set to music by Abdelwahab in 1928, 'Ya Jarat Al-Wadi' stands as an enduring Maqam Rast classic."
+  },
+  "Sakan Al-Leil": {
+    lyricist: "Gibran Khalil Gibran (جبران خليل جبران)",
+    form: "Nocturnal Qasida (قصيدة فصحى)",
+    backstory: "Setting Gibran Khalil Gibran's mystical nocturnal verses to music in 1938, Abdelwahab evokes midnight stillness through serene, poetic Maqam Kurd."
+  },
+  "Ahebbak W Enta Faker": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Cinema Romance (أغنية سينمائية)",
+    backstory: "Featured in the 1944 film 'Rossassa Fil Qalb', this graceful ballad showcases Abdelwahab's smooth, conversational Maqam Kurd lyricism."
+  },
+  "Emta El Zaman Yismah": {
+    lyricist: "Amin Ezzat El-Hagin (أمين عزت الهجين)",
+    form: "Classical Tarab Song (أغنية طربية)",
+    backstory: "Recorded in 1945, 'Emta El Zaman Yismah' captures timeless romantic yearning through warm, unhurried Maqam Bayati phrasing."
+  },
+  "Kullina Nhibb El Qamar": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Light Cinema Serenade (أغنية خفيفة)",
+    backstory: "Introduced in the 1946 film 'Lastu Malakan', this charming nocturnal serenade radiates lighthearted elegance in Maqam Ajam."
+  },
+  "Han El Widd": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Solo Oud & Voice Tarab (أغنية طربية)",
+    backstory: "Composed in 1949 on lyrics by Ahmed Rami, 'Han El Widd' is treasured by connoisseurs for its intimate oud accompaniment and refined Maqam Huzam intervals."
+  },
+  "La Mosh Ana Elly Abki": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Dramatic Tarab Ballad (أغنية طربية)",
+    backstory: "Released in 1951, this dignified declaration of self-respect pairs Hussein El-Sayed's direct lyrics with dramatic Maqam Nahawand cadences."
+  },
+  "El Qamh El Leila": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Pastoral Harvest Song (أغنية شعبية مطورة)",
+    backstory: "Composed in 1947, 'El Qamh El Leila' celebrates the Egyptian wheat harvest with vibrant rural rhythms and bright Maqam Rast melodies."
+  },
+  "Mada' El Omr": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Setting Ahmed Shawqi's famous verses ('Mudnaka Jafahu Marqaduhu') in 1938, Abdelwahab crafted a vocal tour de force anchored in symmetrical Maqam Hijaz Kar."
+  },
+  "Khatarat": {
+    lyricist: "Traditional / Ahmed Shawqi School (شعر كلاسيكي)",
+    form: "Takht Tarab Piece (أغنية تخت)",
+    backstory: "Recorded in 1931 during Abdelwahab's classical takht period, 'Khatarat' highlights authentic Maqam Sikah phrasing and solo instrumental interplay."
+  },
+  "Ya Donya Ya Gharami": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Exuberant Cinema Anthem (أغنية سينمائية)",
+    backstory: "Featured in the 1938 film 'Yahya El-Hob' alongside Leila Mourad, this joyous celebration of youth and music bursts with Maqam Ajam vitality."
+  },
+  "Ayouha Al-Raqedoun": {
+    lyricist: "Ali Mahmoud Taha (علي محمود طه)",
+    form: "Elegiac Qasida (قصيدة رثائية)",
+    backstory: "Composed in 1936 from Ali Mahmoud Taha's solemn verses, 'Ayouha Al-Raqedoun' draws on the deep tragic pathos of Maqam Saba."
+  },
+  "Al-Khayyam": {
+    lyricist: "Omar Khayyam / Trans. Ahmed Rami (عمر الخيام / ترجمة أحمد رامي)",
+    form: "Philosophical Orchestral Song (قصيدة فلسفية)",
+    backstory: "Recorded in 1948, Abdelwahab's setting of Omar Khayyam's verses pairs noble Maqam Rast vocal lines with rich symphonic interludes."
+  },
+  "Khayef Aqoul Elly Fi Qalbi": {
+    lyricist: "Ahmed Abdel Meguid (أحمد عبد المجيد)",
+    form: "Romantic Film Hit (أغنية سينمائية)",
+    backstory: "Introduced in the 1936 film 'Doumou' El-Hob', this tender confession of shy affection became an instant classic in warm Maqam Bayati."
+  },
+  "Sirtu Lil-Nil": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed in 1932 on verses by Ahmed Shawqi, this poetic reverie along the banks of the Nile is crafted in stately, traditional Maqam Rast."
+  },
+  "Hakeem Oyoun": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Theatrical Cinema Duet (ديالوج سينمائي)",
+    backstory: "Featured in the 1947 film 'Ghazal El-Banat' with Leila Mourad, this playful duet blends theatrical humor with lively Maqam Bayati."
+  },
+  "Ana W El Azab W Hawak": {
+    lyricist: "Abdel Moneim El-Sebai (عبد المنعم السباعي)",
+    form: "Dramatic Tarab Monologue (مونولوج غنائي)",
+    backstory: "Released in 1955, this intense romantic monologue builds emotional momentum through sweeping Maqam Nahawand phrases on D."
+  },
+  "Qalbi Byeqoulli Kalam": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Lyrical Film Ballad (أغنية سينمائية)",
+    backstory: "Composed in 1953, 'Qalbi Byeqoulli Kalam' showcases graceful melodic contours set in smooth Maqam Kurd on D."
+  },
+  "Ya Shira'an Wara'a Dijla": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Setting Ahmed Shawqi's evocative tribute to Baghdad and the Tigris River in 1934, this qasida glows with luminous Maqam Huzam phrasing."
+  },
+  "Al-Siba Wal-Jamal": {
+    lyricist: "Bishara Al-Khoury / Al-Akhtal Al-Saghir (بشارة الخوري)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed in 1939 from Bishara Al-Khoury's celebrated ode to youth and beauty, 'Al-Siba Wal-Jamal' shines in radiant Maqam Rast."
+  },
+  "El Habib El Maghou": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Atmospheric Cinema Ballad (أغنية سينمائية)",
+    backstory: "Introduced in the 1941 film 'Mamnou' El-Hob', this mysterious, nocturnal ballad weaves suspenseful orchestration through Maqam Nahawand."
+  },
+  "Masr Tatakallam An Nafsiha": {
+    lyricist: "Hafez Ibrahim (حافظ إبراهيم)",
+    form: "Monumental Patriotic Qasida (قصيدة وطنية)",
+    backstory: "Composed in 1951 from Nile Poet Hafez Ibrahim's famous verses, this majestic Maqam Rast qasida stands among the grandest patriotic works in Arabic music."
+  },
+  "Qalouli Hona": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Intimate Tarab Song (أغنية طربية)",
+    backstory: "Recorded in 1949, this reflective oud-and-voice meditation explores quiet heartbreak within the subtle intervals of Maqam Sikah."
+  },
+  "Nida' Al-Hurriyya": {
+    lyricist: "Mahmoud Hassan Ismail (محمود حسن إسماعيل)",
+    form: "Pan-Arab Choral Anthem (نشيد قومي)",
+    backstory: "Composed in 1954 ('Dou'a Al-Sharq'), this stirring orchestral and choral anthem unites bold brass fanfares with noble Maqam Ajam."
+  },
+  "Bafakkar Filly Nasini": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Solo Oud & Voice Ballad (أغنية طربية)",
+    backstory: "Released in 1958, Abdelwahab's wistful solo rendition anchored in conversational Maqam Bayati highlights his unmatched vocal nuance."
+  },
+  "Ashiq El Rouh": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Cinematic Tarab Monologue (مونولوج سينمائي)",
+    backstory: "Performed in the iconic 1949 film 'Ghazal El-Banat' alongside Naguib El-Rihani, this poignant Maqam Saba monologue is one of the most celebrated scenes in Egyptian cinema."
+  },
+  "Khayyi Khayyi": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Levantine Folk Tribute (أغنية فولكلورية)",
+    backstory: "Composed in 1950, 'Khayyi Khayyi' pays warm homage to Lebanese folk rhythms and mountain hospitality in lively Maqam Bayati."
+  },
+  "Tala'a Al-Badr (Mawal)": {
+    lyricist: "Traditional Mawwal (موال تراثي)",
+    form: "Improvisational Layali & Mawwal (ليالي وموال)",
+    backstory: "Recorded in 1935, this classical vocal layali and mawwal demonstrates Abdelwahab's deep command of traditional Maqam Bayati improvisation."
+  },
+  "El Helwa Di (Arrangement)": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Joyous Cinema Duet (ديالوج غنائي)",
+    backstory: "Featured as 'Yadi El-Na'im' in the 1938 film 'Yahya El-Hob' with Leila Mourad, this effervescent duet sparkles in radiant Maqam Ajam."
+  },
+  "Ya Qalbi Ya Khali": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Romantic Film Classic (أغنية سينمائية)",
+    backstory: "Composed by Abdelwahab in 1957 for Abdelhalim Hafez in 'Ayyamna El-Helwa', this breezy, unforgettable hit glides effortlessly through Maqam Kurd."
+  },
+  "Foug El Shouk": {
+    lyricist: "Ali Mahmoud Taha (علي محمود طه)",
+    form: "Dramatic Orchestral Ballad (قصيدة غنائية)",
+    backstory: "Composed in 1958, 'Foug El Shouk' pairs poetic intensity with rich orchestral scoring in expressive Maqam Nahawand."
+  },
+  "Wahashtini (Oud Solo)": {
+    lyricist: "Instrumental Composition (معزوفة موسيقية)",
+    form: "Instrumental Dance & Oud Piece (معزوفة راقصة)",
+    backstory: "Recorded in 1968 ('Khatwet Habiby'), this celebrated instrumental showpiece showcases Abdelwahab's rhythmic inventiveness and oud mastery in Maqam Hijaz."
+  },
+  "Aziza (Instrumental)": {
+    lyricist: "Instrumental Composition (معزوفة موسيقية)",
+    form: "Oriental Dance Instrumental (معزوفة شرقية)",
+    backstory: "Composed in 1955 for the film 'Aziza', this iconic instrumental piece built on symmetrical Maqam Hijaz Kar became a worldwide standard of Middle Eastern dance music."
+  },
+  "Bint El Balad (Instrumental)": {
+    lyricist: "Instrumental Composition (معزوفة موسيقية)",
+    form: "Cairene Instrumental Suite (معزوفة مصرية)",
+    backstory: "Composed in 1951, 'Bint El Balad' captures the vibrant spirit of traditional Cairo through lively Maqam Bayati orchestration."
+  },
+  "Hadiyat Al-Eid": {
+    lyricist: "Instrumental Composition (معزوفة موسيقية)",
+    form: "Festive Instrumental Piece (معزوفة احتفالية)",
+    backstory: "Composed in 1952 to celebrate Eid festivities, this bright, uplifting instrumental work shines in pure Maqam Rast."
+  },
+  "Zikrayat (Instrumental)": {
+    lyricist: "Instrumental Composition (معزوفة موسيقية)",
+    form: "Symphonic Instrumental Suite (معزوفة سيمفونية)",
+    backstory: "Composed in 1956, 'Zikrayat' blends lush string counterpoint with nostalgic Maqam Nahawand melodies."
+  },
+  "Al-Watan Al-Akbar": {
+    lyricist: "Ahmed Shafik Kamel (أحمد شفيق كامل)",
+    form: "Pan-Arab Operetta Anthem (أوبريت وطني)",
+    backstory: "Premiered in 1960 featuring an all-star chorus led by Abdelhalim Hafez, Warda, Sabah, and Najat, this soaring Maqam Ajam anthem became the quintessential pan-Arab musical landmark."
+  },
+  "Qariat Al-Fingan (Prelude)": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Symphonic Prelude & Overture (مقدمة موسيقية)",
+    backstory: "Composed in 1976 as the dramatic overture to Abdelhalim Hafez's final masterpiece 'Qariat Al-Fingan', showcasing theatrical modulations between Maqam Bayati on D and Hijaz on G (Bayati Shuri)."
+  },
+  "Sawah": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Rhythmic Concert Tarab (أغنية إيقاعية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1966 on lyrics by Mohammed Hamza, 'Sawah' became an instant concert phenomenon, pairing driving strings and infectious Maqam Bayati energy with the restless spirit of a wanderer in love."
+  },
+  "Zay El Hawa": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Long-Form Concert Tarab (أغنية طويلة)",
+    backstory: "Premiered in 1970, this iconic collaboration between Baligh Hamdi and Mohammed Hamza is celebrated for its soaring orchestral Nahawand overture and Abdelhalim's electrifying live improvisations."
+  },
+  "Qariat Al-Fingan": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Symphonic Poetic Epic (قصيدة سيمفونية)",
+    backstory: "Setting Syrian poet Nizar Qabbani's dramatic verses to music by Mohammed El Mougi in 1976, 'Qariat Al-Fingan' was Abdelhalim Hafez's final towering concert masterpiece, opening in brooding Maqam Bayati."
+  },
+  "Ahwak": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Romantic Cinema Serenade (أغنية سينمائية)",
+    backstory: "Introduced in the 1953 film 'Banat El-Yom', Mohammed Abdelwahab's timeless Maqam Nahawand serenade—accented by solo acoustic guitar—defined modern romantic intimacy in Egyptian cinema."
+  },
+  "Gana El Hawa": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Celebratory Concert Tarab (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1969, 'Gana El Hawa' radiates triumphant joy in Maqam Rast on C, becoming one of Abdelhalim's most beloved live audience sing-alongs."
+  },
+  "Maw'oud": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Long-Form Dramatic Tarab (أغنية طويلة)",
+    backstory: "Premiered in 1971, Baligh Hamdi's dramatic Maqam Nahawand score sets Mohammed Hamza's meditation on fate and heartbreak against bold orchestral brass and string statements."
+  },
+  "Safini Marra": {
+    lyricist: "Samir Mahgoub (سمير محجوب)",
+    form: "Early Tarab Breakthrough (أغنية طربية)",
+    backstory: "Composed by Mohammed El Mougi in 1953, 'Safini Marra' was Abdelhalim Hafez's breakthrough hit, establishing his signature sincere, conversational vocal style in bright Maqam Rast."
+  },
+  "Khosara": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Latin-Egyptian Cinema Fusion (أغنية استعراضية)",
+    backstory: "Featured in the 1957 film 'Fata Ahlami', Baligh Hamdi fused brisk Latin dance rhythms with crisp Maqam Nahawand phrasing, creating a melody that later gained worldwide fame."
+  },
+  "Nebtidi Minein El Hekaya": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed Abdelwahab in 1975, this grand late-career opus opens with a sweeping symphonic overture before unfolding in passionate Maqam Kurd."
+  },
+  "Ala Hesb Wedad": {
+    lyricist: "Salah Abu Salem (صلاح أبو سالم)",
+    form: "Sa'idi Folk-Tarab Anthem (أغنية شعبية مطورة)",
+    backstory: "Introduced in 1963, Baligh Hamdi wove authentic Upper Egyptian (Sa'idi) mizmar and folk rhythms into earthy Maqam Bayati, creating an enduring classic of Egyptian musical identity."
+  },
+  "Resala Min Taht El Ma'": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Modernist Qasida (قصيدة حديثة)",
+    backstory: "Composed by Mohammed El Mougi in 1973 from Nizar Qabbani's haunting poem, this deeply emotional Maqam Nahawand piece showcases Abdelhalim's vulnerable, dramatic vocal range."
+  },
+  "Habibati Man Takoun": {
+    lyricist: "Khaled Bin Saud (خالد بن سعود)",
+    form: "Symphonic Poetic Ballad (قصيدة أوركسترالية)",
+    backstory: "Composed by Baligh Hamdi and released posthumously in 1977, this lush orchestral masterpiece channels sweeping romantic longing through Maqam Nahawand on D."
+  },
+  "Awel Marra": {
+    lyricist: "Ismail El-Habrouk (إسماعيل الحبروك)",
+    form: "Upbeat Cinema Classic (أغنية سينمائية)",
+    backstory: "Composed by Mounir Mourad for the 1955 film 'Widad El-Ghaziya', 'Awel Marra' bursts with youthful exuberance in radiant Maqam Ajam."
+  },
+  "Takhounouh": {
+    lyricist: "Ismail El-Habrouk (إسماعيل الحبروك)",
+    form: "Cinema Tarab Ballad (أغنية سينمائية)",
+    backstory: "Featured in the 1957 film 'El-Wesada El-Khaliya', this early Baligh Hamdi gem anchors poignant romantic reproach on the E half-flat intervals of Maqam Huzam."
+  },
+  "Gabbar": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Theatrical Concert Monologue (مونولوج غنائي)",
+    backstory: "Composed by Mohammed El Mougi in 1960, 'Gabbar' is a tour de force of dramatic dynamics, moving from hushed confession to thunderous Maqam Nahawand climaxes."
+  },
+  "Ya Qalbi Ya Khali": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Romantic Cinema Classic (أغنية سينمائية)",
+    backstory: "Composed by Mohammed Abdelwahab for the iconic 1957 film 'Ayyamna El-Helwa', this graceful Maqam Kurd melody captures the bittersweet charm of young love in Cairo."
+  },
+  "Asmar Ya Asmarani": {
+    lyricist: "Ismail El-Habrouk (إسماعيل الحبروك)",
+    form: "Cairene Folk-Tarab Song (أغنية شعبية مطورة)",
+    backstory: "Featured in the 1956 film 'El-Banat Wel-Saif', Kamal Al Taweel's iconic Maqam Bayati melody became one of the defining songs of Abdelhalim's golden cinema years."
+  },
+  "Betloumouni Leih": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Spirited Cinema Ballad (أغنية سينمائية)",
+    backstory: "Introduced in the 1959 film 'Hekayet Hob', Kamal Al Taweel sets Morsi Gamil Aziz's passionate defense of love to bright, driving Maqam Rast."
+  },
+  "Fi Youm Fi Shahr Fi Sana": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Intimate Farewell Ballad (أغنية عاطفية)",
+    backstory: "Also from the 1959 film 'Hekayet Hob', this tender, tearful farewell ballad showcases Kamal Al Taweel's gift for delicate Maqam Nahawand lyricism."
+  },
+  "Sodfa": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Light Cinema Romance (أغنية خفيفة)",
+    backstory: "Featured in the 1958 film 'Share' El-Hob', Kamal Al Taweel's charming Maqam Ajam melody celebrates a serendipitous romantic encounter."
+  },
+  "Ala Ad El Shouq": {
+    lyricist: "Mohammed Ali Ahmed (محمد علي أحمد)",
+    form: "Early Tarab Landmark (أغنية طربية)",
+    backstory: "Recorded in 1954, 'Ala Ad El Shouq' cemented the lifelong artistic partnership between Abdelhalim Hafez and Kamal Al Taweel in warm, expressive Maqam Bayati."
+  },
+  "Hawa Ya Hawa (Bahr El Hawa)": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Rhythmic Tarab Song (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1961, this breezy nautical-themed classic rides buoyant Maqam Rast intervals with effortless rhythmic swing."
+  },
+  "El Helwa": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Playful Cinema Serenade (أغنية خفيفة)",
+    backstory: "Introduced in the 1955 film 'Layali El-Hob', Kamal Al Taweel's bright Maqam Ajam serenade radiates lighthearted cinematic charm."
+  },
+  "Baye' El Hawa": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Folk-Inspired Cinema Song (أغنية سينمائية)",
+    backstory: "Featured in the 1955 film 'Ayyam W Layali', Kamal Al Taweel draws on traditional Cairene street-vendor calls in expressive Maqam Bayati."
+  },
+  "Zalem": {
+    lyricist: "Mohammed Ali Ahmed (محمد علي أحمد)",
+    form: "Classical Tarab Ballad (أغنية طربية)",
+    backstory: "Recorded in 1954, this early ballad pairs Kamal Al Taweel's poignant melodic writing with the deep emotional gravity of Maqam Saba."
+  },
+  "Koll Ma Aqoul El Touba": {
+    lyricist: "Abdel Rahman El-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Folk-Tarab Concert Classic (أغنية شعبية مطورة)",
+    backstory: "Uniting poet Abdel Rahman el-Abnudi with Baligh Hamdi in 1961, this witty, rhythmic Maqam Bayati classic became a staple of Abdelhalim's live concerts."
+  },
+  "A'az El Nas": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Affectionate Tarab Song (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1965, 'A'az El Nas' blends warm, conversational intimacy with bright Maqam Rast phrasing."
+  },
+  "Madah El Qamar": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Long-Form Concert Suite (أغنية طويلة)",
+    backstory: "Premiered in 1968, Baligh Hamdi's extended concert suite celebrates moonlight and romance through sweeping Maqam Kurd modulations."
+  },
+  "Haga Ghariba": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Iconic Cinema Duet (ديالوج غنائي)",
+    backstory: "Performed with Shadia in the 1959 film 'Ma'boudat El-Gamahir' and composed by Mounir Mourad, this joyful Maqam Ajam duet remains one of Egyptian cinema's finest musical moments."
+  },
+  "El Touba": {
+    lyricist: "Abdel Rahman El-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Spirited Folk-Tarab (أغنية شعبية)",
+    backstory: "Composed by Baligh Hamdi in 1961 on colloquial verses by Abdel Rahman el-Abnudi, this lively number showcases authentic Maqam Sikah intervals."
+  },
+  "Qouloulou": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Lyrical Message Song (أغنية سينمائية)",
+    backstory: "Featured in the 1957 film 'Fata Ahlami', Kamal Al Taweel sets Ma'moun El-Shenawy's tender message of devotion on the sweet E half-flat scale of Maqam Huzam."
+  },
+  "Ya Khali El Alb": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Cinema Tarab Ballad (أغنية سينمائية)",
+    backstory: "Composed by Mohammed Abdelwahab for the 1960 film 'El-Banat Wel-Saif', this refined ballad glides gracefully through Maqam Nahawand."
+  },
+  "Fatat El Sharq (Ana Lak Ala Toul)": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Romantic Cinema Landmark (أغنية سينمائية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1955 for the film 'Ayyam W Layali', 'Ana Lak Ala Toul' marked Abdelwahab's first composition for Abdelhalim Hafez, crafted in lush Maqam Nahawand on D."
+  },
+  "Shaghalouni": {
+    lyricist: "Hussein El-Sayed (حسين السيد)",
+    form: "Breezy Cinema Classic (أغنية سينمائية)",
+    backstory: "Featured in the 1955 film 'Ayyam W Layali', Kamal Al Taweel's buoyant Maqam Rast melody captures carefree romantic infatuation."
+  },
+  "Ta'ala Oulak": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Lively Cinema Duet (ديالوج غنائي)",
+    backstory: "Performed with Shadia in the 1956 film 'Dalila' and composed by Mounir Mourad, this playful duet sparkles in upbeat Maqam Ajam."
+  },
+  "Nida' El Hawa (Nari)": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Dramatic Dance Showpiece (أغنية استعراضية)",
+    backstory: "Featured in the 1960 film 'Hekayet Hob', Mounir Mourad pairs fiery orchestral percussion with bold Maqam Hijaz phrasing."
+  },
+  "Balamouni": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Jazz-Pop Cinema Fusion (أغنية خفيفة)",
+    backstory: "Introduced in the 1961 film 'Bi-Amr El-Hob', Mounir Mourad blends lively brass-band swing with crisp Maqam Nahawand melodies."
+  },
+  "Habbaytak W Bahaibak": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Sincere Tarab Ballad (أغنية عاطفية)",
+    backstory: "Composed by Kamal Al Taweel in 1962, this heartfelt declaration of enduring love rests on pure, expressive Maqam Bayati."
+  },
+  "Lahn El Wafa": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Classical Cinema Duet (ديالوج طربي)",
+    backstory: "Composed by Riad Al Sunbati for the 1955 film 'Lahn El-Wafa' alongside Shadia, anchoring noble vocal interplay in Maqam Rast."
+  },
+  "Lastu Adri": {
+    lyricist: "Elia Abu Madi (إيليا أبو ماضي)",
+    form: "Philosophical Qasida (قصيدة فلسفية)",
+    backstory: "Setting Lebanese-American Mahjar poet Elia Abu Madi's existential verses to music by Mohammed Abdelwahab in 1961, this contemplative qasida unfolds in Maqam Kurd."
+  },
+  "Abou Oyoun Gari'a": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Jaunty Cinema Classic (أغنية سينمائية)",
+    backstory: "Featured in the 1958 film 'Share' El-Hob', Kamal Al Taweel's spirited Maqam Bayati rhythm made this flirtatious serenade a timeless favorite."
+  },
+  "Ya Sidi Amrak": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Early Radio Classic (أغنية إذاعية)",
+    backstory: "Composed by Mahmoud El-Sherif in 1954, this early radio hit showcases clean, traditional Maqam Rast intervals and Abdelhalim's youthful charm."
+  },
+  "Bahlif Bi Samaha": {
+    lyricist: "Abdel Rahman El-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Patriotic Anthem (نشيد وطني)",
+    backstory: "Composed by Kamal Al Taweel in 1967 on fiery verses by Abdel Rahman el-Abnudi, 'Bahlif Bi Samaha' became one of the most iconic patriotic anthems in Maqam Ajam."
+  },
+  "Ehna El Shaab": {
+    lyricist: "Salah Jahin (صلاح جاهين)",
+    form: "Celebratory Civic Anthem (نشيد وطني)",
+    backstory: "Uniting poet Salah Jahin and composer Kamal Al Taweel in 1956, this uplifting civic anthem radiates collective optimism in bright Maqam Rast."
+  },
+  "Sourat El Shaab (Soura)": {
+    lyricist: "Salah Jahin (صلاح جاهين)",
+    form: "Folk-Inflected National Anthem (نشيد شعبي)",
+    backstory: "Composed by Kamal Al Taweel in 1966 on Salah Jahin's vivid snapshot of Egyptian society, driven by energetic Maqam Bayati folk rhythms."
+  },
+  "Adani El Eib": {
+    lyricist: "Abdel Rahman El-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Patriotic Elegy (مرثية وطنية)",
+    backstory: "Composed by Baligh Hamdi in June 1967 ('Adda El-Nahar') on haunting lyrics by Abdel Rahman el-Abnudi, this deeply moving Maqam Saba elegy captured the collective grief of an entire generation."
+  },
+  "El Masih": {
+    lyricist: "Abdel Rahman El-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Symphonic Dramatic Ballad (قصيدة أوركسترالية)",
+    backstory: "Composed by Baligh Hamdi in 1967 and famously performed by Abdelhalim Hafez at London's Royal Albert Hall, this dramatic Maqam Nahawand piece weaves spiritual symbolism with orchestral grandeur."
+  },
+  "Ayam W Layali": {
+    lyricist: "Ma'moun El-Shenawy (مأمون الشناوي)",
+    form: "Golden-Era Film Theme (أغنية سينمائية)",
+    backstory: "Title song of the 1955 musical 'Ayam W Layali', composed by Mohammed Abdelwahab in expressive, romantic Maqam Bayati."
+  },
+  "Kont Feen": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Light Cinema Song (أغنية خفيفة)",
+    backstory: "Featured in the 1956 film 'Dalila', Mounir Mourad's playful melody highlights traditional Maqam Sikah intervals with light orchestral backing."
+  },
+  "Hawel Teftekerni": {
+    lyricist: "Mohammed Hamza (محمد حمزة)",
+    form: "Late-Career Concert Classic (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1973, 'Hawel Teftekerni' pairs an intimate Maqam Bayati opening on D with dramatic modulations into Hijaz on G (Bayati Shuri)."
+  },
+  "Qadduka Al-Mayyas": {
+    lyricist: "Traditional Aleppine / Mulla Othman Al-Mawsili (تراث حلبي / الملا عثمان الموصلي)",
+    form: "Aleppine Qadd (قد حلبي)",
+    backstory: "The quintessential Aleppine qadd made famous worldwide by Sabah Fakhri, 'Qadduka Al-Mayyas' builds irresistible rhythmic momentum in Maqam Hijaz on D and remains the centerpiece of his live concert finales."
+  },
+  "Ya Mal El Sham": {
+    lyricist: "Abu Khalil Al-Qabbani (أبو خليل القباني)",
+    form: "Damascene Qadd & Theatrical Song (قد دمشقي)",
+    backstory: "Composed in the late 19th century by Syrian theater pioneer Abu Khalil Al-Qabbani and revitalized by Sabah Fakhri, this Damascene classic celebrates the beauty and gardens of Damascus in radiant Maqam Rast."
+  },
+  "Khamrat Al-Hubb": {
+    lyricist: "Umar Ibn Al-Farid (عمر بن الفارض)",
+    form: "Sufi Qasida & Wasla Finale (قصيدة صوفية)",
+    backstory: "Setting mystical Sufi verses by 13th-century poet Ibn al-Farid, Sabah Fakhri's monumental performance in Maqam Bayati became legendary for his extraordinary vocal stamina and ecstatic audience rapport."
+  },
+  "Malik Ya Hilwa": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Aleppine Qadd (قد حلبي)",
+    backstory: "A joyous staple of Aleppo's musical heritage, 'Malik Ya Hilwa' delights listeners with playful dialogue and crisp quarter-tone inflections in Maqam Rast on C."
+  },
+  "Ab'atli Jawab": {
+    lyricist: "Traditional Syrian (تراث سوري)",
+    form: "Levantine Folk-Classical Song (أغنية تراثية)",
+    backstory: "Rooted in warm, conversational Maqam Bayati, 'Ab'atli Jawab' bridges intimate Levantine folk storytelling with Sabah Fakhri's polished classical delivery."
+  },
+  "Ya Tira Tiri Ya Hamama": {
+    lyricist: "Abu Khalil Al-Qabbani (أبو خليل القباني)",
+    form: "Classical Qadd (قد تراثي)",
+    backstory: "Another timeless creation by Abu Khalil Al-Qabbani, this airy, graceful melody uses bright Maqam Rast intervals to evoke a messenger dove soaring over the Levant."
+  },
+  "Sibouni Ya Nas": {
+    lyricist: "Sayed Darwish / Traditional (سيد درويش / تراث)",
+    form: "Tarab Showcase (طقطوقة طربية)",
+    backstory: "Originally popularized by Sayed Darwish and adopted into the Aleppine repertoire by Sabah Fakhri, this passionate showcase highlights the expressive E half-flat intervals of Maqam Huzam."
+  },
+  "Ya Shadi Al-Alhan": {
+    lyricist: "Sayed Darwish / Classical Muwashshah (سيد درويش / موشح)",
+    form: "Muwashshah (موشح)",
+    backstory: "Celebrating the uplifting power of music and song, this classical muwashshah pairs crisp rhythmic cycles with noble, stately phrasing in Maqam Rast."
+  },
+  "Al-Bulbul Nagha": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Pastoral Qadd (قد حلبي)",
+    backstory: "Inspired by the song of the nightingale in Aleppo's orchards, 'Al-Bulbul Nagha' showcases Sabah Fakhri's agile trills and ornamental mastery in Maqam Rast."
+  },
+  "Qul Lil-Maliha Fil Khimar Al-Aswad": {
+    lyricist: "Rabi'ah Al-Miskin Al-Darimi (ربيعة بن عامر الدارمي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Setting classic Umayyad-era verses celebrating beauty in a black veil, Sabah Fakhri transforms this poem into a dramatic, soaring tour de force in Maqam Hijaz."
+  },
+  "Lamma Bada Yatathanna": {
+    lyricist: "Traditional Andalusian Muwashshah (موشح أندلسي تراثي)",
+    form: "Muwashshah in Samai Thaqil 10/8 (موشح)",
+    backstory: "One of the oldest surviving Andalusian muwashshahat, performed by Sabah Fakhri with full Aleppine ensemble precision in the stately 10/8 Samai Thaqil rhythm and Maqam Nahawand."
+  },
+  "Jadaka Al-Ghaithu": {
+    lyricist: "Lisan Al-Din Ibn Al-Khatib (لسان الدين بن الخطيب)",
+    form: "Andalusian Muwashshah (موشح أندلسي)",
+    backstory: "Written in 14th-century Granada by poet-statesman Ibn al-Khatib and arranged by Majdi Al-Aqili, this refined muwashshah unfolds in flowing, lyrical Maqam Nahawand."
+  },
+  "Ya Ghazali": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Aleppine Qadd (قد حلبي)",
+    backstory: "Driven by infectious Levantine percussion and brisk call-and-response phrasing, 'Ya Ghazali' exemplifies the festive energy of Aleppo's Qudud tradition in Maqam Bayati."
+  },
+  "Ala Dal'ona": {
+    lyricist: "Traditional Levantine Folk (تراث شامي)",
+    form: "Levantine Dabke & Folk Song (دلعونا تراثية)",
+    backstory: "The quintessential Levantine folk dance anthem, elevated by Sabah Fakhri's commanding vocal resonance and authentic Maqam Bayati improvisations."
+  },
+  "Marrou Alayya El Helween": {
+    lyricist: "Wadih El Safi / Traditional (وديع الصافي / تراث)",
+    form: "Levantine Tarab Song (أغنية شامية)",
+    backstory: "Uniting Lebanese and Syrian musical traditions, Sabah Fakhri's spirited rendition shines with bright, resonant Maqam Rast phrasing."
+  },
+  "Ya Ho Braidak": {
+    lyricist: "Traditional Syrian (تراث سوري)",
+    form: "Syrian Folk-Classical Song (أغنية تراثية)",
+    backstory: "Preserving traditional Syrian melodic contours, 'Ya Ho Braidak' highlights the subtle quarter-tone nuances of authentic Maqam Sikah."
+  },
+  "Imla Li Al-Aqdah": {
+    lyricist: "Traditional Aleppine Muwashshah (موشح حلبي تراثي)",
+    form: "Classical Muwashshah (موشح)",
+    backstory: "A cornerstone of the Aleppine wasla repertoire, this classical muwashshah opens in stately Maqam Bayati before accelerating into exuberant rhythmic sections."
+  },
+  "Ahebbak Yaani Ahebbak (Qadd)": {
+    lyricist: "Traditional / Sabah Fakhri (تراث / صباح فخري)",
+    form: "Aleppine Qadd (قد حلبي)",
+    backstory: "Demonstrating deep microtonal control in Maqam Saba, Sabah Fakhri turns poignant romantic longing into an unforgettable display of classical tarab."
+  },
+  "Ya Bahjat Al-Rouh": {
+    lyricist: "Traditional Muwashshah (موشح تراثي)",
+    form: "Classical Muwashshah (موشح)",
+    backstory: "A beloved classical muwashshah anchored on E half-flat, showcasing the delicate balance between poetic meter and Maqam Huzam lyricism."
+  },
+  "Fi Youm Wa Leila (Mawal Ya Leil)": {
+    lyricist: "Abu Al-Hasan Al-Husri Al-Qayrawani (أبو الحسن الحصري القيرواني)",
+    form: "Improvised Mawwal & Qasida (موال وقصيدة)",
+    backstory: "Improvising on Al-Husri's famous Andalusian opening line ('Ya Laylu Al-Sabbu Mata Ghaduhu'), Sabah Fakhri displays extraordinary breath control and modal mastery in Maqam Hijaz Kar."
+  },
+  "Hiam": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Lyrical Aleppine Song (أغنية حلبية)",
+    backstory: "Set in smooth, expressive Maqam Kurd, 'Hiam' highlights the tender, romantic side of Aleppo's classical vocal repertoire."
+  },
+  "Nagma": {
+    lyricist: "Sabah Fakhri / Contemporary Syrian (صباح فخري)",
+    form: "Original Composition (أغنية ملحنة)",
+    backstory: "Composed by Sabah Fakhri himself in 1976, 'Nagma' radiates pure musical joy through bright, sunlit Maqam Ajam melodies."
+  },
+  "Hal Asmar El Loun": {
+    lyricist: "Traditional Levantine (تراث شامي)",
+    form: "Levantine Folk Classic (أغنية فولكلورية)",
+    backstory: "One of the most recognizable folk songs across the Arab world, propelled by crisp rhythmic drive and pure Maqam Bayati phrasing."
+  },
+  "Ya Nasim Al-Saba": {
+    lyricist: "Traditional Muwashshah (موشح تراثي)",
+    form: "Classical Muwashshah (موشح)",
+    backstory: "Invoking the gentle morning breeze (al-saba), this classical muwashshah embodies the soulful microtonal character of Maqam Saba."
+  },
+  "Atini Bikra Al-Dinan": {
+    lyricist: "Classical Poetry / Traditional Aleppine (تراث حلبي)",
+    form: "Aleppine Wasla Centerpiece (موشح وقد)",
+    backstory: "A stately centerpiece of the traditional Aleppine wasla, uniting classical poetic imagery with majestic Maqam Rast intervals."
+  },
+  "Ya Hilalan": {
+    lyricist: "Traditional Muwashshah (موشح تراثي)",
+    form: "Classical Muwashshah (موشح)",
+    backstory: "Comparing the beloved to a crescent moon, this graceful muwashshah unfolds in expressive Maqam Nahawand on D."
+  },
+  "Bint El Shalabiya (Aleppine Qadd)": {
+    lyricist: "Traditional Levantine (تراث شامي)",
+    form: "Concert Qadd (قد حفلات)",
+    backstory: "In Sabah Fakhri's spirited live concert arrangement, this beloved Levantine melody transforms into a clapping, celebratory Maqam Nahawand finale."
+  },
+  "Skaba Ya Dumou' El Ein": {
+    lyricist: "Traditional Levantine (تراث شامي)",
+    form: "Levantine Folk Lament (أغنية تراثية)",
+    backstory: "A deeply moving Levantine folk classic showcasing Sabah Fakhri's rich lower register and heartfelt emotional depth in Maqam Bayati."
+  },
+  "Ya Oyoun Oyoun": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Aleppine Qadd (قد حلبي)",
+    backstory: "An energetic qadd built on vibrant Maqam Hijaz intervals, designed to ignite festive audience participation."
+  },
+  "Al-Qarasya": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Aleppine Folk Qadd (قد شعبي حلبي)",
+    backstory: "Named after Aleppo's famous cherry-plum dish, this playful folk classic celebrates local Aleppine culture in bright Maqam Rast."
+  },
+  "Zouruni Kull Sana Marra": {
+    lyricist: "Mohammed Younis Al-Qadi / Sayed Darwish (محمد يونس القاضي)",
+    form: "Classical Taqtuqa (طقطوقة)",
+    backstory: "Sayed Darwish's immortal plea for remembrance, performed by Sabah Fakhri with grand Levantine orchestral warmth in radiant Maqam Ajam."
+  },
+  "Tal'a Min Beit Abuha": {
+    lyricist: "Traditional Iraqi & Levantine Folk (تراث عراقي وشامي)",
+    form: "Pan-Regional Folk Song (أغنية تراثية)",
+    backstory: "Bridging Mesopotamian and Levantine folk heritage, this joyful bridal song shines in Sabah Fakhri's exuberant Maqam Rast rendition."
+  },
+  "Fog El Nakhal": {
+    lyricist: "Traditional Iraqi / Mulla Othman Al-Mawsili (تراث عراقي)",
+    form: "Maqam & Folk Classic (أغنية تراثية)",
+    backstory: "Sabah Fakhri's celebrated concert interpretation of this beloved Iraqi-Levantine classic infuses vibrant Maqam Hijaz phrasing with infectious rhythmic drive."
+  },
+  "Ya Mayla Al-Ghousoun": {
+    lyricist: "Traditional Levantine (تراث شامي)",
+    form: "Folk-Classical Song (أغنية تراثية)",
+    backstory: "A graceful Levantine melody comparing a swaying silhouette to tender branches, built on warm, traditional Maqam Bayati."
+  },
+  "Ayouha Al-Saqi": {
+    lyricist: "Abu Bakr Ibn Zuhr (أبو بكر بن زهر)",
+    form: "Andalusian Muwashshah (موشح أندلسي)",
+    backstory: "Written by 12th-century Andalusian physician-poet Ibn Zuhr, this venerable muwashshah rests on the pure quarter-tone intervals of Maqam Sikah."
+  },
+  "Rama Allah": {
+    lyricist: "Traditional Aleppine (تراث حلبي)",
+    form: "Aleppine Qadd (قد حلبي)",
+    backstory: "An expressive Aleppine melody anchored on E half-flat, demonstrating Sabah Fakhri's effortless transition between lyrical tenderness and vocal power in Maqam Huzam."
+  },
+  "Wein A Ramallah": {
+    lyricist: "Traditional Palestinian & Levantine (تراث فلسطيني وشامي)",
+    form: "Levantine Dabke Anthem (دبكة تراثية)",
+    backstory: "A spirited Levantine dabke anthem driven by crisp percussion and uplifting Maqam Bayati motifs."
+  },
+  "Ya Ein Moulayyitein": {
+    lyricist: "Traditional Syrian (تراث سوري)",
+    form: "Syrian Folk Classic (أغنية تراثية)",
+    backstory: "Combining a yearning lower Bayati tetrachord with dramatic Hijaz on G (Bayati Shuri), this Syrian classic showcases rich modal color."
+  },
+  "Habibi Ala El Donya": {
+    lyricist: "Sabah Fakhri / Contemporary Syrian (صباح فخري)",
+    form: "Original Tarab Composition (أغنية ملحنة)",
+    backstory: "Composed by Sabah Fakhri in 1978, this lyrical piece pairs modern Syrian orchestral arrangement with smooth Maqam Kurd phrasing."
+  },
+  "Waslat Al-Rast (Aleppine Suite)": {
+    lyricist: "Traditional Aleppine Repertoire (تراث حلب الكلاسيكي)",
+    form: "Complete Aleppine Wasla Suite (وصلة طربية كاملة)",
+    backstory: "The crown jewel of Aleppo's classical tradition: a multi-movement suite uniting instrumental bashraf, classical muwashshahat, improvised layali, and rhythmic qudud all anchored in Maqam Rast."
+  },
+  "Ya Bent Ennas": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Modern Moroccan Orchestral Song (الأغنية المغربية العصرية)",
+    backstory: "Composed by Abdessalam Amer in 1966 on lyrics by Ali El-Haddani, 'Ya Bent Ennas' is a towering landmark of modern Moroccan music, pairing rich symphonic strings with Abdelhadi Belkhayat's expressive baritone in Maqam Nahawand."
+  },
+  "Al-Qamar Al-Ahmar": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Symphonic Poetic Ode (قصيدة غنائية)",
+    backstory: "Uniting poet Abdelrafie El-Jawahiri and composer Abdessalam Amer in 1968, 'Al-Qamar Al-Ahmar' weaves sweeping orchestral movements with soulful Maqam Bayati phrasing."
+  },
+  "Qitar Al-Hayat": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Philosophical Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Abderrahim Sekkat in 1971, 'Qitar Al-Hayat' compares human existence to a passing train, matching Ali El-Haddani's reflective lyrics with smooth Maqam Kurd lines."
+  },
+  "Fi Qalbi Jarh Qadim": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Romantic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abdelati Amanna in 1974, this deeply moving ballad showcases Belkhayat's resonant vocal warmth and dramatic phrasing in Maqam Nahawand on D."
+  },
+  "Ya Dak El Insan": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Humanist Tarab Classic (أغنية اجتماعية طربية)",
+    backstory: "Composed and sung by Abdelhadi Belkhayat himself in 1976, 'Ya Dak El Insan' is a beloved humanist reflection anchored in noble Maqam Rast."
+  },
+  "Sawt Al-Hassan": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "National Patriotic Anthem (نشيد وطني)",
+    backstory: "Composed by Abdallah Issami in 1975 on lyrics by Fathallah Lamghari, 'Sawt Al-Hassan' became the iconic anthem of Morocco's Green March, brimming with triumphant Maqam Ajam energy."
+  },
+  "El-Mounfarija": {
+    lyricist: "Ibn Al-Nahwi (ابن النحوي)",
+    form: "Spiritual Sufi Qasida (قصيدة صوفية)",
+    backstory: "Setting 11th-century Maghrebi scholar Ibn al-Nahwi's famous devotional poem to music in 1995, Belkhayat crafted an uplifting spiritual masterpiece in Maqam Rast."
+  },
+  "Ma Ta'shiqsh": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Classic Moroccan Tarab (أغنية مغربية أصيلة)",
+    backstory: "Composed by Abderrahim Sekkat in 1970 ('Ma Taqsh Biya'), this conversational Moroccan classic pairs rhythmic charm with warm Maqam Bayati intervals."
+  },
+  "Rihlat Al-Omr": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Orchestral Suite (ملحمة غنائية)",
+    backstory: "Composed by Abdessalam Amer in 1969, 'Rihlat Al-Omr' blends distinct Moroccan melodic cadences with lush symphonic harmonies in Maqam Nahawand."
+  },
+  "Sadaqta Ya Habibi": {
+    lyricist: "Ahmed El Bidaoui / Classical Verse (أحمد البيضاوي)",
+    form: "Classical Moroccan Qasida (قصيدة عصرية)",
+    backstory: "Composed in 1965 by Moroccan modern-song pioneer Ahmed El Bidaoui, this stately work highlights Belkhayat's poised classical diction in Maqam Bayati."
+  },
+  "Al-Shate' (The Shore)": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Poetic Seaside Reverie (قصيدة غنائية)",
+    backstory: "Composed by Abdessalam Amer in 1967, 'Al-Shate'' evokes ocean waves and twilight contemplation through the expressive E half-flat intervals of Maqam Huzam."
+  },
+  "Kifash Nensak": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Golden-Era Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abderrahim Sekkat in 1972 during Casablanca's golden era of modern Moroccan song, 'Kifash Nensak' glides smoothly through Maqam Kurd."
+  },
+  "Ahebbak Ya Watani": {
+    lyricist: "Abdelhadi Belkhayat / National Verse (عبد الهادي بلخياط)",
+    form: "Patriotic Orchestral Ode (نشيد وطني)",
+    backstory: "Composed by Belkhayat in 1978, this heartfelt tribute to Morocco combines bold brass and string fanfares with radiant Maqam Ajam."
+  },
+  "Habibi Anta": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Moroccan Love Song (أغنية عاطفية)",
+    backstory: "Composed by Hassan El Qadiri in 1973, 'Habibi Anta' radiates warmth and lyrical grace over bright Maqam Rast intervals."
+  },
+  "Ya Ghayeb An Eini": {
+    lyricist: "Abdelhadi Belkhayat / Traditional Verse (عبد الهادي بلخياط)",
+    form: "Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Belkhayat in 1975, this deeply moving meditation on distance and longing draws on the microtonal pathos of Maqam Saba."
+  },
+  "Al-Madi La Ya'oud": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Reflective Orchestral Ballad (أغنية طربية)",
+    backstory: "Composed by Abderrahim Sekkat in 1973, 'Al-Madi La Ya'oud' explores memory and passing time with refined string writing in Maqam Nahawand."
+  },
+  "Zina": {
+    lyricist: "Abdelhadi Belkhayat / Moroccan Colloquial (عبد الهادي بلخياط)",
+    form: "Rhythmic Moroccan Song (أغنية إيقاعية)",
+    backstory: "Released in 1977, 'Zina' celebrates Moroccan grace and festive rhythm with lively percussion and vibrant Maqam Bayati phrasing."
+  },
+  "Qalbi Ma'ak": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Orchestral Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Abdessalam Amer in 1968, this refined ballad pairs lush Moroccan orchestral textures with authentic Maqam Sikah intervals."
+  },
+  "Layali Al-Uns": {
+    lyricist: "Ahmed El Bidaoui / Classical Verse (أحمد البيضاوي)",
+    form: "Moroccan-Andalusian Crossover (قصيدة أندلسية عصرية)",
+    backstory: "Composed by Ahmed El Bidaoui in 1966, 'Layali Al-Uns' bridges traditional Andalusian-Moroccan sensibility with dramatic Maqam Hijaz."
+  },
+  "Ana W Enta": {
+    lyricist: "Abdelhadi Belkhayat (عبد الهادي بلخياط)",
+    form: "Intimate Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Belkhayat in 1979, this tender dialogue of devotion unfolds over smooth, lyrical Maqam Kurd harmonies."
+  },
+  "Bint Bladi": {
+    lyricist: "Abdelhadi Belkhayat / Moroccan Verse (عبد الهادي بلخياط)",
+    form: "Heritage Tribute Song (أغنية وطنية تراثية)",
+    backstory: "Released in 1974, 'Bint Bladi' honors Moroccan cultural heritage and identity with proud, uplifting melodies in Maqam Rast."
+  },
+  "A'tini Qalbak": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "String-Driven Romance (أغنية عاطفية)",
+    backstory: "Composed by Abdelati Amanna in 1976, 'A'tini Qalbak' surrounds Belkhayat's expressive baritone with sweeping strings in Maqam Nahawand on D."
+  },
+  "Ya Qalbi Sabran": {
+    lyricist: "Abdelhadi Belkhayat (عبد الهادي بلخياط)",
+    form: "Philosophical Tarab Song (أغنية طربية)",
+    backstory: "Composed by Belkhayat in 1982, this soulful exhortation to patience and inner strength rests on warm, steady Maqam Bayati phrasing."
+  },
+  "Nida' Al-Hubb": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Dramatic Orchestral Invocation (قصيدة غنائية)",
+    backstory: "Composed by Abdessalam Amer in 1970, 'Nida' Al-Hubb' builds dramatic orchestral tension over the E half-flat scale of Maqam Huzam."
+  },
+  "Law Kan Li Qalban": {
+    lyricist: "Classical Arabic Verse (شعر عربي فصيح)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Set to music by Belkhayat in 1980, this classical Arabic qasida showcases his command of symmetrical Maqam Hijaz Kar intervals."
+  },
+  "Fi Kull Makan": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Optimistic Orchestral Song (أغنية عصرية)",
+    backstory: "Composed by Abderrahim Sekkat in 1975, 'Fi Kull Makan' radiates warmth and optimism through bright Maqam Ajam orchestration."
+  },
+  "Mawal Maghribi": {
+    lyricist: "Traditional Moroccan & Classical Verse (موال مغربي)",
+    form: "Improvised Mawwal (موال)",
+    backstory: "Recorded in 1977, this free-rhythm vocal improvisation seamlessly fuses Eastern tarab ornamentation with authentic Moroccan cadences in Maqam Bayati."
+  },
+  "Hobbak Ghayyar Hayati": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Joyous Tarab Classic (أغنية عاطفية)",
+    backstory: "Composed by Hassan El Qadiri in 1978, this celebratory song of romantic renewal rides lively, uplifting Maqam Rast phrases."
+  },
+  "Dem'at Farah": {
+    lyricist: "Abdelhadi Belkhayat (عبد الهادي بلخياط)",
+    form: "Expressive Tarab Ballad (أغنية طربية)",
+    backstory: "Released in 1984, 'Dem'at Farah' captures bittersweet joy by pairing a lower Bayati tetrachord on D with Hijaz on G (Bayati Shuri)."
+  },
+  "Asma' Allah Al-Husna": {
+    lyricist: "Islamic Devotional Text (الأسماء الحسنى)",
+    form: "Spiritual Devotional Recording (ابتهال ديني)",
+    backstory: "Recorded in 1998 during Belkhayat's spiritual repertoire period, this serene, reverent invocation of the Divine Names shines in pure Maqam Rast."
+  },
+  "Marsoul Al-Hob": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Pan-Arab Orchestral Masterpiece (رائعة أوركسترالية)",
+    backstory: "Composed by Abdelwahab Doukkali in 1972 on lyrics by Ali El-Haddani, 'Marsoul Al-Hob' became an iconic pan-Arab hit across both the Maghreb and Mashriq, celebrated for its sweeping Maqam Nahawand strings and unforgettable qanun and oud interludes."
+  },
+  "Ma Ana Illa Bashar": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Introspective Moroccan Tarab (أغنية مغربية عصرية)",
+    backstory: "Released in 1966, 'Ma Ana Illa Bashar' marked a turning point in modern Moroccan song, blending poetic humility with expressive Maqam Bayati phrasing and refined orchestral accompaniment."
+  },
+  "La Tatrokni Wahdi": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Dramatic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed in 1968, this heartfelt plea pairs lush, minor-toned orchestration in Maqam Nahawand on D with Doukkali's poignant, soaring vocal delivery."
+  },
+  "Al-Thuluth Al-Khali": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Late-Night Philosophical Qasida (قصيدة فلسفية)",
+    backstory: "Setting poet Abdelrafie El-Jawahiri's contemplative verses to music in 1984, 'Al-Thuluth Al-Khali' stands among Doukkali's deepest compositional achievements, unfolding over stately Maqam Rast intervals."
+  },
+  "Kan Ya Makan": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Nostalgic Narrative Ballad (أغنية قصصية)",
+    backstory: "Composed in 1974, 'Kan Ya Makan' weaves nostalgic storytelling with smooth, lyrical Maqam Kurd lines and warm acoustic textures."
+  },
+  "Souq Al-Bashariya": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Philosophical Social Ode (قصيدة اجتماعية)",
+    backstory: "Premiered in 1988, this incisive meditation on human nature and society pairs Abdelrafie El-Jawahiri's vivid imagery with driving Moroccan rhythms in Maqam Bayati."
+  },
+  "Ya Ghayeb Anni": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Tarab Ballad of Longing (أغنية طربية)",
+    backstory: "Recorded in 1969, 'Ya Ghayeb Anni' explores distance and devotion through the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "Al-Qalb Al-Kabeer": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Uplifting Orchestral Song (أغنية عصرية)",
+    backstory: "Composed in 1975, 'Al-Qalb Al-Kabeer' celebrates generosity and warmth of spirit with bright, buoyant orchestration in Maqam Ajam."
+  },
+  "Habib Al-Jamahir": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Celebratory Concert Piece (أغنية احتفالية)",
+    backstory: "Released in 1976, this festive tribute to public affection rides stately, resonant Maqam Rast phrases with grand orchestral backing."
+  },
+  "Montassaf Al-Layl": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Nocturnal Oud & String Suite (قصيدة ليلية)",
+    backstory: "Composed in 1979, 'Montassaf Al-Layl' evokes midnight solitude by weaving solo oud taqasim seamlessly into dramatic Maqam Nahawand strings."
+  },
+  "Ya Bent Bladi": {
+    lyricist: "Abdelwahab Doukkali / Moroccan Colloquial (عبد الوهاب الدكالي)",
+    form: "Moroccan Heritage Classic (أغنية تراثية عصرية)",
+    backstory: "An early 1965 classic celebrating Moroccan cultural pride and charm through lively rhythms and authentic Maqam Bayati phrasing."
+  },
+  "Nida' Al-Hassan": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Patriotic Green March Anthem (نشيد وطني)",
+    backstory: "Composed in 1975 during Morocco's historic Green March, 'Nida' Al-Hassan' channels collective national resolve into bright, resolute Maqam Ajam fanfares."
+  },
+  "Katabt Laka": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Epistolary Love Song (أغنية عاطفية)",
+    backstory: "Released in 1971, this intimate musical letter pairs delicate acoustic accompaniment with smooth, expressive Maqam Kurd melodies."
+  },
+  "Al-Wada'": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Elegiac Farewell Ballad (أغنية طربية)",
+    backstory: "Composed in 1977, 'Al-Wada'' draws on the poignant microtonal intervals of Maqam Saba to capture the solemn emotion of parting."
+  },
+  "Mawlid Al-Qamar": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Early Radio Breakthrough (أغنية إذاعية)",
+    backstory: "Recorded in 1964 with lyrics by celebrated playwright Ahmed Taieb El-Alj, this early breakthrough showcased Doukkali's gift for lyrical Maqam Rast writing."
+  },
+  "Leila Wa Leila": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Orchestral Fantasy Suite (ملحمة غنائية)",
+    backstory: "Composed in 1973, 'Leila Wa Leila' conjures an Arabian Nights atmosphere through rich orchestral color and vibrant Maqam Hijaz on D."
+  },
+  "Ana W El Oud": {
+    lyricist: "Abdelwahab Doukkali (عبد الوهاب الدكالي)",
+    form: "Voice & Solo Oud Dialogue (حوار العود والصوت)",
+    backstory: "Released in 1981, this intimate conversation between composer and instrument highlights Doukkali's virtuosic oud technique in pure Maqam Bayati."
+  },
+  "Rihlat Al-Shouq": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Classical Tarab Composition (أغنية طربية)",
+    backstory: "Composed in 1970, 'Rihlat Al-Shouq' guides the listener through refined modal modulations anchored on authentic Maqam Sikah intervals."
+  },
+  "Ah Ya Zine": {
+    lyricist: "Abdelwahab Doukkali / Traditional (عبد الوهاب الدكالي)",
+    form: "Moroccan Folk-Pop Fusion (أغنية شعبية مطورة)",
+    backstory: "Released in 1967, 'Ah Ya Zine' blends infectious Moroccan folk percussion with bright, celebratory Maqam Rast melodies."
+  },
+  "Ashwaq": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Modern Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed in 1978, 'Ashwaq' pairs sophisticated harmonic arrangements with tender, yearning phrases in Maqam Nahawand."
+  },
+  "Qissat Hob": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Romantic Cinema Ballad (أغنية سينمائية)",
+    backstory: "Released in 1976, 'Qissat Hob' unfolds like a cinematic romance with sweeping string countermelodies in smooth Maqam Kurd."
+  },
+  "Ya Malikat Al-Jamal": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Graceful Serenade (أغنية غزلية)",
+    backstory: "Composed in 1968, this sunlit serenade radiates classical charm and optimism through buoyant Maqam Ajam intervals."
+  },
+  "Al-Amal": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Poetic Ode to Renewal (قصيدة غنائية)",
+    backstory: "Composed in 1982, 'Al-Amal' transforms Abdelrafie El-Jawahiri's verses of hope and perseverance into noble, uplifting Maqam Rast music."
+  },
+  "Min Aglik Ya Watani": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Patriotic Orchestral Qasida (قصيدة وطنية)",
+    backstory: "Premiered in 1980, this dramatic patriotic ode showcases Doukkali's command of symmetrical Maqam Hijaz Kar cadences and grand choral scoring."
+  },
+  "Layali Al-Rabat": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "City Tribute Song (أغنية وطنية)",
+    backstory: "Composed in 1974 in homage to Morocco's capital city, 'Layali Al-Rabat' glows with warm E half-flat phrasing in Maqam Huzam."
+  },
+  "Hobbak Malak Qalbi": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Classic Moroccan Love Song (أغنية عاطفية)",
+    backstory: "Released in 1971, this beloved romantic standard pairs sincere poetic devotion with warm, melodic Maqam Bayati phrasing."
+  },
+  "Sawt Al-Andalus (Taqsim)": {
+    lyricist: "Instrumental Composition (تقاسيم موسيقية)",
+    form: "Solo Oud Improvisation (تقاسيم عود)",
+    backstory: "Recorded in 1985, this solo oud taqsim bridges the modal heritage of Moroccan Al-Ala Andalusian music with expressive Maqam Nahawand on D."
+  },
+  "Dem'at Al-Gharib": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Ballad of Homesickness (أغنية غربة وحنين)",
+    backstory: "Composed in 1975, 'Dem'at Al-Gharib' speaks to Moroccan expatriates abroad through the deeply moving microtonal intervals of Maqam Saba."
+  },
+  "Ahebbak Hatta Al-Mawt": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Passionate Tarab Ballad (أغنية طربية)",
+    backstory: "Released in 1986, this dramatic declaration of lifelong love pairs a yearning lower Bayati tetrachord on D with Hijaz on G (Bayati Shuri)."
+  },
+  "Allahu Akbar (Spiritual)": {
+    lyricist: "Islamic Devotional Text (ابتهال ديني)",
+    form: "Spiritual Devotional Recording (ابتهال وتواشيح)",
+    backstory: "Recorded in 1996, this reverent spiritual invocation showcases Doukkali's poised, meditative vocal artistry in serene Maqam Rast."
+  },
+  "Rahila": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Symphonic Moroccan Masterpiece (رائعة أوركسترالية مغربية)",
+    backstory: "Uniting poet Abdelrafie El-Jawahiri, composer Abdessalam Amer, and the velvety tenor voice of Mohammed El Hayani in 1971, 'Rahila' stands as one of the crowning jewels of modern Moroccan music, celebrated for its sweeping Maqam Nahawand orchestration."
+  },
+  "Bard W Skhoun": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Modern Moroccan Tarab Classic (أغنية مغربية عصرية)",
+    backstory: "Composed by Abdelati Amanna in 1973 on lyrics by Ali El-Haddani, 'Bard W Skhoun' captures the emotional contrasts of love and hesitation over warm, conversational Maqam Bayati phrasing."
+  },
+  "Ya Sidi Ana Hor": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Spirited Orchestral Song (أغنية عصرية)",
+    backstory: "Composed by Hassan El Qadiri in 1974, this proud, spirited declaration of personal independence rides bright, confident intervals in Maqam Rast on C."
+  },
+  "Dmou' El Nadam": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Cinema Tarab Ballad (أغنية سينمائية)",
+    backstory: "Featured in the 1975 Moroccan film 'Dmou' El Nadam' (Tears of Regret) in which El Hayani starred, Abderrahim Sekkat's poignant score unfolds in smooth, lyrical Maqam Kurd."
+  },
+  "Waqif Ala Babkom": {
+    lyricist: "Traditional Moroccan / Colloquial Verse (تراث مغربي)",
+    form: "Moroccan Tarab Favorite (أغنية طربية أصيلة)",
+    backstory: "Recorded in 1972, this beloved classic highlights Mohammed El Hayani's reputation as 'Andalib Al-Maghrib' (Nightingale of Morocco), pairing soulful humility with expressive Maqam Bayati ornamentations."
+  },
+  "Qissat Al-Ashwaq": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Early Orchestral Suite (قصيدة أوركسترالية)",
+    backstory: "An early 1970 landmark collaboration between Abdessalam Amer and El Hayani, 'Qissat Al-Ashwaq' weaves rich string countermelodies through Maqam Nahawand on D."
+  },
+  "Men Yeqoul": {
+    lyricist: "Mohamed Benabdessalam / Moroccan Verse (محمد بن عبد السلام)",
+    form: "Lyrical Moroccan Classic (أغنية مغربية عصرية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1976, 'Men Yeqoul' blends crisp Moroccan rhythmic cycles with luminous, soaring phrases in Maqam Rast."
+  },
+  "Ya Qalbi Khalli El Hal": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Refined Orchestral Tarab (أغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1974, this poised philosophical ballad centers on the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "Al-Ghorba": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Ballad of Exile & Nostalgia (أغنية غربة وحنين)",
+    backstory: "Composed by Abdelati Amanna in 1977, 'Al-Ghorba' speaks to the longing of distance and homesickness through the deeply moving microtonal intervals of Maqam Saba."
+  },
+  "Sabah El Khir Ya Bladi": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Patriotic Morning Anthem (نشيد وطني)",
+    backstory: "Composed by Abdallah Issami in 1976, this radiant morning salute to Morocco bursts with optimism and bright brass fanfares in Maqam Ajam."
+  },
+  "Layali Al-Shouq": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Nocturnal Tarab Composition (أغنية ليلية)",
+    backstory: "Composed by Hassan El Qadiri in 1975, 'Layali Al-Shouq' showcases El Hayani's effortless vocal agility and warm, intimate Maqam Bayati phrasing."
+  },
+  "Enta Li": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Romantic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abderrahim Sekkat in 1978, 'Enta Li' pairs tender poetic devotion with smooth, flowing string arrangements in Maqam Kurd on D."
+  },
+  "Malika": {
+    lyricist: "Mohamed Benabdessalam (محمد بن عبد السلام)",
+    form: "Celebratory Serenade (أغنية غزلية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1973, this joyous serenade rides traditional Moroccan rhythmic grooves anchored in bright Maqam Rast."
+  },
+  "Nida' Al-Watan": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "National Patriotic Anthem (نشيد وطني)",
+    backstory: "Composed by Abdelkader Rachdi in 1975, 'Nida' Al-Watan' channels national pride and unity through stately orchestral scoring in Maqam Ajam."
+  },
+  "Habibi Ya Ghali": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Lyrical Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abdessalam Amer in 1972, this sweeping romantic piece highlights El Hayani's crystalline upper register in Maqam Nahawand."
+  },
+  "Bahr Al-Hawa": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Classical Tarab Song (أغنية طربية)",
+    backstory: "Composed by Hassan El Qadiri in 1979, 'Bahr Al-Hawa' glides through wave-like melodic contours rooted in traditional Maqam Sikah."
+  },
+  "Ya Bent El Madina": {
+    lyricist: "Mohamed Benabdessalam (محمد بن عبد السلام)",
+    form: "Urban Moroccan Song (أغنية حضرية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1974, this charming portrait of Moroccan city life pairs lively percussion with expressive Maqam Bayati melodies."
+  },
+  "Fi Rihab Al-Hubb": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Dramatic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abdelati Amanna in 1980, 'Fi Rihab Al-Hubb' builds dramatic emotional intensity over vibrant Maqam Hijaz intervals on D."
+  },
+  "Ahebbak Ya Qamar": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Nocturnal Serenade (أغنية ليلية)",
+    backstory: "Composed by Abderrahim Sekkat in 1977, this poetic nocturne blends delicate acoustic accompaniment with smooth Maqam Nahawand harmonies."
+  },
+  "Sawt Al-Andalus": {
+    lyricist: "Abdelkader Rachdi / Classical Verse (عبد القادر الراشدي)",
+    form: "Andalusian-Inspired Orchestral Suite (قصيدة أندلسية)",
+    backstory: "Composed by Abdelkader Rachdi in 1976, 'Sawt Al-Andalus' celebrates Morocco's Andalusian musical heritage through symmetrical Maqam Hijaz Kar cadences."
+  },
+  "Raja'at Al-Ayam": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Reflective Tarab Song (أغنية طربية)",
+    backstory: "Composed by Hassan El Qadiri in 1981, 'Raja'at Al-Ayam' reflects on returning memories with poised, balanced phrasing in Maqam Rast."
+  },
+  "Ya Nasim Al-Layl": {
+    lyricist: "Abdelrafie El-Jawahiri (عبد الرفيع الجواهري)",
+    form: "Poetic Evening Song (قصيدة غنائية)",
+    backstory: "Composed by Abdessalam Amer in 1973, this delicate evening meditation rests gently on the E half-flat intervals of Maqam Huzam."
+  },
+  "Mawal Fassi": {
+    lyricist: "Traditional Fassi & Classical Verse (موال فاسي تراثي)",
+    form: "Improvised Mawwal (موال)",
+    backstory: "Recorded in 1975, this free-rhythm vocal improvisation honors the classical vocal heritage of Fez while showcasing El Hayani's mastery of Maqam Bayati."
+  },
+  "Zaman Al-Wafa": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Expressive Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Abdelati Amanna in 1983, 'Zaman Al-Wafa' pairs a yearning lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Ana W Qalbi": {
+    lyricist: "Mohamed Benabdessalam (محمد بن عبد السلام)",
+    form: "Intimate Late-Career Ballad (أغنية عاطفية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1985, this intimate dialogue with the heart highlights El Hayani's warm, mature lyricism in Maqam Kurd on D."
+  },
+"Jrit W Jarit": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Modern Moroccan Tarab Anthem (أغنية مغربية عصرية)",
+    backstory: "Composed by Abdelkader Rachdi in 1974 on lyrics by Ali El-Haddani, 'Jrit W Jarit' became Naima Samih's signature masterpiece, pairing her deeply expressive, husky timbre with soaring strings in Maqam Bayati."
+  },
+  "Ya Kassi": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Classical Moroccan Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed in 1972 by Moroccan modern-song pioneer Ahmed El Bidaoui, 'Ya Kassi' showcases Naima Samih's remarkable vocal poise and emotional warmth in Maqam Nahawand."
+  },
+  "Ala Ghafla": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Modern Moroccan Classic (أغنية مغربية عصرية)",
+    backstory: "Composed by Abdelkader Rachdi in 1975, 'Ala Ghafla' pairs crisp Moroccan rhythmic phrasing with bright, expressive intervals in Maqam Rast on C."
+  },
+  "Kif El Ma'ani": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Poetic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abdelati Amanna in 1976, 'Kif El Ma'ani' explores subtle emotional shifts through smooth, flowing string arrangements in Maqam Kurd."
+  },
+  "Amri Lillah": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1977, 'Amri Lillah' highlights Naima Samih's unmistakable vocal pathos as she navigates the poignant microtonal intervals of Maqam Saba."
+  },
+  "Waqif Ala Babkom": {
+    lyricist: "Traditional Moroccan / Colloquial Verse (تراث مغربي)",
+    form: "Moroccan Tarab Standard (أغنية تراثية عصرية)",
+    backstory: "Recorded in 1973, Naima Samih's soulful interpretation of this beloved Moroccan standard brings deep spiritual humility and warm ornamentation to Maqam Bayati."
+  },
+  "Bahja": {
+    lyricist: "Mohamed Benabdessalam / Moroccan Verse (محمد بن عبد السلام)",
+    form: "City Celebration Song (أغنية احتفالية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1978 in tribute to Marrakech ('Al-Bahja'), this joyous piece radiates festive energy through bright Maqam Ajam orchestration."
+  },
+  "Ghab Al-Hilal": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Nocturnal Poetic Ballad (قصيدة غنائية)",
+    backstory: "Composed by Hassan El Qadiri in 1975, 'Ghab Al-Hilal' captures twilight longing through the sweet E half-flat phrasing of Maqam Huzam."
+  },
+  "Nahawand Al-Qalb": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Intimate Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abderrahim Sekkat in 1976 ('Ya Ainiya'), this tender confession pairs delicate acoustic accompaniment with minor-toned Maqam Nahawand on D."
+  },
+  "Nida' Al-Sahra": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Patriotic Green March Anthem (نشيد وطني)",
+    backstory: "Composed by Abdallah Issami in 1975 during Morocco's Green March, 'Nida' Al-Sahra' channels national pride and unity through stately Maqam Rast fanfares."
+  },
+  "Ma Bqach Aman": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Rhythmic Moroccan Tarab (أغنية مغربية عصرية)",
+    backstory: "Composed by Abdelkader Rachdi in 1979, 'Ma Bqach Aman' combines driving Moroccan percussion with expressive, conversational phrasing in Maqam Bayati."
+  },
+  "Habibi Ya Ghali": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Romantic Orchestral Song (أغنية عاطفية)",
+    backstory: "Composed by Abdelati Amanna in 1977, 'Habibi Ya Ghali' surrounds Naima Samih's warm vocal delivery with smooth, lyrical string lines in Maqam Kurd."
+  },
+  "Layali Al-Andalus": {
+    lyricist: "Ahmed El Bidaoui / Classical Verse (أحمد البيضاوي)",
+    form: "Andalusian-Moroccan Crossover (قصيدة أندلسية عصرية)",
+    backstory: "Composed by Ahmed El Bidaoui in 1974, 'Layali Al-Andalus' bridges classical Maghrebi-Andalusian heritage with dramatic Maqam Hijaz intervals on D."
+  },
+  "Sawt Al-Hob": {
+    lyricist: "Mohamed Benabdessalam (محمد بن عبد السلام)",
+    form: "Classical Tarab Composition (أغنية طربية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1980, 'Sawt Al-Hob' highlights refined modal phrasing rooted in traditional Maqam Sikah."
+  },
+  "Ya Bent El Madina": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Urban Moroccan Classic (أغنية حضرية)",
+    backstory: "Composed by Hassan El Qadiri in 1978, this lively portrait of urban Moroccan grace celebrates Rabat and Casablanca over bright Maqam Rast intervals."
+  },
+  "Qalbi M'ak": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Sweeping Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abderrahim Sekkat in 1981, 'Qalbi M'ak' pairs lush symphonic string countermelodies with Naima Samih's deeply emotive Maqam Nahawand delivery."
+  },
+  "Khellini B'id": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Poignant Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1982, 'Khellini B'id' captures quiet resolve and heartbreak through the deeply moving microtonal intervals of Maqam Saba."
+  },
+  "Farhat Bladi": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "National Celebration Song (أغنية وطنية احتفالية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1976, 'Farhat Bladi' overflows with celebratory Moroccan rhythm and bright brass fanfares in Maqam Ajam."
+  },
+  "Ya Qalbi Sabran": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Philosophical Tarab Song (أغنية طربية)",
+    backstory: "Composed by Abdelati Amanna in 1983, this soulful meditation on patience and endurance rests on steady, resonant phrasing in Maqam Bayati."
+  },
+  "Nagma Maghribiya": {
+    lyricist: "Abdelkader Rachdi / Moroccan Verse (عبد القادر الراشدي)",
+    form: "Vocal & Instrumental Showcase (معزوفة وأغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1979, 'Nagma Maghribiya' celebrates authentic Moroccan musical identity over the sweet E half-flat scale of Maqam Huzam."
+  },
+  "Mawal El Ashiqin": {
+    lyricist: "Traditional Moroccan & Classical Verse (موال تراثي)",
+    form: "Improvised Mawwal (موال)",
+    backstory: "Recorded in 1977, this free-rhythm vocal improvisation showcases Naima Samih's unmatched emotional depth and mastery of Maqam Bayati ornamentations."
+  },
+  "Ashwaq Al-Layl": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Nocturnal Romantic Ballad (أغنية ليلية)",
+    backstory: "Composed by Hassan El Qadiri in 1984, 'Ashwaq Al-Layl' unfolds with serene evening warmth over smooth, lyrical Maqam Kurd harmonies on D."
+  },
+  "Zaman Al-Hob": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Classical Orchestral Piece (أغنية طربية)",
+    backstory: "Composed by Abderrahim Sekkat in 1985, 'Zaman Al-Hob' showcases Naima Samih's poise across the symmetrical cadences of Maqam Hijaz Kar."
+  },
+  "Ah Ya Habib": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1981, 'Ah Ya Habib' pairs a yearning lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Salam Ala Bladi": {
+    lyricist: "Mohamed Benabdessalam (محمد بن عبد السلام)",
+    form: "Homeland Tribute Ode (أغنية وطنية)",
+    backstory: "Composed by Mohamed Benabdessalam in 1988, 'Salam Ala Bladi' salutes Morocco's cultural and spiritual heritage in noble, uplifting Maqam Rast."
+  },
+  "Mistanyak": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1983 on lyrics by Abdel Wahab Mohammed, 'Mistanyak' became Aziza Jalal's signature pan-Arab classic, opening with a sweeping orchestral prelude in Maqam Nahawand that showcases her extraordinary vocal range and control."
+  },
+  "Howa El Hob Le'ba": {
+    lyricist: "Salah Fayez (صلاح فايز)",
+    form: "Concert Tarab Masterpiece (أغنية طربية)",
+    backstory: "Composed by Mohammed El Mougi in 1982, 'Howa El Hob Le'ba' stands as a demanding concert tour de force, pairing dramatic tempo shifts and intricate takht dialogues with Aziza Jalal's commanding delivery in Maqam Bayati."
+  },
+  "Men Haqqak T'atebni": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Classical Egyptian Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed by Kamal Al Taweel in 1981, this refined tarab work highlights Aziza Jalal's seamless navigation of quarter-tone intervals in Maqam Rast on C."
+  },
+  "Harramt Ahebbak (Ya Leil)": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Romantic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Baligh Hamdi in 1984 shortly before Aziza Jalal's retirement from the stage, 'Harramt Ahebbak' pairs passionate lyricism with soaring upper-register phrases in Maqam Kurd."
+  },
+  "Bta'raf Tihibb": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Late-Sunbati Tarab Composition (أغنية طربية)",
+    backstory: "Composed by Riad Al Sunbati in 1980 during the final chapter of his career, 'Bta'raf Tihibb' demonstrates his enduring faith in Aziza Jalal's classical poise over the luminous E half-flat intervals of Maqam Huzam."
+  },
+  "Zayy Ma Enta": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Classical Takht & Orchestra Piece (أغنية طربية)",
+    backstory: "Also composed by Riad Al Sunbati in 1980, 'Zayy Ma Enta' blends traditional Cairene tarab elegance with crisp microtonal precision in Maqam Bayati."
+  },
+  "Ella Awal Ma Tqabelna": {
+    lyricist: "Mamoun El Shennawi (مأمون الشناوي)",
+    form: "Romantic Orchestral Song (أغنية عاطفية)",
+    backstory: "Composed by Mohammed El Mougi in 1979, this lush romantic dialogue marked a milestone in Aziza Jalal's Cairo recordings, unfolding in expressive Maqam Nahawand on D."
+  },
+  "Ya Shouk": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Modern Moroccan Classic (أغنية مغربية عصرية)",
+    backstory: "Composed by Abdelkader Rachdi in 1977, 'Ya Shouk' ('Ya Shouk Hazzani') was one of Meknes-born Aziza Jalal's early Moroccan breakthroughs, highlighting her soulful resonance in Maqam Bayati."
+  },
+  "Halak Sabeel": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Moroccan Orchestral Tarab (أغنية مغربية عصرية)",
+    backstory: "Composed by Abdelati Amanna in 1978, 'Halak Sabeel' pairs refined Moroccan melodic phrasing with bright, balanced intervals in Maqam Rast."
+  },
+  "Nida' Al-Massira": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Patriotic Green March Anthem (نشيد وطني)",
+    backstory: "Recorded in 1975 during Morocco's historic Green March, this early recording introduced Aziza Jalal's powerful, crystal-clear voice to nationwide audiences in radiant Maqam Ajam."
+  },
+  "Qalbi Sa'id": {
+    lyricist: "Abdel Salam Amin (عبد السلام أمين)",
+    form: "Melodic Egyptian Classic (أغنية عاطفية)",
+    backstory: "Composed by Helmi Bakr in 1981, 'Qalbi Sa'id' radiates warmth and optimism through buoyant melodic lines in Maqam Ajam."
+  },
+  "Mawal Al-Ghorba": {
+    lyricist: "Traditional Moroccan & Classical Verse (موال تراثي)",
+    form: "Improvised Mawwal (موال)",
+    backstory: "Performed in 1982, this free-rhythm vocal improvisation explores themes of longing and distance through the deeply moving microtonal intervals of Maqam Saba."
+  },
+  "Layali Al-Uns": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Live Concert Tribute (حفلة حية — تحية لفريد الأطرش)",
+    backstory: "Performed live in 1983 in tribute to Farid Al Atrash and Asmahan, Aziza Jalal's rendition of 'Layali Al-Uns' earned acclaim for its operatic agility in Maqam Nahawand."
+  },
+  "Ghanili Shwayya": {
+    lyricist: "Bayram al-Tunisi (بيرم التونسي)",
+    form: "Live Concert Tribute (حفلة حية — تحية لأم كلثوم)",
+    backstory: "Delivered in 1983 in homage to Umm Kulthum and composer Zakariya Ahmad, this performance showcases Aziza Jalal's pure, unadorned command of Maqam Rast."
+  },
+  "Agghadan Alqak (Live)": {
+    lyricist: "Al-Hadi Adam (الهادي آدم)",
+    form: "Live Qasida Tribute (قصيدة حية)",
+    backstory: "Sung live in 1984, her interpretation of Al-Hadi Adam's celebrated poem and Mohammed Abdelwahab's score highlights effortless breath control across soaring Maqam Ajam ascents."
+  },
+  "Al-Atlal (Live)": {
+    lyricist: "Ibrahim Nagi (إبراهيم ناجي)",
+    form: "Live Classical Qasida (قصيدة فصحى حية)",
+    backstory: "Performed in 1984 before discerning tarab audiences, Aziza Jalal's live rendition of Riad Al Sunbati's masterpiece captures every dramatic modal shift of Maqam Huzam."
+  },
+  "Enta Omri (Live)": {
+    lyricist: "Ahmed Shafik Kamel (أحمد شفيق كامل)",
+    form: "Live Long-Form Tarab (أغنية طويلة حية)",
+    backstory: "Recorded live in 1984, this poised concert performance honors Mohammed Abdelwahab's iconic 1964 score with nuanced phrasing in Maqam Kurd."
+  },
+  "Siret El Hob (Live)": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Live Long-Form Tarab (أغنية طويلة حية)",
+    backstory: "Performed in 1985, Aziza Jalal's rendition of Baligh Hamdi's beloved classic glows with warm, expressive quarter-tone inflections in Maqam Sikah."
+  },
+  "Habib El Qalb": {
+    lyricist: "Sayed Morsi (سيد مرسي)",
+    form: "Egyptian Tarab Song (أغنية طربية)",
+    backstory: "Composed by Sayed Mekawy in 1982, 'Habib El Qalb' blends Cairene intimacy with dramatic modal color by pairing a lower Bayati tetrachord on D with Hijaz on G (Bayati Shuri)."
+  },
+  "Mistanyak (AlUla Return Concert)": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Historic Comeback Concert Performance (حفل العودة في العلا)",
+    backstory: "In December 2019 at the Winter at Tantora festival in AlUla, Aziza Jalal ended a 34-year absence from the stage with a triumphant live performance of 'Mistanyak', reaffirming her timeless mastery of Maqam Nahawand."
+  },
+  "Layali El Ouns Fi Vienna": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Viennese Waltz-Tarab Fusion (أغنية استعراضية)",
+    backstory: "Composed by her brother Farid Al Atrash for her final film 'Gharam wa Intiqam' (1944), this sparkling Viennese waltz set in Maqam Nahawand highlights Asmahan's effortless agility across both classical Arabic tarab and European operatic phrasing."
+  },
+  "Ya Habibi Ta'ala Elhaqni": {
+    lyricist: "Ahmed Galal / Medhat Assem (أحمد جلال / مدحت عاصم)",
+    form: "Coloratura Tarab Showpiece (طقطوقة استعراضية)",
+    backstory: "Composed by Medhat Assem in 1938, this playful yet technically demanding piece showcases Asmahan's crystalline coloratura agility across the symmetrical intervals of Maqam Hijaz Kar."
+  },
+  "Emta Hata'raf": {
+    lyricist: "Mamoun El Shennawi (مأمون الشناوي)",
+    form: "Tango-Inflected Dramatic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Mohammed El Qasabgi in 1944 for 'Gharam wa Intiqam', 'Emta Hata'raf' pairs a brooding tango pulse in Maqam Nahawand with one of the most famous chromatic vocal leaps in Arabic music."
+  },
+  "Ya Toyour (Taghrid El Balabel)": {
+    lyricist: "Yusuf Badros (يوسف بدروس)",
+    form: "Operatic Vocal Fantasy (قصيدة استعراضية)",
+    backstory: "Written by Mohammed El Qasabgi in 1941 specifically to showcase Asmahan's extraordinary soprano-to-alto range, 'Ya Toyour' imitates birdsong with soaring trills and arpeggios in radiant Maqam Ajam."
+  },
+  "Ahwa": {
+    lyricist: "Mamoun El Shennawi (مأمون الشناوي)",
+    form: "Classical Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Farid Al Atrash in 1944, 'Ahwa' pairs tender romantic longing with subtle, expressive quarter-flat E (Sikah) inflections in Maqam Bayati on D."
+  },
+  "Alayk Salat Allah Wa Salamuh": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Devotional Spiritual Anthem (ابتهال ديني)",
+    backstory: "Composed by Farid Al Atrash on lyrics by Badi' Khayri for their 1941 film 'Intisar Al-Shabab', this reverent hymn stands as a landmark religious recording anchored in pure Maqam Rast on C."
+  },
+  "Dakhlak Ya Tair El Warwar": {
+    lyricist: "Traditional Levantine / Farid Al Atrash (تراث شامي)",
+    form: "Levantine Folk-Tarab Song (أغنية شامية)",
+    backstory: "Recorded in 1940 with her brother Farid Al Atrash, this charming Levantine folk-styled melody honors Asmahan's Syrian-Druze heritage through warm, conversational phrasing in Maqam Bayati."
+  },
+  "Eini Fi Eino": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Poetic Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Riad Al Sunbati in 1941, 'Eini Fi Eino' opens with the poignant microtonal longing of Maqam Saba before blossoming into dramatic Maqam Hijaz modulations."
+  },
+  "Ana Elli Astahal": {
+    lyricist: "Bayram al-Tunisi (بيرم التونسي)",
+    form: "Dramatic Monologue (مونولوج غنائي)",
+    backstory: "Composed by Mohammed El Qasabgi in 1944 with lyrics by Bayram al-Tunisi, this poignant monologue captures regret and self-reflection over the E half-flat intervals of Maqam Huzam."
+  },
+  "Mahlaaha Eishet El Fallah": {
+    lyricist: "Bayram al-Tunisi (بيرم التونسي)",
+    form: "Pastoral Cinema Song (أغنية سينمائية)",
+    backstory: "Composed by Mohammed Abdelwahab for the 1939 film 'Yawm Sa'id', this pastoral ode to rural Egyptian life radiates warmth and simplicity in bright Maqam Rast."
+  },
+  "Regou' El Hawa": {
+    lyricist: "Yusuf Badros (يوسف بدروس)",
+    form: "Classical Tarab Song (أغنية طربية)",
+    backstory: "Composed by Farid Al Atrash in 1941, 'Regou' El Hawa' highlights Asmahan's dramatic poise and crisp augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Faraq Ma Beinana Leih El Zaman": {
+    lyricist: "Ali El-Kassar / Yusuf Badros (يوسف بدروس)",
+    form: "Melancholic Oud & Voice Ballad (أغنية عاطفية)",
+    backstory: "Recorded in 1940, this intimate collaboration between Asmahan and Farid Al Atrash weaves melancholic phrasing in Maqam Kurd on D with responsive solo oud passages."
+  },
+  "Isqini Al-Rah": {
+    lyricist: "Bishara Al-Khoury (بشارة الخوري)",
+    form: "Muwashshah-Inspired Qasida (موشح وقصيدة)",
+    backstory: "Composed by Mohammed El Qasabgi in 1937 on verses by Lebanese poet Bishara Al-Khoury ('Al-Akhtal Al-Saghir'), this early masterpiece showcases Asmahan's command of classical Maqam Sikah."
+  },
+  "Kan Li Amal": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Cinema Dramatic Monologue (مونولوج سينمائي)",
+    backstory: "Composed by Mohammed El Qasabgi for the 1941 film 'Intisar Al-Shabab', 'Kan Li Amal' ranks among the most emotionally devastating monologues in Arabic cinema, anchored in Maqam Saba."
+  },
+  "Shams El Asil (Asmar)": {
+    lyricist: "Bayram al-Tunisi / Farid Al Atrash (بيرم التونسي)",
+    form: "Levantine-Egyptian Tarab Song (أغنية طربية)",
+    backstory: "Recorded in 1941 with Farid Al Atrash, this vibrant piece showcases Asmahan's modal versatility by pairing a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Fi Youm Wa Leila": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed Abdelwahab in 1978 on lyrics by Hussein Al-Sayed, 'Fi Youm Wa Leila' marked a historic milestone in Warda's career, unfolding from a noble Maqam Rast opening into sweeping, multi-movement orchestral modulations."
+  },
+  "Batwanes Beek": {
+    lyricist: "Omar Batisha (عمر بطيشة)",
+    form: "1990s Tarab-Pop Revival (أغنية طربية معاصرة)",
+    backstory: "Composed by Salah El Sharnoubi in 1992 with lyrics by Omar Batisha, 'Batwanes Beek' sparked a 1990s renaissance for Warda across the Arab world, pairing an irresistible modern rhythm with authentic Maqam Bayati on D."
+  },
+  "El Oyoun El Soud": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Baligh Hamdi in 1972 as a deeply personal gift during their romance, 'El Oyoun El Soud' stands among their most iconic collaborations, showcasing Warda's soaring emotional range in Maqam Nahawand."
+  },
+  "Awqati Betehlaw": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Classical Cairene Tarab (أغنية طربية)",
+    backstory: "Composed by Sayed Mekawy in 1979—and originally sketched for Umm Kulthum before her passing—'Awqati Betehlaw' found its definitive voice in Warda, radiating joy and effortless takht rapport in Maqam Rast on C."
+  },
+  "Harramt Ahebbak": {
+    lyricist: "Omar Batisha (عمر بطيشة)",
+    form: "Modern Arabic Classic (أغنية عصرية)",
+    backstory: "Another blockbuster collaboration with composer Salah El Sharnoubi and lyricist Omar Batisha in 1993, 'Harramt Ahebbak' blends driving contemporary percussion with passionate, lyrical phrasing in Maqam Kurd on D."
+  },
+  "Esmaouni": {
+    lyricist: "Sayed Morsi (سيد مرسي)",
+    form: "Concert Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1973 on lyrics by Sayed Morsi, 'Esmaouni' invites the listener into an intimate musical confession, weaving warm Maqam Bayati phrases with responsive solo instrument dialogues."
+  },
+  "Khadni El Haneen": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Nostalgic Orchestral Tarab (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1975, 'Khadni El Haneen' opens with the poignant microtonal longing of Maqam Saba on D, capturing vulnerability and bittersweet memory with remarkable restraint."
+  },
+  "Lawla El Malamah": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Tango-Inflected Orchestral Song (أغنية عاطفية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1973 on lyrics by Morsi Gamil Aziz, 'Lawla El Malamah' fuses crisp Argentine tango syncopation with sophisticated Cairene string writing in Maqam Nahawand on D."
+  },
+  "Akdeb Aleik": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Theatrical Tarab Showpiece (أغنية طربية)",
+    backstory: "Composed by Mohammed El Mougi in 1975 with lyrics by Morsi Gamil Aziz, 'Akdeb Aleik' builds dramatic tension through bold orchestral stabs and intense vocal climaxes in Maqam Hijaz on D."
+  },
+  "Narra't El-Gheera": {
+    lyricist: "Omar Batisha (عمر بطيشة)",
+    form: "Contemporary Tarab Song (أغنية طربية معاصرة)",
+    backstory: "Composed by Salah El Sharnoubi in 1995, 'Narra't El-Gheera' channels fiery romantic jealousy across the dramatic augmented-second intervals of Maqam Hijaz Kar."
+  },
+  "Mahlak Ya Masri": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "Celebratory Orchestral Anthem (أغنية وطنية واحتفالية)",
+    backstory: "Composed by Baligh Hamdi in 1974 on lyrics by Mohamed Hamza, 'Mahlak Ya Masri' celebrates Egyptian warmth and spirit with bright brass fanfares and full orchestral energy in Maqam Ajam."
+  },
+  "Ya Habibi La Taghib": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Early Classical Tarab (أغنية طربية أصيلة)",
+    backstory: "Recorded in 1962 during Warda's early years in Cairo, this collaboration with composer Riad Al Sunbati and poet Ahmed Rami showcases her classical poise over the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "Qalbi Saeed": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Upbeat Cairene Tarab (أغنية طربية)",
+    backstory: "Composed by Sayed Mekawy in 1977 on lyrics by Abdel Wahab Mohammed, 'Qalbi Saeed' bubbles with Cairene optimism and crisp quarter-tone E and B inflections in Maqam Rast."
+  },
+  "Dandanah": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Playful Orchestral Tarab (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1976, 'Dandanah' blends conversational charm with rich modal color by pairing a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Wahashtouni": {
+    lyricist: "Sayed Morsi (سيد مرسي)",
+    form: "Return-to-Stage Concert Anthem (أغنية العودة للمسرح)",
+    backstory: "Composed by Baligh Hamdi in 1972 on lyrics by Sayed Morsi, 'Wahashtouni' marked Warda's triumphant return to the stage after a decade-long hiatus in Algeria, anchored on the luminous E half-flat tonic of Maqam Sikah."
+  },
+  "Sett El Habayeb": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Iconic Family & Mother's Day Anthem (أغنية عيد الأم الخالدة)",
+    backstory: "Composed in 1958 by Mohammed Abdelwahab in a single inspired sitting after poet Hussein Al-Sayed wrote the verses for his mother, 'Sett El Habayeb' became the Arab world's quintessential tribute to motherhood, anchored in warm, tender Maqam Bayati on D."
+  },
+  "Ana Albi Leek Mayyal": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Breakthrough Egyptian Tarab Classic (طقطوقة عصرية)",
+    backstory: "Composed by Mohammed El Mougi in 1957 on lyrics by Morsi Gamil Aziz, this joyous, lilting song launched Fayza Ahmed to superstardom in Cairo, showcasing her radiant tone across bright Maqam Rast intervals."
+  },
+  "Beit El Ezz": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Wedding & Family Celebration Anthem (أغنية أفراح خالدة)",
+    backstory: "Composed by Mohammed El Mougi in 1960 for the film 'Ana W Banati', 'Beit El Ezz' remains an essential staple of Arab weddings and family gatherings, brimming with festive energy in Maqam Rast on C."
+  },
+  "Yamma El Qamar Al Bab": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Folk-Inflected Tarab Classic (أغنية شعبية عصرية)",
+    backstory: "Composed by Mohammed El Mougi in 1957, 'Yamma El Qamar Al Bab' pairs playful rural storytelling with Fayza Ahmed's crystalline vocal agility and expressive ornamentations in Maqam Bayati."
+  },
+  "Asmar Ya Asmarani": {
+    lyricist: "Ismail El Habrouk (إسماعيل الحبروك)",
+    form: "Cinema Romantic Classic (أغنية سينمائية)",
+    backstory: "Composed by Kamal Al Taweel for the beloved 1958 film 'El Wesada El Khaleya' starring Abdelhalim Hafez, Fayza Ahmed's version pairs intimate acoustic charm with lyrical phrasing in Maqam Nahawand."
+  },
+  "Tamar Henna": {
+    lyricist: "Galil El Bendary (جليل البنداري)",
+    form: "Theatrical Cinema Masterpiece (أغنية سينمائية استعراضية)",
+    backstory: "Composed by Mohammed El Mougi for the 1957 musical drama 'Tamar Henna', this vivid, atmospheric number channels dramatic intensity through Maqam Hijaz on D."
+  },
+  "Hammal El Asiyya": {
+    lyricist: "Ismail El Habrouk (إسماعيل الحبروك)",
+    form: "Dramatic Tarab Monologue (مونولوج غنائي)",
+    backstory: "Composed by Kamal Al Taweel in 1958, 'Hammal El Asiyya' highlights Fayza Ahmed's emotional depth and control as she navigates the poignant microtonal intervals of Maqam Saba."
+  },
+  "Ya Ghali Alayya": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Classical Abdelwahab Tarab (أغنية طربية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1959 on lyrics by Hussein Al-Sayed, 'Ya Ghali Alayya' blends refined Cairene string orchestration with the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Khaleek Ma'aya": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "1970s Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed in 1974 by her husband and lifelong musical partner Mohammed Sultan, 'Khaleek Ma'aya' frames Fayza Ahmed's mature, expressive timbre in smooth Maqam Kurd on D."
+  },
+  "Gharib Ya Zaman": {
+    lyricist: "Omar Batisha (عمر بطيشة)",
+    form: "Orchestral Tarab Ballad (أغنية طربية معاصرة)",
+    backstory: "Another acclaimed collaboration with composer Mohammed Sultan in 1976, 'Gharib Ya Zaman' pairs sweeping symphonic strings with dramatic phrasing in Maqam Nahawand on D."
+  },
+  "Ayouni Sahranin": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Mohammed Sultan in 1975, 'Ayouni Sahranin' captures sleepless romantic longing by combining a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Malish Illa Enta": {
+    lyricist: "Fathi Qoura (فتحي قورة)",
+    form: "Classical Sunbati Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed by Riad Al Sunbati in 1963, 'Malish Illa Enta' showcases Fayza Ahmed's expansive vocal register and classical restraint over traditional Maqam Sikah."
+  },
+  "Hobbak Ya Hayati": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Melodic Orchestral Song (أغنية عاطفية)",
+    backstory: "Composed by Baligh Hamdi in 1966, 'Hobbak Ya Hayati' radiates youthful warmth and celebratory orchestral color in bright Maqam Ajam."
+  },
+  "Bessaraha": {
+    lyricist: "Mamoun El Shennawi (مأمون الشناوي)",
+    form: "Long-Form Abdelwahab Showcase (أغنية طويلة)",
+    backstory: "Composed by Mohammed Abdelwahab in 1961 on lyrics by Mamoun El Shennawi, 'Bessaraha' puts Fayza Ahmed's commanding vocal power on full display across the symmetrical intervals of Maqam Hijaz Kar."
+  },
+  "Te'alali Yaba": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Levantine-Egyptian Folk Gem (أغنية شعبية شامية مصرية)",
+    backstory: "Composed by Mohammed El Mougi in 1958, 'Te'alali Yaba' playfully bridges Fayza Ahmed's Syrian-Lebanese upbringing with Cairene takht spirit in lively Maqam Bayati."
+  },
+  "Eyoun El Alb": {
+    lyricist: "Abdel Rahman el-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Intimate Orchestral Tarab (أغنية طربية معاصرة)",
+    backstory: "Composed by Mohammed El Mougi in 1980 on colloquial verses by poet Abdel Rahman el-Abnudi, 'Eyoun El Alb' became one of Najat Al Saghira's defining late-career masterpieces, showcasing her signature whisper-to-crescendo vocal control in Maqam Nahawand."
+  },
+  "Ana Ba'shaq El Bahr": {
+    lyricist: "Abdel Rahim Mansour (عبد الرحيم منصور)",
+    form: "Modernist Orchestral Ballad (أغنية عصرية)",
+    backstory: "Composed and arranged by Hany Shenouda in 1982 on lyrics by Abdel Rahim Mansour, 'Ana Ba'shaq El Bahr' brought a breezy, contemporary chamber-pop sensibility to Najat's catalog over minor-toned Maqam Nahawand on D."
+  },
+  "La Takzibi": {
+    lyricist: "Kamel El Shennawi (كامل الشناوي)",
+    form: "Dramatic Classical Qasida (قصيدة غنائية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1962 on Kamel El Shennawi's anguished poem of romantic betrayal, 'La Takzibi' was performed in the film 'Al-Shumou' Al-Sawdaa' and stands as a towering dramatic showcase in Maqam Bayati on D."
+  },
+  "Ayazonno": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Mohammed Abdelwahab in 1960, 'Ayazonno' marked the historic first musical setting of Syrian poet Nizar Qabbani's verses, opening in stately Maqam Rast on C before unfolding through rich orchestral modulations."
+  },
+  "El Qareeb Mennak Baeid": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Long-Form Classical Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed Abdelwahab in 1966 on lyrics by Hussein Al-Sayed, this extended tarab work highlights Najat's poised breath control across intricate Bayati-to-Hijaz modal transitions."
+  },
+  "Ama Barawa": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Playful Cinema Song (طقطوقة سينمائية)",
+    backstory: "Composed by Mohammed Abdelwahab for the 1971 film 'Ebnati Al-Aziza', 'Ama Barawa' reveals Najat's light-hearted, flirtatious charm over crisp quarter-tone intervals in Maqam Rast on C."
+  },
+  "Maza Aqoul Lahu": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Another celebrated collaboration uniting Nizar Qabbani, Mohammed Abdelwahab, and Najat Al Saghira in 1965, 'Maza Aqoul Lahu' captures delicate hesitation over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "As'al Alayya": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Lyrical Tarab Ballad (أغنية عاطفية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1963 on lyrics by Hussein Al-Sayed, 'As'al Alayya' pairs Najat's tender, crystalline phrasing with intimate solo qanun and string dialogues in Maqam Kurd."
+  },
+  "Saken Fi Hayyena El Sayyida": {
+    lyricist: "Zein El Abedin Abdullah (زين العابدين عبد الله)",
+    form: "Cairene Folk-Inflected Song (أغنية قاهرية شعبية)",
+    backstory: "Composed by Mohammed El Mougi in 1961, this charming portrait of Cairo's historic Sayyida Zeinab neighborhood blends warm local color with classic Maqam Bayati phrasing."
+  },
+  "Shakl Tani": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Upbeat Latin-Egyptian Tarab (أغنية استعراضية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1964, 'Shakl Tani' radiates buoyant optimism by blending lively Latin-inspired percussion with bright, celebratory melodies in Maqam Ajam."
+  },
+  "Bahlam Ma'ak": {
+    lyricist: "Abdel Rahim Mansour (عبد الرحيم منصور)",
+    form: "Acoustic Contemporary Classic (أغنية معاصرة)",
+    backstory: "Composed by Hany Shenouda in 1979 on lyrics by Abdel Rahim Mansour, 'Bahlam Ma'ak' helped usher in a modern Egyptian acoustic sound, pairing soft guitar arpeggios with dreamy phrasing in Maqam Kurd."
+  },
+  "Ya Msafer Wahdak": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Classical Tarab Reinterpretation (أغنية طربية)",
+    backstory: "Originally composed and sung by Mohammed Abdelwahab in 1946, Najat Al Saghira's 1970 interpretation brings a hushed, intimate vulnerability to its rhumba pulse and dramatic Maqam Hijaz intervals."
+  },
+  "Fe West El Tariq": {
+    lyricist: "Abdel Rahim Mansour / Ziad Rahbani (عبد الرحيم منصور)",
+    form: "Lebanese-Egyptian Crossover Ballad (أغنية عاطفية)",
+    backstory: "Composed and arranged by Lebanese innovator Ziad Rahbani in 1986, 'Fe West El Tariq' represents a rare, lushly orchestrated bridge between Beirut's modern chamber jazz aesthetic and Najat's Cairene lyricism in Maqam Nahawand."
+  },
+  "Ouloulou": {
+    lyricist: "Maamoun El Shennawi (مأمون الشناوي)",
+    form: "Dramatic Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Kamal Al Taweel in 1962, 'Ouloulou' channels understated heartbreak and longing through the deeply expressive microtonal intervals of Maqam Saba."
+  },
+  "Illi Tahibbu": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1972 on lyrics by Morsi Gamil Aziz, 'Illi Tahibbu' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "El Leil Ya Leila": {
+    lyricist: "Moustafa Mahmoud / Traditional Lebanese Verse (مصطفى محمود)",
+    form: "Lebanese Mountain Mawwal & Tarab Song (موال وأغنية جبلية)",
+    backstory: "Composed and sung by Wadih El Safi in 1968, 'El Leil Ya Leila' stands as the ultimate showcase of his monumental baritone-tenor vocal range, opening with an iconic free-rhythm mawwal before settling into deep, resonant Maqam Bayati on D."
+  },
+  "Allah Ma'ak Ya Hawana": {
+    lyricist: "Asaad Saba (أسعد سابا)",
+    form: "Heroic Tarab Farewell Ballad (أغنية طربية)",
+    backstory: "Composed by Wadih El Safi in 1970 on lyrics by Lebanese zajal poet Asaad Saba, 'Allah Ma'ak Ya Hawana' combines dramatic orchestral swells with commanding, soaring vocal declamation in Maqam Bayati."
+  },
+  "Dar Ya Dar": {
+    lyricist: "Rahbani Brothers / Tawfiq Barakat (توفيق بركات)",
+    form: "Nostalgic Pan-Arab Anthem (أغنية وطنية وحنين)",
+    backstory: "Composed by Egyptian master Baligh Hamdi in 1973, 'Dar Ya Dar' became a universal anthem of homeland and memory across the Arab world, pairing Wadih El Safi's warm, fatherly timbre with stately Maqam Rast on C."
+  },
+  "Andak Bahriyya Ya Rayyis": {
+    lyricist: "Michel Tohmé (ميشال طعمة)",
+    form: "Coastal Levantine Folk Dance (أغنية فولكلورية بحرية)",
+    backstory: "Composed by Wadih El Safi in 1966, this exuberant tribute to Lebanese sailors and fishermen pulses with coastal dabke energy and crisp quarter-tone inflections in Maqam Rast."
+  },
+  "Lebnan Ya Qit'at Sama": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Patriotic Mountain Ode (نشيد وطني لبناني)",
+    backstory: "Composed by Philemon Wehbe in 1964 on lyrics by Maroun Karam, 'Lebnan Ya Qit'at Sama' ('Lebanon, Piece of Heaven') channels pure mountain pride through soaring, crystalline phrases in Maqam Bayati."
+  },
+  "Wayn El Malayean": {
+    lyricist: "Ali El-Kilani / Wadih El Safi (علي الكيلاني)",
+    form: "Pan-Arab Dramatic Anthem (نشيد قومي)",
+    backstory: "Composed by Wadih El Safi in 1967, this impassioned pan-Arab invocation pairs grand orchestral brass and strings with heroic vocal phrasing in minor-toned Maqam Nahawand."
+  },
+  "Ya Eini Al Sabr": {
+    lyricist: "Asaad Saba (أسعد سابا)",
+    form: "Poignant Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Wadih El Safi in 1965 on verses by Asaad Saba, 'Ya Eini Al Sabr' highlights his unmatched mastery of traditional Levantine ornamentations across the sorrowful microtonal intervals of Maqam Saba."
+  },
+  "Zarani El Mahboub": {
+    lyricist: "Traditional Levantine Qadd (قد تراثي)",
+    form: "Traditional Qadd & Tarab (قدّ حلبي وشامي)",
+    backstory: "Arranged and performed by Wadih El Safi in 1962, 'Zarani El Mahboub' infuses a classic Levantine qadd with rich mountain resonance and vibrant augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Ala Allah T'oud": {
+    lyricist: "Michel Tohmé (ميشال طعمة)",
+    form: "Orchestral Romantic Classic (أغنية طربية)",
+    backstory: "Composed by Farid Al Atrash in 1971 specifically for Wadih El Safi, this historic meeting of two Levantine giants blends Farid's signature orchestral lyricism with Wadih's majestic voice in Maqam Nahawand on D."
+  },
+  "Kifak Ya Jar": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Theatrical Village Song (أغنية مسرحية رحبانية)",
+    backstory: "Written by the Rahbani Brothers in 1961 for their Baalbeck musical theater productions, 'Kifak Ya Jar' radiates neighborly warmth and pastoral charm in bright Maqam Ajam."
+  },
+  "Ya Qamar El Dar": {
+    lyricist: "Abdel Jalil Wehbe (عبد الجليل وهبي)",
+    form: "Village Serenade (أغنية قروية)",
+    backstory: "Composed by Wadih El Safi in 1969, 'Ya Qamar El Dar' celebrates traditional Lebanese hospitality and evening gatherings over the sweet E half-flat scale of Maqam Huzam."
+  },
+  "Mijana & Ataba (Jabalna)": {
+    lyricist: "Traditional Lebanese Zajal (ميجانا وعتابا تراثية)",
+    form: "Improvised Lebanese Folk Form (ميجانا وعتابا)",
+    backstory: "Recorded in 1960, Wadih El Safi's rendition of 'Mijana & Ataba' established the gold standard for Lebanese folk vocal improvisation, exploring the full expressive compass of Maqam Bayati on D."
+  },
+  "Rah Halfak Bel Ghosn Ya Asfour": {
+    lyricist: "Michel Tohmé (ميشال طعمة)",
+    form: "Lyrical Mountain Ballad (أغنية جبلية)",
+    backstory: "Composed by Philemon Wehbe in 1963 on lyrics by Michel Tohmé, this tender pastoral song weaves delicate dialogue between voice and traditional folk instruments in Maqam Sikah."
+  },
+  "Tlou' Ya Qamar": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Nocturnal Mountain Ballad (أغنية ليلية)",
+    backstory: "Composed by Wadih El Safi in 1972, 'Tlou' Ya Qamar' evokes moonlit nights in the Chouf mountains through smooth, contemplative melodic lines in Maqam Kurd on D."
+  },
+  "Ya Ibni": {
+    lyricist: "Wadih El Safi / Lebanese Verse (وديع الصافي)",
+    form: "Paternal Wisdom Song (أغنية إنسانية)",
+    backstory: "Composed by Wadih El Safi in 1975, 'Ya Ibni' delivers heartfelt fatherly counsel to the next generation by pairing a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Maqadir": {
+    lyricist: "Prince Mohammed Al-Abdullah Al-Faisal (الأمير محمد العبد الله الفيصل)",
+    form: "Pan-Arab Khaliji Tarab Classic (أغنية خليجية طربية)",
+    backstory: "Composed by Siraj Omar in 1973 on lyrics by Prince Mohammed Al-Abdullah Al-Faisal, 'Maqadir' carried Saudi and Khaliji song across the entire Arab world, pairing sweeping orchestral strings with Talal Maddah's deeply soulful phrasing in Maqam Bayati on D."
+  },
+  "Watani Al-Habib": {
+    lyricist: "Mustafa Balilah (مصطفى بليلة)",
+    form: "Saudi National Classic (نشيد وطني سعودي)",
+    backstory: "Composed and sung by Talal Maddah in 1961 on lyrics by Mustafa Balilah, 'Watani Al-Habib' ('My Beloved Homeland') became an enduring national anthem of devotion and pride, anchored in bright, noble Maqam Rast on C."
+  },
+  "Zaman Al-Samt": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Poetic Orchestral Ballad (قصيدة غنائية)",
+    backstory: "A landmark 1979 collaboration with poet Prince Badr bin Abdulmohsen, 'Zaman Al-Samt' ('Time of Silence') weaves introspective verse and delicate acoustic accompaniment into expressive Maqam Nahawand."
+  },
+  "Agool Lak Eh": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Cairo-Hijaz Tarab Crossover (أغنية طربية)",
+    backstory: "Composed in 1976 by Egyptian master Mohammed Abdelwahab on lyrics by Hussein Al-Sayed, 'Agool Lak Eh' marked a celebrated artistic bridge between Cairo's orchestral tarab tradition and Talal Maddah's warm Hijazi vocal timbre in Maqam Bayati."
+  },
+  "Wardak Ya Zare' Al-Ward": {
+    lyricist: "Abdulkarim Khuzayim (عبد الكريم خزيم)",
+    form: "Hijazi Folk-Classical Breakthrough (أغنية حجازية)",
+    backstory: "Recorded in 1957, 'Wardak Ya Zare' Al-Ward' was Talal Maddah's breakthrough hit, introducing 'Sawt Al-Ard' (Voice of the Earth) to listeners through charming Hijazi phrasing and pure Maqam Rast intervals."
+  },
+  "Sawalif Leil": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Intimate Oud & Voice Tarab (جلسة عود وطرب)",
+    backstory: "Composed by Talal Maddah in 1975 on verses by Prince Badr bin Abdulmohsen, 'Sawalif Leil' captures the intimacy of nocturnal Hijazi gatherings, highlighting his virtuosic oud taqasim in Maqam Hijaz on D."
+  },
+  "La Ta'tezer": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Modern Khaliji Ballad (أغنية عاطفية)",
+    backstory: "Composed by Talal Maddah in 1981, 'La Ta'tezer' ('Do Not Apologize') pairs restrained poetic dignity with smooth, lyrical melodic lines in Maqam Kurd on D."
+  },
+  "Mirtah": {
+    lyricist: "Traditional Hijazi / Thuraiya Qabil (ثريا قابل)",
+    form: "Hijazi Danah Rhythm Song (دانة حجازية)",
+    backstory: "Composed by Talal Maddah in 1978, 'Mirtah' draws on the traditional Meccan and Jeddawi 'Danah' rhythmic heritage, setting lilting syncopations over the luminous E half-flat scale of Maqam Sikah."
+  },
+  "Ya Sahibi": {
+    lyricist: "Prince Khaled Al-Faisal (الأمير خالد الفيصل)",
+    form: "Poetic Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Talal Maddah in 1974 on poignant verses by Prince Khaled Al-Faisal ('Da'im Al-Saif'), 'Ya Sahibi' explores emotional vulnerability through the microtonal depths of Maqam Saba."
+  },
+  "Aghrab": {
+    lyricist: "Prince Mohammed Al-Abdullah Al-Faisal (الأمير محمد العبد الله الفيصل)",
+    form: "Orchestral Khaliji Classic (أغنية خليجية أوركسترالية)",
+    backstory: "Reuniting the celebrated creative trio of Siraj Omar, Prince Mohammed Al-Abdullah Al-Faisal, and Talal Maddah in 1976, 'Aghrab' ('Strangers') frames themes of alienation in dramatic Maqam Nahawand on D."
+  },
+  "Ma'ad Li Qalb": {
+    lyricist: "Prince Khaled Al-Faisal (الأمير خالد الفيصل)",
+    form: "Lyrical Khaliji Ballad (أغنية عاطفية)",
+    backstory: "Composed by Talal Maddah in 1980 on lyrics by Prince Khaled Al-Faisal, 'Ma'ad Li Qalb' balances tender vocal vulnerability on E half-flat (Maqam Huzam) with expressive string responses."
+  },
+  "Ya Bint": {
+    lyricist: "Ibrahim Khafaji (إبراهيم خفاجي)",
+    form: "Upbeat Hijazi Classic (أغنية حجازية)",
+    backstory: "Composed by Talal Maddah in 1968 on lyrics by Saudi poet Ibrahim Khafaji, 'Ya Bint' radiates youthful Hijazi charm and rhythmic vitality in bright Maqam Ajam."
+  },
+  "Kasr Al-Khawatir": {
+    lyricist: "Latifa Al-Shatti / Khaliji Verse (لطيفة الشطي)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Talal Maddah in 1977, 'Kasr Al-Khawatir' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri) to underscore its heartfelt plea."
+  },
+  "Tala' Al-Badr Alayna (Folk / Hijazi)": {
+    lyricist: "Traditional Hijazi & Devotional Verse (تراث حجازي)",
+    form: "Solo Oud Taqsim & Hijazi Mawwal (تقاسيم عود وموال حجازي)",
+    backstory: "Recorded in 1972, this showcase highlights Talal Maddah's mastery of the Hijazi oud tradition, weaving devotional heritage and intricate improvisations across Maqam Hijaz Kar."
+  },
+  "Qassat Ghram": {
+    lyricist: "Talal Maddah / Khaliji Lyricist (طلال مداح)",
+    form: "Late-Career Romantic Classic (أغنية طربية)",
+    backstory: "Composed and recorded in 1983, 'Qassat Ghram' reflects Talal Maddah's mature artistry, delivering intimate storytelling with effortless warmth in Maqam Bayati."
+  },
+  "Al-Amaken": {
+    lyricist: "Mansour Al-Shadi (منصور الشادي)",
+    form: "Modern Khaliji Orchestral Tarab (أغنية خليجية طربية)",
+    backstory: "Composed by Nasser Al-Saleh in 2005 on deeply evocative lyrics by Mansour Al-Shadi, 'Al-Amaken' became a defining modern masterpiece across the Arab world, pairing sweeping symphonic dynamics with Mohammed Abdu's soaring phrasing in Maqam Nahawand."
+  },
+  "Leilat Khamis": {
+    lyricist: "Prince Khaled bin Yazid (الأمير خالد بن يزيد)",
+    form: "Celebratory Khaliji Tarab Classic (أغنية احتفالية خليجية)",
+    backstory: "Composed by Omar Kadres in 1986 on lyrics by Prince Khaled bin Yazid, 'Leilat Khamis' remains an iconic wedding and festive anthem across the Gulf, driven by joyful percussion and expressive intervals in Maqam Bayati on D."
+  },
+  "Rasa'el": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Poetic Orchestral Tarab (قصيدة غنائية)",
+    backstory: "Recorded in Cairo in 1974 with full Egyptian orchestral accompaniment, this landmark collaboration between poet Prince Badr bin Abdulmohsen and composer-singer Mohammed Abdu brought modern Saudi poetic tarab to pan-Arab prominence in Maqam Bayati."
+  },
+  "Lana Allah": {
+    lyricist: "Ibrahim Khafaji (إبراهيم خفاجي)",
+    form: "Breakthrough Hijazi Classic (أغنية حجازية)",
+    backstory: "Composed by Saudi musical pioneer Tariq Abdulhakim in 1967 on lyrics by Ibrahim Khafaji, 'Lana Allah' marked Mohammed Abdu's early breakthrough, showcasing his clear, resonant tenor in noble Maqam Rast on C."
+  },
+  "Ab'ad Kuntum": {
+    lyricist: "Fayeq Abduljaleel (فائق عبد الجليل)",
+    form: "Signature Khaliji Tarab Anthem (أغنية خليجية طربية)",
+    backstory: "Composed by Mohammed Abdu in 1978 on lyrics by Kuwaiti poet Fayeq Abduljaleel, 'Ab'ad Kuntum' fuses traditional Khaliji rhythmic vitality with extended live concert improvisations in Maqam Bayati."
+  },
+  "Mozhela": {
+    lyricist: "Prince Abdulrahman bin Musaed (الأمير عبد الرحمن بن مساعد)",
+    form: "Contemporary Poetic Ballad (قصيدة عصرية)",
+    backstory: "Composed by Sadiq Al-Shaer in 2002 on verses by Prince Abdulrahman bin Musaed, 'Mozhela' pairs sophisticated modern poetry with smooth, lyrical melodic contours in Maqam Kurd on D."
+  },
+  "Bint Al-Nour": {
+    lyricist: "Prince Abdulrahman bin Musaed (الأمير عبد الرحمن بن مساعد)",
+    form: "Samri-Inflected Khaliji Classic (سامري خليجي)",
+    backstory: "Composed by Nasser Al-Saleh in 2000, 'Bint Al-Nour' blends traditional Najdi Samri rhythmic grace with luminous orchestral writing in Maqam Rast."
+  },
+  "Ayouh": {
+    lyricist: "Prince Khaled Al-Faisal (الأمير خالد الفيصل)",
+    form: "Live Concert Call-and-Response (أغنية مسرحية تفاعلية)",
+    backstory: "Composed by Mohammed Abdu in 1984 on lyrics by Prince Khaled Al-Faisal, 'Ayouh' is celebrated for its spirited live audience interaction and dramatic phrasing in Maqam Hijaz on D."
+  },
+  "Fawq Ham Al-Suhub": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Saudi National Anthem (نشيد وطني سعودي)",
+    backstory: "Composed by Mohammed Abdu in 1989 on stirring verses by Prince Badr bin Abdulmohsen, 'Fawq Ham Al-Suhub' ('Above the Peaks of the Clouds') stands as an iconic Saudi patriotic anthem in bright, majestic Maqam Ajam."
+  },
+  "Sawtak Yunadini": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Poetic Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Mohammed Abdu in 1979 on lyrics by Prince Badr bin Abdulmohsen, 'Sawtak Yunadini' explores tender romantic longing through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Ma'ad Badri": {
+    lyricist: "Prince Khaled Al-Faisal (الأمير خالد الفيصل)",
+    form: "Khaliji Orchestral Classic (أغنية خليجية أوركسترالية)",
+    backstory: "Composed by Dr. Abdulrab Idris in 1995 on verses by Prince Khaled Al-Faisal, 'Ma'ad Badri' balances poetic dignity and reflective melancholy over minor-toned Maqam Nahawand on D."
+  },
+  "Ya Mustajeb Lil-Da'i": {
+    lyricist: "Traditional Hijazi Verse (تراث حجازي)",
+    form: "Traditional Hijazi Danah (دانة حجازية)",
+    backstory: "Recorded in 1976, Mohammed Abdu's rendition of 'Ya Mustajeb Lil-Da'i' preserves the classical Meccan and Jeddawi 'Danah' tradition, anchored on the luminous E half-flat scale of Maqam Sikah."
+  },
+  "Ana Al-Mawlou' Biha": {
+    lyricist: "Prince Khaled Al-Faisal (الأمير خالد الفيصل)",
+    form: "Lyrical Khaliji Tarab (أغنية طربية)",
+    backstory: "Composed by Mohammed Abdu in 1982 on lyrics by Prince Khaled Al-Faisal, 'Ana Al-Mawlou' Biha' highlights subtle vocal ornamentations over the E half-flat intervals of Maqam Huzam."
+  },
+  "Ehtaj Laha": {
+    lyricist: "Prince Abdulrahman bin Musaed (الأمير عبد الرحمن بن مساعد)",
+    form: "Expressive Contemporary Tarab (أغنية طربية معاصرة)",
+    backstory: "Composed by Mohammed Abdu in 1998, 'Ehtaj Laha' underscores emotional vulnerability by pairing a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Kull Ma Nasnas": {
+    lyricist: "Prince Khaled Al-Faisal (الأمير خالد الفيصل)",
+    form: "Traditional Najdi Samri (سامري نجدي)",
+    backstory: "Composed by Mohammed Abdu in 1988 on lyrics by Prince Khaled Al-Faisal, 'Kull Ma Nasnas' captures the breezy desert spirit of Najdi Samri music in warm, inviting Maqam Bayati."
+  },
+  "Fog El Nakhal": {
+    lyricist: "Traditional Iraqi Folk / Mulla Othman Al-Mawsili (تراث عراقي)",
+    form: "Baghdadi Pasta & Classical Song (بستة بغدادية)",
+    backstory: "Recorded in 1958, Nathem Al-Ghazali's iconic interpretation of 'Fog El Nakhal' ('Above the Palm Trees') carried Baghdad's 'Pasta' tradition across the entire Arab world, pairing buoyant rhythms with crisp augmented-second intervals in Maqam Hijaz on D."
+  },
+  "Tal'a Min Beit Abuha": {
+    lyricist: "Traditional Iraqi Folk Verse (تراث عراقي)",
+    form: "Baghdadi Pasta & Folk Classic (بستة بغدادية)",
+    backstory: "Recorded in 1959, this beloved Iraqi folk-classical song tells the story of a bride leaving her father's house, illuminated by Nathem Al-Ghazali's warm, radiant phrasing in Maqam Rast on C."
+  },
+  "Ayerouni Bi Shaib": {
+    lyricist: "Classical Arabic Verse (شعر فصيح تراثي)",
+    form: "Iraqi Maqam Ibrahimi & Zuhayri (مقام إبراهيمي وزهيري)",
+    backstory: "Performed in 1960 over delicate Iraqi Chalghi Baghdadi accompaniment of santur and joza, 'Ayerouni Bi Shaib' showcases Nathem Al-Ghazali's dignified mastery of classical Maqam Bayati."
+  },
+  "Qul Lil-Maliha": {
+    lyricist: "Rabi'a ibn Amir Al-Darimi (مسكين الدارمي)",
+    form: "Classical Qasida & Iraqi Maqam (قصيدة ومقام عراقي)",
+    backstory: "Setting the famous Umayyad-era verses of Miskin Al-Darimi ('Say to the beauty in the black veil'), Nathem Al-Ghazali's 1961 recording elevates classical poetry through soaring vocal embellishments in Maqam Hijaz."
+  },
+  "Ya Umm El Oyoun El Soud": {
+    lyricist: "Jubran Al-Khuri / Iraqi Verse (جبران الخوري)",
+    form: "Baghdadi Romantic Classic (أغنية بغدادية)",
+    backstory: "Composed by Iraqi master Nouri Al-Qazzaz in 1960, 'Ya Umm El Oyoun El Soud' blends Cairene-inspired orchestral polish with Nathem Al-Ghazali's velvety Baghdadi phrasing in Maqam Bayati."
+  },
+  "Marrou Alayya El Helween": {
+    lyricist: "Lebanese Folk / Tawfiq Barakat (تراث لبناني)",
+    form: "Levantine-Iraqi Concert Crossover (أغنية طربية)",
+    backstory: "Recorded during Nathem Al-Ghazali's triumphant 1962 concert tour in Beirut, this spirited rendition of Wadih El Safi's classic celebrates deep musical kinship between Baghdad and Lebanon in Maqam Rast."
+  },
+  "Ahibbak Wa Ahib Kul Man Yihibbak": {
+    lyricist: "Traditional Iraqi Colloquial Verse (تراث عراقي)",
+    form: "Iraqi Maqam & Pasta (مقام وبستة عراقية)",
+    backstory: "Recorded in 1957, 'Ahibbak Wa Ahib Kul Man Yihibbak' ('I love you and I love everyone who loves you') exemplifies quintessential Baghdadi vocal pathos across the poignant microtonal intervals of Maqam Saba."
+  },
+  "Hasibtu Wa Ashwaqi": {
+    lyricist: "Al-Mu'tamid ibn Abbad / Classical Verse (شعر فصيح)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Recorded in 1959, this contemplative classical ode highlights Nathem Al-Ghazali's refined diction and melancholic dynamic control in minor-toned Maqam Nahawand."
+  },
+  "Samra Min Qawm Isa": {
+    lyricist: "Classical Arabic Verse (شعر فصيح تراثي)",
+    form: "Iraqi Maqam Segah / Huzam (مقام سيكاه وهزام)",
+    backstory: "Performed in 1961, 'Samra Min Qawm Isa' demonstrates Nathem Al-Ghazali's effortless command of traditional Iraqi Maqam Segah and Huzam over luminous E half-flat intervals."
+  },
+  "Ya Bent El Chalabiyya": {
+    lyricist: "Traditional Mesopotamian & Levantine Verse (تراث مشرقي)",
+    form: "Lively Regional Folk-Tarab (أغنية تراثية)",
+    backstory: "Recorded in 1962, Nathem Al-Ghazali's energetic interpretation of 'Ya Bent El Chalabiyya' highlights the shared Ottoman-Mesopotamian roots of the song in bright Maqam Nahawand on D."
+  },
+  "Khayin": {
+    lyricist: "Traditional Iraqi Colloquial Verse (تراث عراقي)",
+    form: "Baghdadi Tarab Ballad (أغنية بغدادية)",
+    backstory: "Recorded in 1958, 'Khayin' pairs heartfelt Baghdadi storytelling with smooth, expressive phrasing across Maqam Kurd on D."
+  },
+  "Mayhana Mayhana": {
+    lyricist: "Traditional Iraqi Folk Verse (تراث عراقي)",
+    form: "Mesopotamian Folk Song (أغنية فولكلورية عراقية)",
+    backstory: "Recorded in 1956, 'Mayhana Mayhana' preserves one of Iraq's oldest folk melodies, anchored on the expressive E half-flat tonic of Maqam Sikah."
+  },
+  "Asmar Ya Abu El Oyoun El Wisa'": {
+    lyricist: "Traditional Baghdadi Verse (تراث بغدادي)",
+    form: "Baghdadi Pasta (بستة بغدادية)",
+    backstory: "Recorded in 1960, this lively Baghdadi staple blends a warm lower Bayati tetrachord on D with dramatic Hijaz on G (known in Iraq and the Levant as Bayati Shuri or Qarjighar)."
+  },
+  "Wein Ya Qalbi": {
+    lyricist: "Lebanese / Iraqi Lyricist (سليم الحلو)",
+    form: "Classical Tarab Song (أغنية طربية)",
+    backstory: "Composed by Lebanese musicologist and composer Salim Al-Helou in 1961, 'Wein Ya Qalbi' showcases Nathem Al-Ghazali's bright, lyrical resonance in Maqam Ajam."
+  },
+  "Arak Asiyya Al-Dam'i": {
+    lyricist: "Abu Firas al-Hamdani (أبو فراس الحمداني)",
+    form: "Classical Qasida & Iraqi Maqam (قصيدة ومقام عراقي)",
+    backstory: "Recorded in 1962, Nathem Al-Ghazali's rendition of 10th-century poet Abu Firas al-Hamdani's celebrated ode ('I see you holding back your tears') stands as a towering achievement in classical Arabic singing, anchored in dramatic Maqam Hijaz Kar."
+  },
+  "Ana Wa Laila": {
+    lyricist: "Hassan Al-Marwani (حسن المرواني)",
+    form: "Symphonic Modern Qasida (قصيدة سيمفونية)",
+    backstory: "Composed and sung by Kazem Al Saher in 1998 on Iraqi poet Hassan Al-Marwani's anguished university-era poem, 'Ana Wa Laila' became an international phenomenon—even ranking among the top songs worldwide in a BBC poll—driven by sweeping symphonic dynamics in Maqam Nahawand."
+  },
+  "Zidini Ishqan": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Released in 1996, 'Zidini Ishqan' ('Grant Me More Love') exemplifies the iconic partnership between Syrian poet Nizar Qabbani and Kazem Al Saher, building from an intimate acoustic opening into a soaring orchestral climax in Maqam Kurd."
+  },
+  "Ha Habibi": {
+    lyricist: "Karim Al-Iraqi (كريم العراقي)",
+    form: "Iraqi-Arabic Tarab Ballad (أغنية عراقية عربية)",
+    backstory: "Written by Kazem Al Saher's longtime creative partner Karim Al-Iraqi in 1996, 'Ha Habibi' pairs tender, conversational Baghdadi warmth with lush modern string arrangements in Maqam Bayati on D."
+  },
+  "Qouli Ohibbouka": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Modern Poetic Qasida (قصيدة مغناة)",
+    backstory: "Set to Nizar Qabbani's playful, charming verses in 1999, 'Qouli Ohibbouka' ('Say I Love You') showcases Kazem Al Saher's rhythmic vitality and theatrical flair in bright Maqam Nahawand on D."
+  },
+  "Madrasat Al-Hubb": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Long-Form Poetic Suite (قصيدة طويلة)",
+    backstory: "Released in 1997, 'Madrasat Al-Hubb' ('The School of Love') opens with an iconic solo Spanish guitar prelude before unfolding into a grand, multi-section orchestral tribute to Nizar Qabbani's verse in noble Maqam Rast on C."
+  },
+  "Inni Khayyartuki": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Landmark Classical Qasida (قصيدة فصحى)",
+    backstory: "Released in 1994, 'Inni Khayyartuki Fakhtari' ('I Have Given You the Choice, So Choose') marked the watershed collaboration with Nizar Qabbani that earned Kazem Al Saher the title 'Qaysar Al-Oughniya Al-Arabiya', anchored in commanding Maqam Kurd."
+  },
+  "Sallamtak Bi Yad Allah": {
+    lyricist: "Aziz Al-Rassam (عزيز الرسام)",
+    form: "Iraqi Tarab & Jurjina Classic (أغنية عراقية تراثية)",
+    backstory: "Composed by Kazem Al Saher in 1993 on lyrics by Aziz Al-Rassam, 'Sallamtak Bi Yad Allah' propelled him across the Arab world by pairing Iraq's signature 10/8 Jurjina rhythm with heartfelt phrasing in Maqam Bayati."
+  },
+  "El-Mustabidda": {
+    lyricist: "Karim Al-Iraqi (كريم العراقي)",
+    form: "Theatrical Dramatic Song (أغنية درامية)",
+    backstory: "Written by Karim Al-Iraqi in 2001, 'El-Mustabidda' ('The Tyrant') stages a passionate romantic confrontation propelled by bold brass, flamenco-tinged percussion, and fiery intervals in Maqam Hijaz on D."
+  },
+  "Ashhadu An La Imra'a": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Grand Orchestral Qasida (قصيدة أوركسترالية)",
+    backstory: "Released in 2000 on Nizar Qabbani's celebrated ode ('I Bear Witness That No Woman...'), this sweeping composition weaves intricate string countermelodies and dramatic vocal ascents in Maqam Nahawand."
+  },
+  "Hal Indaki Shakk": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Joyous Poetic Qasida (قصيدة غنائية)",
+    backstory: "Composed in 2003 on Nizar Qabbani's exuberant verses ('Do You Have Any Doubt?'), this radiant love song highlights Kazem Al Saher's buoyant vocal agility over bright Maqam Rast intervals."
+  },
+  "Ahebbini Bila Uqad": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Waltz-Inflected Qasida (قصيدة إيقاعية)",
+    backstory: "Released in 2004, 'Ahebbini Bila Uqad' ('Love Me Without Complexes') pairs Qabbani's liberating romantic manifesto with a graceful, sunlit waltz orchestration in Maqam Ajam."
+  },
+  "La Ya Sadiqi": {
+    lyricist: "Aziz Al-Rassam (عزيز الرسام)",
+    form: "Early Baghdadi Tarab Epic (أغنية بغدادية طويلة)",
+    backstory: "Recorded in 1990 during Kazem Al Saher's formative years in Baghdad, 'La Ya Sadiqi' ('No, My Friend') stands as an early tour de force of Iraqi vocal pathos, exploring the deep microtonal nuances of Maqam Saba."
+  },
+  "Baghdad La Tata'allami": {
+    lyricist: "Farouq Jweideh (فاروق جويدة)",
+    form: "Patriotic & Elegiac Qasida (قصيدة وطنية)",
+    backstory: "Composed in 2003 on poignant verses by Egyptian poet Farouq Jweideh, 'Baghdad La Tata'allami' ('Baghdad, Do Not Suffer') channels sorrow and resilience for Iraq's capital over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Eid Wa Hob": {
+    lyricist: "Karim Al-Iraqi (كريم العراقي)",
+    form: "Celebratory Romantic Song (أغنية احتفالية)",
+    backstory: "Written by Karim Al-Iraqi in 2001, 'Eid Wa Hob' celebrates renewal and affection with bright orchestral fanfares and uplifting phrasing in Maqam Ajam."
+  },
+  "Kull Ma Takbar Tahla": {
+    lyricist: "Karim Al-Iraqi (كريم العراقي)",
+    form: "Iraqi Folk-Pop Classic (أغنية عراقية معاصرة)",
+    backstory: "Released in 2002 on lyrics by Karim Al-Iraqi, 'Kull Ma Takbar Tahla' ('The Older You Grow, the Sweeter You Become') blends infectious Iraqi folk rhythms with warm, celebratory phrasing in Maqam Bayati."
+  },
+  "Mini Ana": {
+    lyricist: "Kazem Al Saher (كاظم الساهر)",
+    form: "Modern Iraqi-Levantine Crossover (أغنية عصرية)",
+    backstory: "Written and composed by Kazem Al Saher in 2016 ('Mali Khalq'), this breezy, conversational hit pairs modern acoustic production with smooth, effortless phrasing in Maqam Kurd."
+  },
+  "Al-Mahkama (with Asma Lmnawar)": {
+    lyricist: "Karim Al-Iraqi (كريم العراقي)",
+    form: "Theatrical Vocal Duet (دويتو درامي)",
+    backstory: "Composed by Kazem Al Saher in 2009 on lyrics by Karim Al-Iraqi, 'Al-Mahkama' ('The Courtroom') unites him with Moroccan powerhouse vocalist Asma Lmnawar in a dramatic courtroom dialogue set in Maqam Nahawand."
+  },
+  "Tathakkar": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Released in 1998 on Nizar Qabbani's evocative poem ('Remember'), 'Tathakkar' highlights Kazem Al Saher's dramatic dynamic range and symmetrical melodic turns in Maqam Hijaz Kar."
+  },
+  "Dil'a Al-Nisa'": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Playful Classical Qasida (قصيدة غنائية)",
+    backstory: "Composed in 2009 on Nizar Qabbani's witty verses celebrating feminine charm, 'Dil'a Al-Nisa'' pairs lively traditional percussion with authentic quarter-tone intervals in Maqam Sikah."
+  },
+  "Ya Sayyidati": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Expressive Poetic Qasida (قصيدة فصحى)",
+    backstory: "Released in 1997 on verses by Nizar Qabbani, 'Ya Sayyidati' ('My Lady') underscores emotional devotion by pairing a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Kalimat": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Symphonic Modern Qasida (قصيدة سيمفونية)",
+    backstory: "Composed by Ihsan Al Mounzer in 1991 on Nizar Qabbani's iconic verses, 'Kalimat' ('Words') became Majida El Roumi's signature pan-Arab masterpiece, uniting operatic soprano ascents with sweeping orchestral writing in Maqam Nahawand."
+  },
+  "Ammihlamni": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Breakthrough Lebanese Classic (أغنية لبنانية)",
+    backstory: "Composed by Nour El Mallah in 1975 shortly after Majida El Roumi's breakthrough on 'Studio El Fan', 'Ammihlamni' ('Am Yis'alouni Alayk El Nas') introduced her crystalline, lyrical soprano in warm Maqam Bayati on D."
+  },
+  "Beirut Set El Donia": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Patriotic & Elegiac Qasida (قصيدة وطنية)",
+    backstory: "Composed by Egyptian maestro Jamal Salameh in 1991 on Nizar Qabbani's poignant ode to Beirut ('Ya Set El Donia Ya Beirut'), this monumental anthem pairs dramatic symphonic brass with emotional phrasing in Maqam Nahawand on D."
+  },
+  "Koun Sadiqi": {
+    lyricist: "Suad Al-Sabah (سعاد الصباح)",
+    form: "Poetic Qasida (قصيدة فصحى)",
+    backstory: "Composed by Abdou Mounzer in 1991 on verses by Kuwaiti poet Dr. Suad Al-Sabah, 'Koun Sadiqi' ('Be My Friend') frames an intimate plea for intellectual and emotional companionship in smooth Maqam Kurd."
+  },
+  "Ahebbaka Jiddan": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Modern Romantic Qasida (قصيدة عاطفية)",
+    backstory: "Composed by Marwan Khoury in 2006 on Nizar Qabbani's passionate verses, 'Ahebbaka Jiddan' ('I Love You Deeply') bridges contemporary Lebanese balladry with sweeping orchestral climaxes in Maqam Kurd."
+  },
+  "Ya Saken Afkari": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Lyrical Lebanese Tarab (أغنية طربية)",
+    backstory: "Composed by Ihsan Al Mounzer in 1988, 'Ya Saken Afkari' showcases Majida El Roumi's soaring upper register and poised breath control over bright, balanced intervals in Maqam Rast on C."
+  },
+  "Itazalt El Gharam": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Dramatic Lebanese Tarab (أغنية طربية معاصرة)",
+    backstory: "Composed by Melhem Barakat in 2006 on lyrics by Nizar Francis, 'Itazalt El Gharam' ('I Retired from Love') fuses dynamic Lebanese folk-tarab energy with theatrical vocal phrasing in Maqam Bayati."
+  },
+  "Ana Am Behlam": {
+    lyricist: "Ziad Rahbani (زياد الرحباني)",
+    form: "Jazz-Inflected Orchestral Ballad (أغنية أوركسترالية)",
+    backstory: "Written, composed, and arranged by Ziad Rahbani in 1982, 'Ana Am Behlam' ('I Am Dreaming') pairs rich chamber-jazz harmonic progressions with Majida El Roumi's expressive delivery in Maqam Nahawand."
+  },
+  "Khoudni Habibi": {
+    lyricist: "Henri Zoghaib (هنري زغيب)",
+    form: "Pastoral Romantic Song (أغنية عاطفية)",
+    backstory: "Composed in 1977 by her father, renowned Lebanese musician Halim El Roumi, 'Khoudni Habibi' radiates youthful optimism and classical clarity in bright Maqam Ajam."
+  },
+  "Mata Ya'ti Al-Masaa": {
+    lyricist: "Mahmoud Darwish / Talal Maddah (محمود درويش)",
+    form: "Poetic Evening Qasida (قصيدة غنائية)",
+    backstory: "Recorded in 1994 with orchestral arrangement by Jamal Salameh, 'Mata Ya'ti Al-Masaa' captures twilight longing over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Ma'a Jarida": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Theatrical Narrative Qasida (قصيدة درامية)",
+    backstory: "Composed by Jamal Salameh in 1994 on Nizar Qabbani's vivid storytelling poem ('With a Newspaper'), 'Ma'a Jarida' unfolds like a dramatic operatic scene driven by shifting dynamics in Maqam Nahawand."
+  },
+  "Tawq Al-Yasmin": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Damascene Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Kazem Al Saher in 1998 on Nizar Qabbani's evocative poem of Damascus ('Jasmine Necklace'), this celebrated collaboration unites two icons of modern Arabic song in noble Maqam Rast."
+  },
+  "Law Yom": {
+    lyricist: "Tawfiq Barakat (توفيق بركات)",
+    form: "Lebanese Tarab Classic (أغنية طربية)",
+    backstory: "Composed by Ihsan Al Mounzer in 1990, 'Law Yom' ('Law Yom Ahad') highlights Majida El Roumi's dramatic control and expressive transitions across Maqam Hijaz on D."
+  },
+  "Eih Elly Beyehsal": {
+    lyricist: "Omar Batisha (عمر بطيشة)",
+    form: "Egyptian-Lebanese Tarab Crossover (أغنية طربية)",
+    backstory: "Composed by Egyptian hitmaker Salah El Sharnoubi in 1998 on lyrics by Omar Batisha, 'Eih Elly Beyehsal' pairs lively Cairene rhythmic pulse with agile phrasing in Maqam Bayati."
+  },
+  "Sa'alouni El Nas (Mawal & Song)": {
+    lyricist: "Suad Al-Sabah (سعاد الصباح)",
+    form: "Poetic Summer Ode (قصيدة غنائية)",
+    backstory: "Composed by Ihsan Al Mounzer in 1991 on verses by Dr. Suad Al-Sabah ('Aynaka Layalin Sayfiyya'), this luminous piece celebrates summer nights in radiant Maqam Ajam."
+  },
+  "Sayyidi Al-Ra'is": {
+    lyricist: "Habib Younes (حبيب يونس)",
+    form: "Humanitarian & Civic Anthem (قصيدة إنسانية)",
+    backstory: "Composed by Joseph Khalife in 1996 on lyrics by Habib Younes, 'Sayyidi Al-Ra'is' ('Mr. President') channels conscience and compassion through the poignant microtonal intervals of Maqam Saba."
+  },
+  "La Taghdabi": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Classical Coloratura Qasida (قصيدة فصحى)",
+    backstory: "Composed by Syrian musicologist and composer Saadallah Agha Al-Qalaa in 1998 on Nizar Qabbani's poem ('Do Not Be Angry'), 'La Taghdabi' showcases Majida El Roumi's operatic agility across symmetrical Maqam Hijaz Kar."
+  },
+  "Al-Qalb Al-Maftouh": {
+    lyricist: "Ziad Rahbani (زياد الرحباني)",
+    form: "Chamber-Orchestral Song (أغنية أوركسترالية)",
+    backstory: "Written and arranged by Ziad Rahbani in 1982, 'Al-Qalb Al-Maftouh' ('The Open Heart') blends sophisticated modern counterpoint with authentic quarter-tone intervals in Maqam Sikah."
+  },
+  "Nashid Al-Hubb": {
+    lyricist: "Majida El Roumi (ماجدة الرومي)",
+    form: "Symphonic Romantic Anthem (نشيد الحب)",
+    backstory: "Written by Majida El Roumi and arranged by Jean-Marie Riachi in 2012, 'Nashid Al-Hubb' ('Hymn of Love') pairs sweeping symphonic production with warm, lyrical phrasing in Maqam Kurd on D."
+  },
+  "Qalbi Ma'ak (Live Baalbek)": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Live Baalbek Festival Performance (حفلة بعلبك الحية)",
+    backstory: "Composed by Ihsan Al Mounzer ('Muftaraq Al-Turuq', 1991), this dramatic concert showcase combines a lower Bayati tetrachord on D with Hijaz on G (Bayati Shuri) to heighten its emotional crossroads theme."
+  },
+  "Ala Babi Waqef Qamarein": {
+    lyricist: "Chafic El-Maghribi (شفيق المغربي)",
+    form: "Lebanese Tarab-Pop Masterpiece (أغنية طربية لبنانية)",
+    backstory: "Composed and sung by Melhem Barakat in 1984 on lyrics by Chafic El-Maghribi, 'Ala Babi Waqef Qamarein' became his signature anthem across the Arab world, fusing infectious Lebanese rhythmic vitality with soaring vocal phrasing in Maqam Bayati."
+  },
+  "Abouha Radi": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Upbeat Lebanese Classic (أغنية لبنانية استعراضية)",
+    backstory: "Composed by Melhem Barakat in 1981 on witty lyrics by Maroun Karam, 'Abouha Radi' radiates celebratory wedding-square energy and bright, crisp intervals in Maqam Rast on C."
+  },
+  "Hamama Bayda": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Orchestral Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Melhem Barakat in 1986, 'Hamama Bayda' ('White Dove') showcases his signature blend of classical Arabic tarab ornamentations and sweeping symphonic strings in Maqam Nahawand."
+  },
+  "Ya Hobbi Elly Ghab": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Dramatic Tarab Ballad (أغنية طربية)",
+    backstory: "Released in 1995 on lyrics by his longtime creative partner Nizar Francis, 'Ya Hobbi Elly Ghab' puts Melhem Barakat's commanding vocal power and sustained upper-register climaxes on full display in Maqam Kurd."
+  },
+  "Wahdi Ana": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Theatrical Dramatic Monologue (مونولوج غنائي)",
+    backstory: "Composed by Melhem Barakat in 1988, 'Wahdi Ana' ('All Alone') unfolds like an operatic monologue of solitude and pride over minor-toned Maqam Nahawand on D."
+  },
+  "Kabboush El Tout": {
+    lyricist: "Michel Tohmé (ميشال طعمة)",
+    form: "Lebanese Mountain Folk-Tarab (أغنية جبلية)",
+    backstory: "Composed by Melhem Barakat in 1983 on lyrics by Michel Tohmé, 'Kabboush El Tout' ('Mulberry Cluster') celebrates Lebanese rural life with earthy mountain rhythms in Maqam Bayati."
+  },
+  "La Tehzi Ya Nawaris": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Coastal Poetic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Melhem Barakat in 1989, 'La Tehzi Ya Nawaris' ('Do Not Grieve, O Seagulls') pairs poetic seaside imagery with the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "Mawal Ya Leil (Al-Rabi')": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Romantic Tarab Classic (أغنية طربية)",
+    backstory: "Composed by Melhem Barakat in 1998 ('Ta'a Nensa'), this sweeping romantic favorite blends effortless vocal agility with smooth, lyrical string writing in Maqam Kurd."
+  },
+  "Amaren": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Celebratory Lebanese Hit (أغنية احتفالية)",
+    backstory: "Composed by Melhem Barakat in 1992, 'Amaren' ('Two Moons') overflows with bright orchestral brass, lively dabke pulse, and joyous phrasing in Maqam Ajam."
+  },
+  "Sawt El Hada": {
+    lyricist: "Traditional Lebanese / Maroun Karam (تراث لبناني)",
+    form: "Lebanese Mountaineer Call-and-Response (حداء جبلي)",
+    backstory: "Recorded in 1980, 'Sawt El Hada' channels the traditional 'Hada' mountain vocal call of Lebanon's highlands into a rousing choral and orchestral showcase in noble Maqam Rast."
+  },
+  "Farah El Nas": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Festival Celebration Song (أغنية مهرجانات)",
+    backstory: "Composed by Melhem Barakat in 1994, 'Farah El Nas' ('The Joy of the People') became a staple of his live summer festival concerts, driven by upbeat rhythms in Maqam Ajam."
+  },
+  "Ma Fi Ward": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Expressive Tarab Composition (أغنية طربية)",
+    backstory: "Composed by Melhem Barakat in 1991, 'Ma Fi Ward' ('There Are No Roses') highlights his dramatic dynamic shifts and expressive augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Baddak Million Sana": {
+    lyricist: "Chafic El-Maghribi (شفيق المغربي)",
+    form: "High-Energy Lebanese Classic (أغنية لبنانية إيقاعية)",
+    backstory: "Composed by Melhem Barakat in 1987, 'Baddak Million Sana' ('You Need a Million Years') combines witty, defiant lyrics with crisp, high-spirited rhythmic drive in Maqam Bayati."
+  },
+  "Al-Ghorba Sa'ba": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Exile & Nostalgia Lament (أغنية غربة وحنين)",
+    backstory: "Composed by Melhem Barakat in 1990 during the height of Lebanese emigration, 'Al-Ghorba Sa'ba' ('Exile Is Hard') captures deep homesickness through the poignant microtonal intervals of Maqam Saba."
+  },
+  "Habibi Enta": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Modern Orchestral Romance (أغنية عاطفية معاصرة)",
+    backstory: "Released in 2002 on lyrics by Nizar Francis, 'Habibi Enta' pairs lush symphonic string arrangements with Melhem Barakat's mature, impassioned delivery in Maqam Nahawand."
+  },
+  "Ya Samra Ya Tamr Hindi": {
+    lyricist: "Traditional / Michel Tohmé (ميشال طعمة)",
+    form: "Playful Levantine Folk-Tarab (أغنية شعبية طربية)",
+    backstory: "Recorded in 1982, this lively Levantine classic showcases Melhem Barakat's charismatic humor and rhythmic precision over authentic quarter-tone intervals in Maqam Sikah."
+  },
+  "Lawla El Hawa": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Classical Tarab Showcase (أغنية طربية أصيلة)",
+    backstory: "Composed by Melhem Barakat in 1985, 'Lawla El Hawa' highlights his mastery of classical Arabic vocal ornamentations and takht improvisation in Maqam Rast."
+  },
+  "Zaman El Hob": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Dramatic Orchestral Piece (أغنية طربية)",
+    backstory: "Composed by Melhem Barakat in 1996 ('Ahla Oyoun'), this theatrical showcase pairs sweeping orchestral passages with symmetrical cadences in Maqam Hijaz Kar."
+  },
+  "Shouq": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Expressive Lebanese Tarab (أغنية طربية)",
+    backstory: "Composed by Melhem Barakat in 1984 ('Shoubbak Habibi'), this expressive piece combines a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "A'tini Nay (Rahbani Theater)": {
+    lyricist: "Gibran Khalil Gibran / Rahbani Brothers (جبران خليل جبران)",
+    form: "Rahbani Musical Theater Showcase (مسرح الرحابنة)",
+    backstory: "Performed during Melhem Barakat's formative years as a leading soloist in the Rahbani Brothers' musical theater productions in the 1970s, highlighting his pure classical diction in Maqam Bayati."
+  },
+  "El-Hawa Sultan": {
+    lyricist: "George Yazbeck / Elias Nasser (إلياس ناصر)",
+    form: "Breakthrough Levantine Tarab Classic (أغنية طربية)",
+    backstory: "Composed by George Yazbeck in 1984, 'El-Hawa Sultan' ('Love Is Sovereign') launched George Wassouf to pan-Arab superstardom and bestowed upon him the enduring title 'Sultan El-Tarab', anchored in deeply soulful Maqam Bayati on D."
+  },
+  "Kalam El Nas": {
+    lyricist: "Ahmed Sheta (أحمد شتا)",
+    form: "1990s Tarab Revival Masterpiece (أغنية طربية معاصرة)",
+    backstory: "Composed by Salah El Sharnoubi in 1994 on lyrics by Ahmed Sheta, 'Kalam El Nas' ('People's Gossip') became a defining 1990s phenomenon across the Arab world, pairing sweeping orchestral strings with Wassouf's gravelly, impassioned phrasing in Maqam Nahawand."
+  },
+  "Rouhi Ya Nesmah": {
+    lyricist: "Tawfiq Barakat / Shaker El Mougi (توفيق بركات)",
+    form: "Classical Levantine-Egyptian Tarab (أغنية طربية)",
+    backstory: "Composed by Shaker El Mougi in 1986, 'Rouhi Ya Nesmah' ('Go, O Gentle Breeze') showcases George Wassouf's effortless vocal agility and warm quarter-tone inflections in Maqam Rast on C."
+  },
+  "Leil El Ashiqin": {
+    lyricist: "Ahmed Sheta (أحمد شتا)",
+    form: "Long-Form Concert Tarab Epic (أغنية طويلة)",
+    backstory: "Composed by Shaker El Mougi in 1996 on lyrics by Ahmed Sheta, 'Leil El Ashiqin' ('Night of Lovers') unfolds as a nocturnal concert masterpiece built on smooth, expressive phrases in Maqam Kurd on D."
+  },
+  "Tabib Garrah": {
+    lyricist: "Mustafa Kamel (مصطفى كامل)",
+    form: "Dramatic Concert Anthem (أغنية درامية)",
+    backstory: "Composed by Shaker El Mougi in 1998 on lyrics by Mustafa Kamel, 'Tabib Garrah' ('Surgeon Doctor') opens with bold orchestral statements and impassioned vocal declamation in Maqam Nahawand on D."
+  },
+  "Helf El Qamar": {
+    lyricist: "Nour El Mallah / Maroun Karam (مارون كرم)",
+    form: "Early Lebanese Tarab Classic (أغنية لبنانية طربية)",
+    backstory: "Composed by Nour El Mallah in 1983 during George Wassouf's formative Beirut years, 'Helf El Qamar' ('The Moon Swore') highlights his crystalline youthful tenor and classical ornamentations in Maqam Bayati."
+  },
+  "Sabir W Radi": {
+    lyricist: "Ahmed Sheta (أحمد شتا)",
+    form: "Poetic Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Shaker El Mougi in 1992 on lyrics by Ahmed Sheta, 'Sabir W Radi' ('Patient and Content') channels quiet stoicism and heartbreak through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Salaf W Dein": {
+    lyricist: "Nabil Khalaf (نبيل خلف)",
+    form: "Philosophical Modern Tarab (أغنية عصرية طربية)",
+    backstory: "Composed by Amjad Al-Atafi in 2003 on lyrics by Nabil Khalaf, 'Salaf W Dein' ('What Goes Around Comes Around') reflects on fate and life's lessons over expressive melodic lines in Maqam Kurd on D."
+  },
+  "Ana Asif": {
+    lyricist: "Mustafa Kamel (مصطفى كامل)",
+    form: "Emotional Apology Ballad (أغنية عاطفية)",
+    backstory: "Composed by Shaker El Mougi in 1999 on lyrics by Mustafa Kamel, 'Ana Asif' ('I Am Sorry') pairs dramatic string swells with George Wassouf's raw, vulnerable vocal delivery in Maqam Nahawand."
+  },
+  "Khassamt El Noum": {
+    lyricist: "Fawzi Ibrahim / Ziad Boutros (فوزي إبراهيم)",
+    form: "Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Ziad Boutros in 2006 ('Khasirt Kull El Nas'), this deeply affecting ballad showcases Wassouf's mature expressive gravity over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Law Naweit": {
+    lyricist: "Elias Nasser (إلياس ناصر)",
+    form: "Classical Levantine Tarab (أغنية طربية)",
+    backstory: "Composed by George Yazbeck in 1985 on lyrics by Elias Nasser, 'Law Naweit' highlights Wassouf's agile vocal ornamentations and command of traditional quarter-tone phrasing in Maqam Rast."
+  },
+  "Ya Bayya'in El Hawa": {
+    lyricist: "Nour El Mallah / Lebanese Verse (نور الملاح)",
+    form: "Levantine Folk-Tarab Song (أغنية شعبية طربية)",
+    backstory: "Composed by Nour El Mallah in 1984, 'Ya Bayya'in El Hawa' ('O Sellers of Love') blends lively Levantine rhythmic drive with classic tarab improvisations in Maqam Bayati."
+  },
+  "Basta'nak": {
+    lyricist: "Ahmed Sheta (أحمد شتا)",
+    form: "Dance-Tarab Classic (أغنية إيقاعية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 1994 on lyrics by Ahmed Sheta, 'Basta'nak' ('I Am Waiting for You') pairs infectious dance percussion with vibrant augmented-second intervals in Maqam Hijaz on D."
+  },
+  "El-Hob El-Awwalani": {
+    lyricist: "Ahmed Sheta (أحمد شتا)",
+    form: "Nostalgic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Shaker El Mougi in 1996 on lyrics by Ahmed Sheta, 'El-Hob El-Awwalani' ('First Love') evokes tender nostalgia through warm, melodic phrasing in Maqam Ajam."
+  },
+  "Dol Mush Habayeb": {
+    lyricist: "Mustafa Kamel (مصطفى كامل)",
+    form: "Concert Mawwal & Tarab Showpiece (موال وأغنية طربية)",
+    backstory: "Composed by Shaker El Mougi in 2000 on lyrics by Mustafa Kamel, 'Dol Mush Habayeb' ('These Are Not Beloveds') is celebrated in live concerts for its extended improvised mawwal in Maqam Nahawand."
+  },
+  "Gharib El-Ray": {
+    lyricist: "Mounir Bou Assaf (منير بو عساف)",
+    form: "Modern Lebanese-Arabic Tarab (أغنية عصرية)",
+    backstory: "Composed by Tarek Abou Jaoude in 2004 on lyrics by Mounir Bou Assaf, 'Gharib El-Ray' pairs contemporary acoustic polish with smooth, lyrical phrasing in Maqam Kurd."
+  },
+  "Mawal Ya Leil (Live)": {
+    lyricist: "Traditional Levantine Zajal & Verse (موال تراثي)",
+    form: "Improvised Live Concert Mawwal (موال حي)",
+    backstory: "Recorded live in 1988, this free-rhythm concert improvisation showcases George Wassouf's legendary vocal stamina and quarter-tone precision across Maqam Sikah."
+  },
+  "Zaman El-Aja'eb": {
+    lyricist: "Mustafa Kamel (مصطفى كامل)",
+    form: "Social-Philosophical Tarab Song (أغنية اجتماعية)",
+    backstory: "Composed by Shaker El Mougi in 2001 on lyrics by Mustafa Kamel, 'Zaman El-Aja'eb' ('Age of Wonders') delivers biting social reflection over the dramatic, symmetrical intervals of Maqam Hijaz Kar."
+  },
+  "Bet'atebni Ala Kelma": {
+    lyricist: "Bahaa El-Din Mohammed (بهاء الدين محمد)",
+    form: "Expressive Contemporary Tarab (أغنية طربية معاصرة)",
+    backstory: "Composed by Waleed Saad in 2008 on lyrics by Bahaa El-Din Mohammed, 'Bet'atebni Ala Kelma' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Farhat El-Umr (Live)": {
+    lyricist: "Elias Nasser (إلياس ناصر)",
+    form: "Live Celebratory Tarab Classic (أغنية طربية حية)",
+    backstory: "Composed by George Yazbeck in 1987, this spirited live concert favorite radiates festive joy and authentic quarter-tone warmth in Maqam Rast on C."
+  },
+  "Zayy El Assal": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "Egyptian-Lebanese Tarab Classic (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1968 on lyrics by Mohamed Hamza, 'Zayy El Assal' ('Like Honey') became one of Sabah's most beloved pan-Arab hits, pairing radiant Cairene orchestral warmth with joyous intervals in Maqam Rast on C."
+  },
+  "Sa'at Sa'at": {
+    lyricist: "Abdel Rahman el-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Dramatic Orchestral Ballad (أغنية درامية)",
+    backstory: "Composed by Egyptian maestro Jamal Salameh in 1981 on colloquial verses by poet Abdel Rahman el-Abnudi, 'Sa'at Sa'at' ('Sometimes') showcases Sabah's sustained vocal power and theatrical range in Maqam Nahawand."
+  },
+  "Yana Yana": {
+    lyricist: "Morsi Gamil Aziz (مرسي جميل عزيز)",
+    form: "Dance-Tarab Classic (أغنية استعراضية)",
+    backstory: "Composed by Baligh Hamdi in 1969 on lyrics by Morsi Gamil Aziz, 'Yana Yana' fuses infectious rhythmic vitality with playful vocal agility in vibrant Maqam Bayati on D."
+  },
+  "Allo Beirut": {
+    lyricist: "Elias Rahbani (إلياس الرحباني)",
+    form: "Nostalgic City Anthem (أغنية وطنية لبيروت)",
+    backstory: "Written and composed by Elias Rahbani in 1974, 'Allo Beirut' became a cherished ode to Lebanon's capital, blending upbeat modern orchestration with bright, melodic phrasing in Maqam Ajam."
+  },
+  "Akhadou El Rih": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Baalbek Festival Theatrical Classic (أغنية مسرحية رحبانية)",
+    backstory: "Composed by the Rahbani Brothers in 1962 for the Baalbeck International Festival, 'Akhadou El Rih' pairs poetic mountain imagery with sweeping, minor-toned lyricism in Maqam Nahawand on D."
+  },
+  "Ashiqah W Ghalbanah": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "Golden-Era Cinema Hit (أغنية سينمائية)",
+    backstory: "Composed by Baligh Hamdi in 1969 during Sabah's prolific Egyptian cinema era, 'Ashiqah W Ghalbanah' charms listeners with light-hearted romantic wit over smooth Maqam Kurd."
+  },
+  "Ta'la Tet'ammar Ya Dar": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Lebanese Village Celebration Anthem (أغنية قروية)",
+    backstory: "Written by the Rahbani Brothers in 1964, 'Ta'la Tet'ammar Ya Dar' celebrates hospitality, rebuilding, and communal joy through authentic Levantine rhythms in Maqam Bayati."
+  },
+  "Habibati Ya Habousha": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Lebanese Folk-Tarab Classic (أغنية لبنانية)",
+    backstory: "Composed by Philemon Wehbe in 1971 on lyrics by Maroun Karam, 'Habibati Ya Habousha' sparkles with Lebanese mountain humor and crisp quarter-tone intervals in Maqam Rast."
+  },
+  "Ya Dal'a Dal'a": {
+    lyricist: "Tawfiq Barakat (توفيق بركات)",
+    form: "Playful Tarab Showpiece (أغنية استعراضية)",
+    backstory: "Composed by Farid Al Atrash in 1973, 'Ya Dal'a Dal'a' highlights Sabah's effervescent stage charisma and vocal agility across the sweet E half-flat intervals of Maqam Huzam."
+  },
+  "El-Bousta": {
+    lyricist: "Maroun Karam / Ziad Rahbani (مارون كرم)",
+    form: "Mountain Dabke Classic (دبكة لبنانية)",
+    backstory: "Driven by lively Lebanese mountain dabke rhythms in Maqam Bayati, Sabah's exuberant performance captures the humor and camaraderie of a rural bus journey through Lebanon's villages."
+  },
+  "Amri Lillah (Ataba & Mijana)": {
+    lyricist: "Traditional Lebanese Zajal (ميجانا وعتابا تراثية)",
+    form: "Traditional Lebanese Ataba & Mijana (عتابا وميجانا)",
+    backstory: "Recorded in 1965, this showcase immortalizes Sabah's legendary breath control and soaring upper-register sustain in traditional Lebanese Ataba and Mijana improvisation on Maqam Bayati."
+  },
+  "Malika": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Lyrical Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Jamal Salameh in 1982 ('Mal El Hawa Malo'), this smooth, expressive ballad frames Sabah's warm timbre in flowing Maqam Kurd on D."
+  },
+  "Jib El Mejwez Ya Abboud": {
+    lyricist: "Traditional Lebanese Folk Verse (تراث لبناني)",
+    form: "High-Energy Village Dabke (دبكة شعبية)",
+    backstory: "Recorded in 1970, 'Jib El Mejwez Ya Abboud' celebrates the traditional double-reed mijwiz pipe, propelling dancers with infectious rhythms in bright Maqam Rast."
+  },
+  "Bsat El Rih": {
+    lyricist: "Bayram al-Tunisi (بيرم التونسي)",
+    form: "Pan-Arab Cinema Duet (دويتو سينمائي)",
+    backstory: "Composed by Farid Al Atrash on lyrics by Bayram al-Tunisi for the 1954 film 'Lahn Hobbi', this spirited musical magic-carpet tour salutes Arab capitals in radiant Maqam Ajam."
+  },
+  "Wahyatak Ya Habib": {
+    lyricist: "Hussein Al-Sayed (حسين السيد)",
+    form: "Classical Abdelwahab Composition (أغنية طربية)",
+    backstory: "Composed by Mohammed Abdelwahab in 1957 on lyrics by Hussein Al-Sayed, 'Wahyatak Ya Habib' pairs Cairene orchestral sophistication with Sabah's poised lyricism in Maqam Nahawand."
+  },
+  "Dakhil Oyounak": {
+    lyricist: "Zaki Nassif (زكي نصيف)",
+    form: "Lebanese Heritage Classic (أغنية لبنانية أصيلة)",
+    backstory: "Written and composed by Lebanese musical pioneer Zaki Nassif in 1966, 'Dakhil Oyounak' exemplifies his signature blend of mountain folk spirit and refined modal craftsmanship in Maqam Sikah."
+  },
+  "Shams El Shamousa": {
+    lyricist: "Rahbani Brothers (الأخوين رحباني)",
+    form: "Rahbani Theatrical Song (أغنية مسرحية رحبانية)",
+    backstory: "Composed by the Rahbani Brothers in 1967, 'Shams El Shamousa' radiates theatrical energy and crisp rhythmic drive over vibrant intervals in Maqam Hijaz on D."
+  },
+  "Ya Ahl El Hawa": {
+    lyricist: "Maamoun El Shennawi (مأمون الشناوي)",
+    form: "Classical Sunbati Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed by Riad Al Sunbati in 1955 on lyrics by Maamoun El Shennawi, this rare classical gem reveals Sabah's deep emotional control across the microtonal intervals of Maqam Saba."
+  },
+  "Habbeytak W Bhebbak": {
+    lyricist: "Maroun Karam (مارون كرم)",
+    form: "Expressive Lebanese Tarab (أغنية طربية)",
+    backstory: "Composed by Philemon Wehbe in 1972 on lyrics by Maroun Karam, 'Habbeytak W Bhebbak' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Sallimouly Ala Masr": {
+    lyricist: "Mohamed Hamza (محمد حمزة)",
+    form: "Beirut–Cairo Friendship Anthem (أغنية وطنية)",
+    backstory: "Composed by Baligh Hamdi in 1971 on lyrics by Mohamed Hamza, 'Sallimouly Ala Masr' celebrates Sabah's deep lifelong bond with Egypt in jubilant, brass-accented Maqam Rast."
+  },
+  "Law Ta'rafou": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Breakthrough Egyptian Tarab Classic (أغنية طربية)",
+    backstory: "Composed by Sayed Makkawi in 1993 on lyrics by Abdel Wahab Mohammed, 'Law Ta'rafou' marked Assala Nasri's landmark Cairo debut, showcasing her commanding vocal power and classical poise in authentic Maqam Bayati on D."
+  },
+  "Ya Sabra Yana": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Classical Tarab (أغنية طويلة)",
+    backstory: "Composed by Mohammed El Mougi in 1993, 'Ya Sabra Yana' paired Assala's youthful, crystalline agility with intricate takht-and-orchestra modulations anchored in noble Maqam Rast on C."
+  },
+  "Ghadan Alqak (qasida)": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Dramatic Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Helmi Bakr in 1994 on Nizar Qabbani's fiery poem ('Ighdab'), this theatrical masterpiece unleashes soaring upper-register ascents and sweeping orchestral drama in Maqam Nahawand."
+  },
+  "Ya Majnoun": {
+    lyricist: "Mustafa Kamel (مصطفى كامل)",
+    form: "Pan-Arab Tarab-Pop Anthem (أغنية طربية معاصرة)",
+    backstory: "Composed by Helmi Bakr in 1999 on lyrics by Mustafa Kamel, 'Ya Majnoun' became a defining pan-Arab hit across the turn of the century, propelled by impassioned vocal climaxes in Maqam Kurd."
+  },
+  "Aktar": {
+    lyricist: "Mohamed Atef (محمد عاطف)",
+    form: "Modern Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Tamer Ali in 2006 on lyrics by Mohamed Atef, 'Aktar' blends lush contemporary string writing with Assala's expressive, nuanced delivery in Maqam Nahawand on D."
+  },
+  "Al-Mushtaka": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Long-Form Orchestral Tarab (أغنية طويلة)",
+    backstory: "Composed by Salah El Sharnoubi in 1996 on lyrics by Abdel Wahab Mohammed, 'Al-Mushtaka' stands as a centerpiece of 1990s neo-tarab, unfolding across rich improvisational passages in Maqam Bayati."
+  },
+  "Asfa": {
+    lyricist: "Bahaa El-Din Mohammed (بهاء الدين محمد)",
+    form: "Poetic Heartbreak Ballad (أغنية عاطفية)",
+    backstory: "Composed by Mohamed Diaa in 1998 on lyrics by Bahaa El-Din Mohammed, 'Asfa' ('I Am Sorry') harnesses the deeply poignant microtonal intervals of Maqam Saba on D to convey quiet vulnerability."
+  },
+  "Maba'ash Ana": {
+    lyricist: "Mohamed Diaa / Fawzi Ibrahim (فوزي إبراهيم)",
+    form: "Dramatic Contemporary Ballad (أغنية درامية)",
+    backstory: "Released in 2002, 'Maba'ash Ana' channels fierce emotional resolve and dynamic vocal power through soaring, minor-inflected phrasing in Maqam Kurd on D."
+  },
+  "Sawah (Live) / Ya Akhi Is'al": {
+    lyricist: "Saoud bin Abdullah (سعود بن عبد الله)",
+    form: "Khaliji-Arabic Tarab Crossover (أغنية خليجية طربية)",
+    backstory: "Composed by Amir Abdel Majeed in 2002 on lyrics by Prince Saoud bin Abdullah, 'Ya Akhi Is'al' cemented Assala's mastery of Khaliji tarab, built on the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Samehtak Ketir": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Early Baligh Hamdi Tarab (أغنية طربية)",
+    backstory: "Composed by Baligh Hamdi in 1992 during his final creative chapter, 'Samehtak Ketir' entrusted Assala with his signature Cairene melodic warmth and crisp quarter-tone intervals in Maqam Rast."
+  },
+  "Bint Akaber": {
+    lyricist: "Abu Na'ma (أبو نعمة)",
+    form: "Upper-Egyptian Sa'idi Tarab Hit (أغنية صعيدية طربية)",
+    backstory: "Composed by Mahmoud Khayami in 2019, 'Bint Akaber' fuses driving Upper-Egyptian Sa'idi mizmar and tabla grooves with Assala's commanding vocal ornaments in Maqam Bayati."
+  },
+  "60 Deqiqa Hayah": {
+    lyricist: "Bassem Adel (باسم عادل)",
+    form: "Contemporary Orchestral Ballad (أغنية عصرية)",
+    backstory: "Composed by Mohamed Rahim in 2015 on lyrics by Bassem Adel, '60 Deqiqa Hayah' ('60 Minutes of Life') showcases sweeping harmonic modulations and sustained vocal intensity in Maqam Nahawand."
+  },
+  "Shukran": {
+    lyricist: "Amr El Masry (عمرو المصري)",
+    form: "Modern Acoustic-Orchestral Hit (أغنية عصرية)",
+    backstory: "Composed by Mustafa Al-Assal in 2022, 'Shukran' pairs intimate, understated acoustic verses with soaring, cathartic choruses in Maqam Kurd on D."
+  },
+  "Al-Soura": {
+    lyricist: "Alia (عالية)",
+    form: "Khaliji Tarab Masterpiece (أغنية خليجية طربية)",
+    backstory: "Composed by Saham in 2020 on poetic lyrics by Alia, 'Al-Soura' earned widespread acclaim across the Gulf and Arab world for its intricate melodic turns in resonant Maqam Rast."
+  },
+  "Qad El-Horouf": {
+    lyricist: "Abdulrahman Al-Abnudi (عبد الرحمن الأبنودي)",
+    form: "Grand Orchestral Anthem (أغنية أوركسترالية)",
+    backstory: "Composed by Mahmoud Khayami in 2008 on verses by poet Abdel Rahman el-Abnudi, 'Qad El-Horouf' celebrates devotion and loyalty over radiant orchestral brass and strings in Maqam Ajam."
+  },
+  "Tasawwar": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Levantine-Egyptian Dance-Tarab (أغنية إيقاعية)",
+    backstory: "Composed by Tarek Abou Jaoude in 2004 on lyrics by Nizar Francis, 'Tasawwar' blends lively Levantine rhythmic drive with dramatic augmented-second intervals in Maqam Hijaz on D."
+  },
+  "A'tini Na'mat": {
+    lyricist: "Ahmed Rami (أحمد رامي)",
+    form: "Live Classical Tarab Tribute (أغنية طربية حية)",
+    backstory: "Performed live in 1995 in homage to Riad Al Sunbati and Umm Kulthum, this concert showcase demonstrates Assala's effortless microtonal precision across authentic Maqam Sikah."
+  },
+  "Fawq": {
+    lyricist: "Omar Al-Khairat / Ensemble (عمر خيرت)",
+    form: "Contemporary Dramatic Qasida (قصيدة معاصرة)",
+    backstory: "Released in 2023, 'Fawq' highlights Assala's commanding vocal authority and dramatic dynamic control across the symmetrical cadences of Maqam Hijaz Kar."
+  },
+  "Ghalban": {
+    lyricist: "Menna El-Qei'i (منة القيعي)",
+    form: "Upbeat Egyptian Pop-Tarab Hit (أغنية مصرية إيقاعية)",
+    backstory: "Composed by Ihab Abdelwahed in 2022 on witty lyrics by Menna El-Qei'i, 'Ghalban' became a massive summer hit with its playful Cairene spirit and bright melodies in Maqam Ajam."
+  },
+  "Zayy El-Helm": {
+    lyricist: "Abdel Wahab Mohammed (عبد الوهاب محمد)",
+    form: "Neo-Tarab Classic (أغنية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 1997 on lyrics by Abdel Wahab Mohammed, 'Zayy El-Helm' ('Like a Dream') pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Sidi Mansour": {
+    lyricist: "Tunisian Heritage / Sameh El Agamy (تراث تونسي / سامح العجمي)",
+    form: "Tunisian Folk-Pop Phenomenon (أغنية تونسية تراثية معاصرة)",
+    backstory: "Arranged by Hamid El Shaeri in 2000 from a beloved Tunisian Sufi-folk heritage chant, 'Sidi Mansour' became an international smash hit across the Arab world and beyond, propelled by driving percussion and vibrant phrasing in Maqam Bayati."
+  },
+  "Atahadda Al-Alam": {
+    lyricist: "Nader Abdallah (نادر عبد الله)",
+    form: "Sweeping Romantic Anthem (أغنية عاطفية أوركسترالية)",
+    backstory: "Composed by Khaled El Bakri in 2004 on lyrics by Nader Abdallah, 'Atahadda Al-Alam' ('I Challenge the World') cemented Saber Rebai's status as 'Amir Al-Tarab Al-Arabi', pairing soaring orchestral strings with passionate phrasing in Maqam Nahawand."
+  },
+  "Barsha Barsha": {
+    lyricist: "Tunisian Lyricist / Saber Rebai (كلمات تونسية)",
+    form: "Upbeat Tunisian Pop-Tarab (أغنية تونسية إيقاعية)",
+    backstory: "Composed and sung by Saber Rebai in 2004, 'Barsha Barsha' celebrates Tunisian dialect and rhythmic joy over bright, festive quarter-tone intervals in Maqam Rast on C."
+  },
+  "Azz El Habayeb": {
+    lyricist: "Mounir Bou Assaf (منير بو عساف)",
+    form: "Lebanese-Style Romantic Ballad (أغنية رومانسية)",
+    backstory: "Composed by Nouhad Najjar in 2004 on lyrics by Mounir Bou Assaf, 'Azz El Habayeb' showcases Saber Rebai's soaring tenor range and effortless legato control in Maqam Kurd."
+  },
+  "Ya Assal": {
+    lyricist: "Saber Rebai / Tunisian Verse (صابر الرباعي)",
+    form: "Festive Tunisian Rhythmic Song (أغنية تونسية احتفالية)",
+    backstory: "Composed by Saber Rebai in 2007, 'Ya Assal' ('O Honey') blends infectious North African percussion with lively vocal ornamentations in bright Maqam Rast."
+  },
+  "Ajmal Nisa' Al-Dunya": {
+    lyricist: "Nizar Francis (نزار فرنسيس)",
+    form: "Orchestral Romantic Tribute (أغنية أوركسترالية)",
+    backstory: "Composed by Rami Ayach and arranged by Jean-Marie Riachi in 2006 on lyrics by Nizar Francis, 'Ajmal Nisa' Al-Dunya' wraps Saber's expressive tenor in lush symphonic strings in Maqam Nahawand on D."
+  },
+  "Khellouni": {
+    lyricist: "Tunisian Heritage (تراث تونسي)",
+    form: "Mezoued-Inflected Tunisian Classic (أغنية شعبية تونسية)",
+    backstory: "Released in 2001, 'Khellouni' honors Tunisia's traditional mezoued folk-tarab heritage, pairing earthy rhythmic energy with soulful vocal phrasing in Maqam Bayati."
+  },
+  "Yalli Bjamalek": {
+    lyricist: "Mounir Bou Assaf (منير بو عساف)",
+    form: "Levantine-Tunisian Crossover Ballad (أغنية عاطفية)",
+    backstory: "Composed by Wissam Al Amir in 2009 on lyrics by Mounir Bou Assaf, 'Yalli Bjamalek' highlights Saber Rebai's smooth melodic transitions across Maqam Kurd on D."
+  },
+  "Al-Ghorba": {
+    lyricist: "Saber Rebai / Tunisian Poet (صابر الرباعي)",
+    form: "Exile & Nostalgia Tarab Ballad (أغنية غربة وحنين)",
+    backstory: "Composed by Saber Rebai in 2002, 'Al-Ghorba' captures the ache of distance and homesickness through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Bibasata": {
+    lyricist: "Hani Abdel Karim (هاني عبد الكريم)",
+    form: "Modern Egyptian Romantic Hit (أغنية مصرية معاصرة)",
+    backstory: "Composed by Waleed Saad in 2007 on lyrics by Hani Abdel Karim, 'Bibasata' ('Simply') radiates warmth and effortless charm in bright Maqam Ajam."
+  },
+  "Sarkha": {
+    lyricist: "Tunisian Lyricist / Saber Rebai (صابر الرباعي)",
+    form: "Classical Tarab Breakthrough (أغنية طربية)",
+    backstory: "Released in 1995 during Saber Rebai's rise as a classical tarab vocalist in Tunisia, 'Sarkha' showcases his dramatic vocal command over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Adl El Rouh": {
+    lyricist: "Salim Assaf (سليم عساف)",
+    form: "Concert Tarab Showcase (أغنية طربية)",
+    backstory: "Composed by Saber Rebai in 2011 on lyrics by Salim Assaf, 'Adl El Rouh' became a live concert staple renowned for its expressive vocal improvisations in Maqam Bayati."
+  },
+  "Mawal Tounsi (La Tahki)": {
+    lyricist: "Traditional Tunisian Malouf & Folk Verse (تراث مالوف وموال تونسي)",
+    form: "Improvised Tunisian Mawwal (موال تونسي)",
+    backstory: "Recorded in 2005, this free-rhythm vocal showcase bridges Tunisia's classical Andalusian Malouf heritage with expressive Maqam Sikah ornamentations."
+  },
+  "Al-Basha": {
+    lyricist: "Mohamed El-Bougha (محمد البوغة)",
+    form: "Egyptian Shaabi-Tarab Fusion (أغنية إيقاعية مصرية)",
+    backstory: "Composed by Mohamed Abdel Moneim in 2021 on lyrics by Mohamed El-Bougha, 'Al-Basha' pairs high-energy Cairene rhythm with vibrant augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Ya Lalla": {
+    lyricist: "Tunisian Heritage / Saber Rebai (تراث تونسي)",
+    form: "Maghrebi Wedding & Festival Anthem (أغنية مغاربية احتفالية)",
+    backstory: "Released in 2000, 'Ya Lalla' brings Maghrebi wedding-celebration energy to concert stages across North Africa, anchored in buoyant Maqam Rast."
+  },
+  "Bint Bladi": {
+    lyricist: "Tunisian Poet / Saber Rebai (صابر الرباعي)",
+    form: "Tunisian Homeland Tribute (أغنية وطنية تونسية)",
+    backstory: "Composed by Saber Rebai in 2008, 'Bint Bladi' salutes Tunisian identity, hospitality, and grace in radiant, celebratory Maqam Ajam."
+  },
+  "Wa'di Leek": {
+    lyricist: "Hani Abdel Karim (هاني عبد الكريم)",
+    form: "Lyrical Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Saber Rebai in 2006, 'Wa'di Leek' ('My Promise to You') highlights his sustained legato phrasing and emotional sincerity in Maqam Nahawand."
+  },
+  "Qari'at Al-Finjan (Carthage Live)": {
+    lyricist: "Nizar Qabbani (نزار قباني)",
+    form: "Live Carthage Festival Tribute (حفلة مهرجان قرطاج الحية)",
+    backstory: "Performed live at Tunisia's historic Carthage International Festival in 2005 in homage to Abdelhalim Hafez and Mohammed El Mougi, showcasing Saber's vocal stamina across symmetrical Maqam Hijaz Kar passages."
+  },
+  "Amri Lillah": {
+    lyricist: "Mounir Bou Assaf (منير بو عساف)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Saber Rebai in 2014 on lyrics by Mounir Bou Assaf, 'Amri Lillah' combines a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Ghaltan": {
+    lyricist: "Mazen Daher (مازن ضاهر)",
+    form: "Contemporary Emotional Ballad (أغنية عصرية)",
+    backstory: "Composed by Saber Rebai in 2019 on lyrics by Mazen Daher, 'Ghaltan' pairs understated modern instrumentation with deeply expressive phrasing in Maqam Kurd on D."
+  },
+  "Wahyati Andak": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Breakthrough Egyptian Tarab Masterpiece (أغنية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 1995 on lyrics by Walid Raziq, 'Wahyati Andak' served as Thekra's triumphant Egyptian debut, introducing her extraordinary vocal range and classical power to pan-Arab audiences in sweeping Maqam Nahawand."
+  },
+  "Al-Asami": {
+    lyricist: "Magdi El-Naggar (مجدي النجار)",
+    form: "Long-Form Concert Tarab Epic (أغنية طويلة)",
+    backstory: "Composed by Salah El Sharnoubi in 1997 on poetic lyrics by Magdi El-Naggar, 'Al-Asami' ('The Names') stands as a towering live-concert tour de force, showcasing Thekra's effortless vocal stamina and ornamentations in Maqam Bayati on D."
+  },
+  "Yawm Aleik Wa Yawm Ma'ak": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Late-Career Orchestral Tarab Anthem (أغنية طربية)",
+    backstory: "Released in 2003 as the centerpiece of her final studio album, this Salah El Sharnoubi composition unites bold symphonic statements with Thekra's commanding vocal authority in luminous Maqam Rast on C."
+  },
+  "Mish Kol Hob": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Dramatic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Salah El Sharnoubi in 1995 on lyrics by Walid Raziq, 'Mish Kol Hob' ('Not Every Love') pairs sweeping string countermelodies with Thekra's soaring upper register in expressive Maqam Kurd."
+  },
+  "Allah Ghalib": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Emotional Orchestral Tarab (أغنية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 2000 on lyrics by Walid Raziq, 'Allah Ghalib' channels dignified surrender and romantic depth over rich, minor-toned orchestral harmonies in Maqam Nahawand on D."
+  },
+  "Al-Musafir": {
+    lyricist: "Prince Badr bin Abdulmohsen (الأمير بدر بن عبد المحسن)",
+    form: "Pan-Arab Khaliji Tarab Classic (أغنية خليجية طربية)",
+    backstory: "Composed by Rabeh Saqer in 1997 on verses by Prince Badr bin Abdulmohsen, 'Al-Musafir' ('The Traveler') cemented Thekra's status as a premier interpreter of Khaliji song across the Arab world, anchored in soulful Maqam Bayati."
+  },
+  "Ya Habibi": {
+    lyricist: "Bahaa El-Din Mohammed (بهاء الدين محمد)",
+    form: "Lyrical Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Riad Al Hamshari in 2001 on lyrics by Bahaa El-Din Mohammed, 'Ya Habibi' highlights Thekra's silky legato control and intimate warmth in smooth Maqam Kurd on D."
+  },
+  "Al-Maw'id": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Poetic Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by Waleed Saad in 2003 ('Allamni El Hob'), this refined tarab gem showcases Thekra's poise and expressive subtlety across the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Ba'd El-Foraq": {
+    lyricist: "Samir Zaki (سمير زكي)",
+    form: "Sweeping Romantic Classic (أغنية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 2003 ('Bahlam Belqaak'), this lush orchestral ballad highlights Thekra's radiant upper register and quarter-tone precision in Maqam Rast on C."
+  },
+  "Teb'ad Anni": {
+    lyricist: "Ali Asiri (علي عسيري)",
+    form: "Khaliji Tarab Masterpiece (أغنية خليجية طربية)",
+    backstory: "Composed by Dr. Abdulrab Idris in 1998 on lyrics by Ali Asiri, 'Teb'ad Anni' ('You Distance Yourself from Me') harnesses the poignant microtonal intervals of Maqam Saba on D to convey deep longing."
+  },
+  "Qalbi Lih": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Dramatic Egyptian Tarab (أغنية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 1996 on lyrics by Walid Raziq, 'Qalbi Lih' pairs driving Cairene percussion with dramatic augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Ya Khoufi": {
+    lyricist: "Prince Mohammed Al-Abdullah Al-Faisal (الأمير محمد العبد الله الفيصل)",
+    form: "Khaliji Oud & Orchestra Classic (أغنية خليجية)",
+    backstory: "Composed by Saudi oud virtuoso Abadi Al Johar in 1999 on lyrics by Prince Mohammed Al-Abdullah Al-Faisal, 'Ya Khoufi' unites Abadi's intricate instrumental phrasing with Thekra's expressive command of Maqam Bayati."
+  },
+  "Law Ya Habibi": {
+    lyricist: "Sameh El Agamy (سامح العجمي)",
+    form: "Uplifting Romantic Classic (أغنية عاطفية)",
+    backstory: "Arranged by Tarek Akef in 2000, 'Law Ya Habibi' radiates optimism and orchestral color through bright, buoyant melodic contours in Maqam Ajam."
+  },
+  "Liman Tahoun": {
+    lyricist: "Abderrahmane Ayadi / Tunisian Poet (عبد الرحمان العيادي)",
+    form: "Early Tunisian Classical Milestone (أغنية تونسية كلاسيكية)",
+    backstory: "Composed by Tunisian maestro Abderrahmane Ayadi in 1987 during Thekra's formative years in Tunis, 'Liman Tahoun' demonstrated her early mastery of classical Arabic diction and quarter-tone intervals in Maqam Sikah."
+  },
+  "Asmar": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Upbeat Tarab Favorite (أغنية طربية إيقاعية)",
+    backstory: "Composed by Salah El Sharnoubi in 1995 on lyrics by Walid Raziq, 'Asmar' sparkles with playful Cairene rhythmic energy and bright intervals in Maqam Rast."
+  },
+  "Ahebbak Moot": {
+    lyricist: "Saudi / Khaliji Lyricist (كلمات خليجية)",
+    form: "Passionate Khaliji-Arabic Ballad (أغنية عاطفية)",
+    backstory: "Recorded in 1998 in tribute to Saudi legend Talal Maddah, 'Ahebbak Moot' ('I Love You to Death') showcases Thekra's dynamic power and sustained phrasing in Maqam Nahawand."
+  },
+  "Wala Aref": {
+    lyricist: "Ahmed Rami / Classical Verse (أحمد رامي)",
+    form: "Live Classical Tarab Tribute (أغنية طربية حية)",
+    backstory: "Performed live in 1996 in homage to golden-era master Mohammed El Qasabgi, this concert tour de force puts Thekra's classical agility on full display across symmetrical Maqam Hijaz Kar."
+  },
+  "Ghayeb": {
+    lyricist: "Khaliji Lyricist / Mamdouh Saif (ممدوح سيف)",
+    form: "Modern Khaliji-Arabic Ballad (أغنية خليجية عصرية)",
+    backstory: "Composed by Mamdouh Saif in 2002, 'Ghayeb' ('Absent') pairs delicate acoustic instrumentation with smooth, reflective phrasing in Maqam Kurd on D."
+  },
+  "El-Hob El-Kabir": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Grand Orchestral Anthem (أغنية أوركسترالية)",
+    backstory: "Composed by Salah El Sharnoubi in 2001 on lyrics by Walid Raziq, 'El-Hob El-Kabir' celebrates enduring devotion over sweeping symphonic brass and strings in radiant Maqam Ajam."
+  },
+  "Eih El-Kalam": {
+    lyricist: "Walid Raziq (وليد رزيق)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Salah El Sharnoubi in 1997 on lyrics by Walid Raziq, 'Eih El-Kalam' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Soult Alik El Oud W El Nay": {
+    lyricist: "Mustafa Baghdad / Hassan El-Mufti (مصطفى بغداد)",
+    form: "Signature Moroccan Tarab Classic (أغنية مغربية طربية)",
+    backstory: "Composed and sung by Ismail Ahmed in 1978, 'Soult Alik El Oud W El Nay' ('I Asked the Oud and the Nay About You') stands as his most beloved masterpiece, weaving intimate solo instrument dialogues with warm vocal phrasing in Maqam Bayati on D."
+  },
+  "Habibi Lamma Aad": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Moroccan Orchestral Tarab (أغنية مغربية عصرية)",
+    backstory: "Composed by Ismail Ahmed in 1976 on lyrics by Ali El-Haddani, 'Habibi Lamma Aad' celebrates a beloved's return with radiant string orchestration and crisp quarter-tone intervals in Maqam Rast on C."
+  },
+  "Al-Asmar M'addebni": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Classic Moroccan Tarab Song (أغنية طربية أصيلة)",
+    backstory: "Composed by Brahim El Alami in 1966 on lyrics by playwright Ahmed Taieb El-Alj, 'Al-Asmar M'addebni' became an enduring radio favorite, highlighting Ismail Ahmed's velvety baritone-tenor in Maqam Bayati."
+  },
+  "Ya Marrakech Ya Wrida": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "City Celebration Anthem (أغنية احتفالية لمراكش)",
+    backstory: "Composed by Abdelkader Rachdi in 1968 on lyrics by Ahmed Taieb El-Alj, 'Ya Marrakech Ya Wrida' ('O Marrakech, Little Rose') salutes the Red City's charm and hospitality in bright, festive Maqam Ajam."
+  },
+  "Teghib W Tensani": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Emotional Moroccan Tarab Ballad (أغنية عاطفية)",
+    backstory: "Composed by Ismail Ahmed in 1974 on lyrics by Hassan El-Mufti, 'Teghib W Tensani' pairs heartfelt poetic reproach with sweeping, lyrical string writing in Maqam Nahawand."
+  },
+  "El-Mathal Al-Aali": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Rabat Radio Orchestra Classic (أغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1964 on lyrics by Ahmed Taieb El-Alj, 'El-Mathal Al-Aali' exemplifies the golden age of Morocco's National Radio Orchestra, anchored in stately Maqam Rast on C."
+  },
+  "Ana W Habibi": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Intimate Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Ismail Ahmed in 1972, 'Ana W Habibi' highlights his smooth legato phrasing and gentle dynamic control across Maqam Kurd on D."
+  },
+  "Kheffat El Rejl": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Rhythmic Moroccan Folk-Tarab (أغنية مغربية إيقاعية)",
+    backstory: "Composed by Abdelkader Rachdi in 1967 on witty lyrics by Ahmed Taieb El-Alj, 'Kheffat El Rejl' fuses lively traditional Moroccan dance rhythms with playful phrasing in Maqam Bayati."
+  },
+  "Bein El Doulou'": {
+    lyricist: "Mustafa Baghdad (مصطفى بغداد)",
+    form: "Poetic Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Ismail Ahmed in 1975, 'Bein El Doulou'' ('Between the Ribs') channels quiet, aching longing through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Wallah Ma Nkhoune El Ahd": {
+    lyricist: "Ahmed El Bidaoui / Moroccan Verse (أحمد البيضاوي)",
+    form: "Classical Moroccan Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed by Moroccan modern-song pioneer Ahmed El Bidaoui in 1963, 'Wallah Ma Nkhoune El Ahd' ('By God, I Will Never Betray the Pledge') rests on the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Elly Bghitou Bghani": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Upbeat Moroccan Classic (أغنية مغربية عصرية)",
+    backstory: "Composed by Ismail Ahmed in 1979, 'Elly Bghitou Bghani' ('The One I Loved, Loved Me Back') radiates joyful reciprocity and bright quarter-tone clarity in Maqam Rast."
+  },
+  "Laylaya": {
+    lyricist: "Classical & Andalusian-Moroccan Verse (شعر أندلسي معاصر)",
+    form: "Poetic Qasida (قصيدة مغناة)",
+    backstory: "Composed by Ismail Ahmed in 1977, 'Laylaya' blends classical Maghrebi-Andalusian poetic refinement with expressive orchestral harmonies in Maqam Nahawand on D."
+  },
+  "Ach Dani": {
+    lyricist: "Hassan El-Mufti (حسن المفتي)",
+    form: "Expressive Moroccan Ballad (أغنية مغربية عصرية)",
+    backstory: "Composed by Ismail Ahmed in 1980 on lyrics by Hassan El-Mufti, 'Ach Dani' pairs conversational Moroccan lyricism with smooth, flowing melodic lines in Maqam Kurd on D."
+  },
+  "Ozkori": {
+    lyricist: "Classical Arabic Poet (شعر فصيح)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Ismail Ahmed in 1973, 'Ozkori' ('Remember') showcases his command of classical Arabic diction and dramatic augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Ya Rassoul Allah": {
+    lyricist: "Traditional Moroccan Madih Verse (مديح نبوي)",
+    form: "Devotional Madih Nabawi (مديح نبوي)",
+    backstory: "Composed and recorded by Ismail Ahmed in 1971, 'Ya Rassoul Allah' honors Morocco's rich spiritual Madih tradition with serene, reverent phrasing in Maqam Sikah."
+  },
+  "Machi Aadtek Hadi": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Rabat Radio Orchestra Classic (أغنية طربية)",
+    backstory: "Composed by Abdelkader Rachdi in 1969 on lyrics by Ahmed Taieb El-Alj, 'Machi Aadtek Hadi' ('This Is Not Like You') blends gentle reproach with warm Cairene-Moroccan string orchestration in Maqam Bayati."
+  },
+  "Tayf El Habib": {
+    lyricist: "Ahmed El Bidaoui / Classical Verse (أحمد البيضاوي)",
+    form: "Classical Orchestral Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed by Ahmed El Bidaoui in 1965, 'Tayf El Habib' ('Vision of the Beloved') highlights Ismail Ahmed's refined vocal poise across symmetrical Maqam Hijaz Kar passages."
+  },
+  "Ibtassim Ya Ghazalan": {
+    lyricist: "Andalusian Muwashshah Verse (موشح أندلسي)",
+    form: "Muwashshah-Inspired Song (موشح غنائي)",
+    backstory: "Composed by Ismail Ahmed in 1970, 'Ibtassim Ya Ghazalan' draws inspiration from classical Andalusian muwashshah poetry, set in radiant, graceful Maqam Ajam."
+  },
+  "Tawwalt El Ghiba Alina": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Expressive Moroccan Tarab (أغنية طربية)",
+    backstory: "Composed by Ismail Ahmed in 1976, 'Tawwalt El Ghiba Alina' ('Your Absence Has Been Too Long') pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Ya Sayel Alayya": {
+    lyricist: "Mustafa Baghdad (مصطفى بغداد)",
+    form: "Late-Career Moroccan Classic (أغنية مغربية طربية)",
+    backstory: "Composed by Ismail Ahmed in 1981 on lyrics by Mustafa Baghdad, 'Ya Sayel Alayya' ('O You Who Ask About Me') offers a poised, philosophical reflection anchored in noble Maqam Rast."
+  },
+  "Alach Ya Ghzali": {
+    lyricist: "Fathallah Lamghari / Maati Benkacem (فتح الله المغاري)",
+    form: "Foundational Modern Moroccan Song (الأغنية المغربية العصرية)",
+    backstory: "Recorded in 1957 by Salé pioneer Maati Benkacem, 'Alach Ya Ghzali' is widely celebrated as one of the cornerstone songs that launched the modern Moroccan song movement (Al-Oughniya Al-Maghribiya Al-Asriya), anchored in soulful Maqam Bayati on D."
+  },
+  "Ya Bent Lemdina": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Salé–Rabat Urban Classic (أغنية حضرية مغربية)",
+    backstory: "Composed and sung by Maati Benkacem in 1958 on lyrics by Hammadi Tounsi, 'Ya Bent Lemdina' captures the elegance and poetic charm of the twin cities of Salé and Rabat over bright, uplifting intervals in Maqam Rast."
+  },
+  "Kan Qalbi Khali": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Classical Moroccan Tarab Ballad (أغنية طربية أصيلة)",
+    backstory: "Composed by Abdenbi El Jirari in 1962 on lyrics by Hammadi Tounsi, 'Kan Qalbi Khali' pairs warm orchestral lyricism with Maati Benkacem's expressive phrasing in minor-toned Maqam Nahawand."
+  },
+  "Ayam El Rabi'": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Pastoral Spring Anthem (أغنية الربيع)",
+    backstory: "Composed by Abderrahim Sekkat in 1958 on verses by playwright Ahmed Taieb El-Alj, 'Ayam El Rabi'' radiates seasonal optimism and celebratory orchestral color in bright Maqam Ajam."
+  },
+  "Ya El Masrara": {
+    lyricist: "Traditional Moroccan Zajal / Maati Benkacem (زجل مغربي)",
+    form: "Moroccan Zajal Classic (أغنية زجلية)",
+    backstory: "Composed by Maati Benkacem in 1961, 'Ya El Masrara' blends traditional Moroccan poetic wit with lively rhythmic pulse and crisp quarter-tone intervals in Maqam Rast."
+  },
+  "Mahbouba": {
+    lyricist: "Hammadi Tounsi / Fez Ensemble (حمادي التونسي)",
+    form: "Fez Radio Orchestra Recording (تسجيل إذاعة فاس)",
+    backstory: "Recorded in 1963 with the regional radio orchestra in Fez, 'Mahbouba' highlights Maati Benkacem's accomplished oud phrasing and intimate vocal warmth in Maqam Bayati."
+  },
+  "Adabti Qalbi": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Lyrical Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Maati Benkacem in 1964, 'Adabti Qalbi' channels tender romantic devotion through smooth, flowing melodic lines in Maqam Kurd on D."
+  },
+  "Khalik Ma'aya": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Intimate Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Abderrahim Sekkat in 1965, 'Khalik Ma'aya' pairs delicate string countermelodies with Maati Benkacem's understated elegance in Maqam Nahawand on D."
+  },
+  "Moukhabara": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Long-Form Moroccan Tarab (أغنية طويلة)",
+    backstory: "Composed by Maati Benkacem in 1968, 'Moukhabara' ('Proud Resistance') stands as an extended orchestral tarab centerpiece showcasing rich improvisational passages in Maqam Bayati."
+  },
+  "Yal Kaouini": {
+    lyricist: "Traditional Moroccan Zajal / Maati Benkacem (زجل مغربي)",
+    form: "Poetic Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Maati Benkacem in 1966, 'Yal Kaouini' harnesses the deeply poignant microtonal intervals of Maqam Saba on D to convey heartfelt longing."
+  },
+  "Kan Yhan Aliya": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Nostalgic Tarab Ballad (أغنية عاطفية)",
+    backstory: "Composed by Maati Benkacem in 1967, 'Kan Yhan Aliya' balances bittersweet memory with luminous E half-flat phrasing in Maqam Huzam."
+  },
+  "Dani Yama Mkhasemni": {
+    lyricist: "Traditional Salé–Rabat Verse (تراث سلا والرباط)",
+    form: "Salé–Rabat Heritage Song (أغنية تراثية عصرية)",
+    backstory: "Arranged and performed by Maati Benkacem in 1969, this lively classic honors the musical folklore of Salé and Rabat over buoyant intervals in Maqam Rast."
+  },
+  "Hwani Hwani": {
+    lyricist: "Traditional Moroccan Folk Verse (تراث مغربي)",
+    form: "Moroccan Folk-Tarab Classic (أغنية شعبية طربية)",
+    backstory: "Recorded in 1970, 'Hwani Hwani' pairs playful regional rhythmic drive with authentic quarter-tone phrasing in Maqam Sikah."
+  },
+  "Ya Lkhatef Aqli": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Romantic Serenade (أغنية عاطفية)",
+    backstory: "Composed by Maati Benkacem in 1965, 'Ya Lkhatef Aqli' ('O Captivator of My Mind') showcases graceful melodic turns in smooth Maqam Kurd on D."
+  },
+  "Ya El Houssade": {
+    lyricist: "Maati Benkacem / Moroccan Verse (المعطي بلقاسم)",
+    form: "Early 1960s Tarab Classic (أغنية طربية)",
+    backstory: "Recorded in 1960 during the formative years of Moroccan modern song, 'Ya El Houssade' pairs defiant poetic wit with dramatic intervals in Maqam Hijaz on D."
+  },
+  "Ma Tkalamt Ma Douit": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Reflective Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Maati Benkacem in 1971, 'Ma Tkalamt Ma Douit' ('I Neither Spoke Nor Uttered a Word') highlights restrained emotional dignity over subtle string harmonies in Maqam Nahawand."
+  },
+  "Moul El Khal": {
+    lyricist: "Traditional Moroccan Verse (تراث مغربي)",
+    form: "Upbeat Traditional Favorite (أغنية تراثية)",
+    backstory: "Recorded in 1964, 'Moul El Khal' celebrates classic Maghrebi poetic imagery with lively rhythmic vitality in bright Maqam Ajam."
+  },
+  "Men Bab El Chebak": {
+    lyricist: "Hammadi Tounsi (حمادي التونسي)",
+    form: "Classical Moroccan Tarab Gem (أغنية طربية أصيلة)",
+    backstory: "Composed by Maati Benkacem in 1966, 'Men Bab El Chebak' showcases his refined vocal agility across symmetrical melodic turns in Maqam Hijaz Kar."
+  },
+  "Ala Qadr El Hawa": {
+    lyricist: "Classical Arabic Verse / Maati Benkacem (شعر فصيح)",
+    form: "Poetic Qasida (قصيدة مغناة)",
+    backstory: "Composed by Maati Benkacem in 1972, 'Ala Qadr El Hawa' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri) to underscore its classical verses."
+  },
+  "Hadi Ou Touba": {
+    lyricist: "Hammadi Tounsi / Moroccan Zajal (حمادي التونسي)",
+    form: "Late-Career Zajal Classic (أغنية زجلية)",
+    backstory: "Recorded in 1979, 'Hadi Ou Touba' ('This Time and Never Again') blends charismatic Moroccan zajal humor with timeless phrasing in Maqam Rast on C."
+  },
+  "Hada Chhal Ma Soult Fiya": {
+    lyricist: "Ahmed Zaki Boukhriss / Moroccan Verse (أحمد زكي بوخريص)",
+    form: "Signature Moroccan Tarab Masterpiece (أغنية مغربية طربية)",
+    backstory: "Composed and sung by Brahim El Alami in 1968, 'Hada Chhal Ma Soult Fiya' ('How Long Since You Asked About Me') became his signature masterpiece, blending velvety tenor phrasing with expressive solo violin and oud responses in Maqam Bayati on D."
+  },
+  "Allah Yessameh": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Classical Moroccan Tarab (أغنية طربية أصيلة)",
+    backstory: "Composed by Brahim El Alami in 1972 on lyrics by Ali El-Haddani, 'Allah Yessameh' ('May God Forgive You') balances dignified forgiveness with luminous quarter-tone phrasing and lush string answers in Maqam Rast on C."
+  },
+  "Yalli Sourtek Bin Ainiya": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Poetic Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed and sung by Brahim El Alami in 1967, 'Yalli Sourtek Bin Ainiya' ('O You Whose Image Is Before My Eyes') unfolds with sweeping orchestral lyricism in minor-toned Maqam Nahawand."
+  },
+  "Mahla Ifrane": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Middle Atlas City Ode (أغنية وطنية وسياحية لإفران)",
+    backstory: "Composed by Brahim El Alami in 1975 on evocative lyrics by poet Ahmed Zaki Boukhriss, 'Mahla Ifrane' ('How Lovely Is Ifrane') celebrates the cedar forests, pure springs, and alpine charm of Morocco's Middle Atlas jewel in bright, sunlit Maqam Ajam."
+  },
+  "Doub Ya Qalbi Doub": {
+    lyricist: "Omar Touzani (عمر التوزاني)",
+    form: "Intimate Emotional Ballad (أغنية عاطفية)",
+    backstory: "Composed by Brahim El Alami in 1970 on lyrics by Omar Touzani, 'Doub Ya Qalbi Doub' showcases his warm, effortless tenor phrasing over smooth, lyrical string lines in Maqam Kurd on D."
+  },
+  "Chaghlat Bali Ou Mchat": {
+    lyricist: "Ahmed Taieb El-Alj (أحمد الطيب العلج)",
+    form: "Moroccan Radio Orchestra Classic (أغنية طربية)",
+    backstory: "Composed by Brahim El Alami in 1965 on witty, poetic verses by playwright Ahmed Taieb El-Alj, 'Chaghlat Bali Ou Mchat' captures the golden age of Casablanca and Rabat radio recordings in authentic Maqam Bayati."
+  },
+  "Khalini Baid": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Dramatic Orchestral Tarab (أغنية طربية)",
+    backstory: "Composed by Brahim El Alami in 1973, 'Khalini Baid' ('Leave Me Far Away') pairs dramatic orchestral swells with restrained emotional dignity in Maqam Nahawand on D."
+  },
+  "Ya Sakhi Biya": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Melodic Moroccan Classic (أغنية مغربية عصرية)",
+    backstory: "Composed by Brahim El Alami in 1976, 'Ya Sakhi Biya' blends gentle poetic reproach with buoyant rhythmic momentum and crisp quarter-tone cadences in Maqam Rast."
+  },
+  "Ghadban Alayya W Mkhasemni": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Tarab Ballad of Reconciliation (أغنية طربية)",
+    backstory: "Composed by Brahim El Alami in 1969 on lyrics by Ahmed Zaki Boukhriss, 'Ghadban Alayya W Mkhasemni' highlights his expressive subtlety across the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Messak Messak": {
+    lyricist: "Omar Touzani (عمر التوزاني)",
+    form: "Evening Serenade (أغنية مسائية)",
+    backstory: "Composed by Brahim El Alami in 1974, 'Messak Messak' offers a warm, conversational evening greeting anchored in flowing, balanced intervals in Maqam Rast on C."
+  },
+  "Ya Nassi El Ahd": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Poetic Tarab Lament (أغنية طربية)",
+    backstory: "Composed by Brahim El Alami in 1971, 'Ya Nassi El Ahd' ('O Forgetter of the Covenant') channels sorrow and reproach through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Dima Nkhammem Fik": {
+    lyricist: "Omar Touzani (عمر التوزاني)",
+    form: "Classic Takht & Radio Ballad (أغنية طربية أصيلة)",
+    backstory: "Recorded in 1966, 'Dima Nkhammem Fik' ('Always Thinking of You') became a staple of Moroccan radio, pairing delicate qanun and oud accompaniment with warm phrasing in Maqam Bayati."
+  },
+  "Ya Tir Ghanni (Ait Ourir)": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Pastoral Regional Tribute (أغنية قروية احتفالية)",
+    backstory: "Composed by Brahim El Alami in 1977 in tribute to the lush orchards and Haouz plains of Ait Ourir near Marrakech, 'Ya Tir Ghanni' radiates pastoral joy in bright Maqam Ajam."
+  },
+  "Salam Ya Salam": {
+    lyricist: "Omar Touzani (عمر التوزاني)",
+    form: "Lyrical Moroccan Tarab (أغنية طربية)",
+    backstory: "Composed by Brahim El Alami in 1968 on lyrics by Omar Touzani, 'Salam Ya Salam' highlights authentic Moroccan modal phrasing over the E half-flat scale of Maqam Sikah."
+  },
+  "Enta Rak Dari": {
+    lyricist: "Ali El-Haddani (علي الحداني)",
+    form: "Reflective Romantic Song (أغنية عاطفية)",
+    backstory: "Composed by Brahim El Alami in 1972, 'Enta Rak Dari' ('You Already Know') pairs understated poetic intimacy with smooth, flowing melodic lines in Maqam Kurd on D."
+  },
+  "El-Leil Wana Sahran": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Nocturnal Tarab Piece (أغنية ليلية طربية)",
+    backstory: "Composed by Brahim El Alami in 1969, 'El-Leil Wana Sahran' captures midnight solitude and reflection through expressive augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Khalik Ma'aya": {
+    lyricist: "Omar Touzani (عمر التوزاني)",
+    form: "Romantic Orchestral Ballad (أغنية عاطفية)",
+    backstory: "Composed by Brahim El Alami in 1970, 'Khalik Ma'aya' ('Stay With Me') surrounds his warm tenor delivery with tender string countermelodies in Maqam Nahawand."
+  },
+  "Fik Nass Ya Leil": {
+    lyricist: "Classical & Moroccan Verse / Brahim El Alami (إبراهيم العلمي)",
+    form: "Early Classical Moroccan Tarab (أغنية طربية أصيلة)",
+    backstory: "Recorded in 1964 during the formative years of modern Moroccan orchestral song, 'Fik Nass Ya Leil' showcases El Alami's classical precision across symmetrical Maqam Hijaz Kar passages."
+  },
+  "Ya Khali El Bal": {
+    lyricist: "Ahmed Taieb El-Alj / Moroccan Verse (أحمد الطيب العلج)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Composed by Brahim El Alami in 1971, 'Ya Khali El Bal' ('O Carefree Heart') pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "El-Maghreb Ya Bladi": {
+    lyricist: "Ahmed Zaki Boukhriss (أحمد زكي بوخريص)",
+    form: "Patriotic Moroccan Anthem (نشيد وطني مغربي)",
+    backstory: "Composed by Brahim El Alami in 1975, 'El-Maghreb Ya Bladi' ('Morocco, My Homeland') celebrates national unity and heritage with uplifting orchestral brass in majestic Maqam Rast."
+  },
+  "Wallah Ma Nta Ma'ana": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Signature Moroccan Tarab Masterpiece (أغنية مغربية طربية)",
+    backstory: "Written, composed, and sung by Fathallah Lamghari in 1968, 'Wallah Ma Nta Ma'ana' stands as one of the supreme jewels of modern Moroccan song, blending poignant zajal poetry with deeply expressive phrasing in Maqam Bayati on D."
+  },
+  "Rijal Allah": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Spiritual & Heritage Ode (قصيدة روحية وتراثية)",
+    backstory: "Written and composed by Fathallah Lamghari in 1974, 'Rijal Allah' invokes the spiritual saints and centuries-old scholarly heritage of Fez and Morocco in noble, stately Maqam Rast on C."
+  },
+  "Allah Ala Raha": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Orchestral Moroccan Tarab (أغنية طربية أوركسترالية)",
+    backstory: "Released in 1971, 'Allah Ala Raha' is celebrated across the Maghreb for its serene orchestral prelude and sweeping, lyrical string responses in minor-toned Maqam Nahawand."
+  },
+  "Kass El Bellar": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Fassi Poetic Tarab Classic (أغنية فاسية طربية)",
+    backstory: "Written and composed by Fathallah Lamghari in 1972, 'Kass El Bellar' ('The Crystal Cup') reflects the refined poetic sensibility of his native Fez, pairing intimate solo oud phrasing with Maqam Bayati."
+  },
+  "Rah Khallani": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Lyrical Romantic Ballad (أغنية عاطفية)",
+    backstory: "Written and composed by Lamghari in 1976, 'Rah Khallani' ('He Left Me Behind') channels quiet heartbreak through smooth, flowing melodic lines in Maqam Kurd on D."
+  },
+  "Allah Ykemmel Rjak": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Moroccan Wedding & Blessing Anthem (أغنية أفراح خالدة)",
+    backstory: "Written and composed by Fathallah Lamghari in 1978, 'Allah Ykemmel Rjak' became an indispensable anthem at Moroccan weddings and family celebrations, radiating warmth and joy in Maqam Rast."
+  },
+  "Da'at Li Nouara": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Poetic Allegory Ballad (أغنية رمزية)",
+    backstory: "Written and composed by Lamghari in 1969, 'Da'at Li Nouara' ('I Lost a Blossom') uses delicate floral symbolism to express lost affection in expressive Maqam Nahawand on D."
+  },
+  "Elly Bnitou El Rih Ddah": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Poetic Tarab Lament (أغنية طربية)",
+    backstory: "Written and composed by Lamghari in 1973, 'Elly Bnitou El Rih Ddah' ('What I Built, the Wind Carried Away') harnesses the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Khasara Fik Gharami": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Dramatic Concert Classic (أغنية مسرحية طربية)",
+    backstory: "Released in 1975, 'Khasara Fik Gharami' showcases Fathallah Lamghari's dramatic vocal authority and emotional intensity across Maqam Kurd on D."
+  },
+  "Nida' Al-Hassan": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Historic Green March National Anthem (نشيد المسيرة الخضراء)",
+    backstory: "Penned by Fathallah Lamghari in 1975 with music by Abdellatif Amrani during Morocco's Green March, 'Nida' Al-Hassan' ('Sawt Al-Hassan') became an immortal national anthem set in triumphant Maqam Ajam."
+  },
+  "Finek A Lahbib": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Tarab Ballad of Longing (أغنية طربية)",
+    backstory: "Written and composed by Lamghari in 1970, 'Finek A Lahbib' ('Where Are You, Beloved?') pairs heartfelt Moroccan colloquial verse with the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Ana F'arek Fareqni": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Moroccan Zajal Plea (أغنية زجلية)",
+    backstory: "Written and composed by Lamghari in 1974, 'Ana F'arek Fareqni' draws on traditional Moroccan poetic idioms ('Ana F'arek') over warm, conversational phrasing in Maqam Bayati."
+  },
+  "Fi Qalbi Jorh Qdim": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Landmark Lyricist-Composer Collaboration (أغنية مغربية خالدة)",
+    backstory: "Written by Fathallah Lamghari and famously sung by Abdelhadi Belkhayat in 1966, 'Fi Qalbi Jorh Qdim' was praised by Abdelhalim Hafez as a masterpiece of modern Arabic songwriting in Maqam Nahawand."
+  },
+  "El-Sennara": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Poetic Zajal Classic (أغنية زجلية عصرية)",
+    backstory: "Penned by Fathallah Lamghari and composed by Abdessalam Amer in 1967, 'El-Sennara' pairs Lamghari's signature metaphorical wit with bright, crisp intervals in Maqam Rast."
+  },
+  "Moughyara": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "1980s Moroccan Pop-Tarab Classic (أغنية مغربية معاصرة)",
+    backstory: "Written by Fathallah Lamghari and composed by Abdelati Amanna in 1985 for Latifa Raafat, 'Moughyara' became a massive pan-Maghrebi hit sparkling with rhythmic vitality in Maqam Rast."
+  },
+  "Mohal Yensak El Bal": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Classic Moroccan Love Song (أغنية عاطفية)",
+    backstory: "Penned by Fathallah Lamghari in 1968 for Abdelhadi Belkhayat, 'Mohal Yensak El Bal' ('Impossible for the Mind to Forget You') exemplifies his gift for memorable, poetic Moroccan lyrics in Maqam Bayati."
+  },
+  "Daba Terja'ak Liyamek": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Expressive Moroccan Tarab (أغنية طربية)",
+    backstory: "Written and composed by Lamghari in 1977, 'Daba Terja'ak Liyamek' combines prophetic poetic wisdom with dramatic augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Aawed Rja'ti Tfakkri": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Reflective Late-1970s Tarab (أغنية طربية)",
+    backstory: "Written and composed by Lamghari in 1979, 'Aawed Rja'ti Tfakkri' highlights subtle microtonal phrasing over the E half-flat scale of Maqam Sikah."
+  },
+  "Ya Fes Ya Dar El Ilm": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Homage to Fez (أغنية وطنية لفاس)",
+    backstory: "Written and composed by Fathallah Lamghari in 1980 in tribute to his beloved native city of Fez ('O Fez, House of Knowledge'), celebrating Al-Qarawiyyin and Fassi culture in radiant Maqam Ajam."
+  },
+  "Qalbi Sbar": {
+    lyricist: "Fathallah Lamghari (فتح الله المغاري)",
+    form: "Expressive Tarab Song (أغنية طربية)",
+    backstory: "Written and composed by Lamghari in 1972, 'Qalbi Sbar' pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri) to underscore its theme of patient endurance."
+  },
+  "Habibi Ta'ala": {
+    lyricist: "Ahmed El Bidaoui / Classical Verse (أحمد البيضاوي)",
+    form: "Classical Moroccan Qasida (قصيدة مغربية كلاسيكية)",
+    backstory: "Composed and sung by Ahmed El Bidaoui—revered as the Dean of Moroccan Classical Song—in 1958, 'Habibi Ta'ala' sets a benchmark for orchestral dignity and microtonal precision in noble Maqam Rast on C."
+  },
+  "Ya Sahib Al-Sawla Wal-Sawlajan": {
+    lyricist: "Wajih Fahmi Salah (وجيه فهمي صلاح)",
+    form: "Royal Independence-Era Ode (قصيدة ملكية ووطنية)",
+    backstory: "Composed in 1956 shortly after Morocco's independence and the return of King Mohammed V, this grand symphonic ode pairs solemn national pride with triumphant brass fanfares in Maqam Ajam."
+  },
+  "Qol Liman Sadda Wa Khane": {
+    lyricist: "Mohamed Ben El-Hussein (محمد بن الحسين)",
+    form: "Classical Arabic Qasida (قصيدة فصحى)",
+    backstory: "Composed by Ahmed El Bidaoui in 1962 on verses by Moroccan poet Mohamed Ben El-Hussein, 'Qol Liman Sadda Wa Khane' exemplifies his mastery of classical Arabic prosody over dramatic orchestral harmonies in Maqam Nahawand."
+  },
+  "Ya Ghazalan": {
+    lyricist: "Classical Arabic & Andalusian Verse (شعر فصيح تراثي)",
+    form: "Landmark Classical Qasida (قصيدة فصحى خالدة)",
+    backstory: "Recorded in 1956, 'Ya Ghazalan' famously drew admiration from Farid Al Atrash during his historic visit to Morocco, who praised Ahmed El Bidaoui's classical craftsmanship and refined phrasing in Maqam Bayati on D."
+  },
+  "Ounchoudat Al-Hob": {
+    lyricist: "Mohamed Ben El-Hussein / Classical Verse (محمد بن الحسين)",
+    form: "Symphonic Classical Suite (قصيدة سيمفونية)",
+    backstory: "Composed by Ahmed El Bidaoui in 1960, 'Ounchoudat Al-Hob' ('Hymn of Love') unfolds as an ambitious multi-movement orchestral suite celebrating spiritual and romantic devotion in Maqam Nahawand on D."
+  },
+  "Adha Al-Tana'i": {
+    lyricist: "Ibn Zaydun (ابن زيدون)",
+    form: "Andalusian Nuniya Qasida (النونية الأندلسية لابن زيدون)",
+    backstory: "Composed in 1963 on 11th-century Cordoban poet Ibn Zaydun's immortal 'Nuniya' ('Adha Al-Tana'i Badilan Min Tadanina'), this monumental setting bridges Maghrebi-Andalusian heritage with deeply expressive Maqam Bayati."
+  },
+  "Ya Habiban": {
+    lyricist: "Classical Arabic Verse (شعر فصيح)",
+    form: "Lyrical Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Ahmed El Bidaoui in 1961, 'Ya Habiban' showcases his poised breath control, classical diction, and smooth melodic transitions in Maqam Kurd on D."
+  },
+  "Nahj Al-Burda": {
+    lyricist: "Ahmed Shawqi (أحمد شوقي)",
+    form: "Devotional Classical Qasida (قصيدة مديح نبوي)",
+    backstory: "Composed in 1964 on Ahmed Shawqi's celebrated devotional ode, Ahmed El Bidaoui's 'Nahj Al-Burda' stands as a cornerstone of Moroccan religious-classical repertoire in stately Maqam Rast on C."
+  },
+  "Kam Ba'athna Ma'a Al-Nasim Salaman": {
+    lyricist: "Ibn Al-Mu'tazz / Classical Verse (شعر فصيح تراثي)",
+    form: "Poetic Classical Qasida (قصيدة فصحى)",
+    backstory: "Recorded in 1965, 'Kam Ba'athna Ma'a Al-Nasim Salaman' ('How Often We Sent Greetings with the Breeze') pairs delicate classical imagery with the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Afdihi In Hafidha Al-Hawa": {
+    lyricist: "Ibn Al-Nabih Al-Masri (ابن النبيه المصري)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed in 1962 on verses by Ayyubid-era poet Ibn Al-Nabih, 'Afdihi In Hafidha Al-Hawa' channels tender devotion through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Ya Habibi Afiq": {
+    lyricist: "Classical Arabic Verse (شعر فصيح)",
+    form: "Early Radio Orchestra Qasida (تسجيل الإذاعة الوطنية)",
+    backstory: "Recorded in 1959 with Morocco's National Radio Orchestra—which Ahmed El Bidaoui helped shape and lead—'Ya Habibi Afiq' highlights rich solo oud and violin dialogues in Maqam Bayati."
+  },
+  "Intidhar": {
+    lyricist: "Mohamed Ben El-Hussein (محمد بن الحسين)",
+    form: "Extended Classical Qasida (قصيدة طويلة)",
+    backstory: "Composed by Ahmed El Bidaoui in 1966, 'Intidhar' ('Waiting') explores patient longing through sustained legato lines and refined orchestral counterpoint in Maqam Kurd on D."
+  },
+  "Al-Farha Al-Kubra": {
+    lyricist: "Wajih Fahmi Salah (وجيه فهمي صلاح)",
+    form: "Independence-Era Symphonic Ode (نشيد الاستقلال)",
+    backstory: "Composed in November 1955 to celebrate King Mohammed V's return from exile and the dawn of Moroccan independence, 'Al-Farha Al-Kubra' ('The Greatest Joy') radiates historic jubilation in Maqam Rast."
+  },
+  "Lamma Enta Aref Inni Ahebbak": {
+    lyricist: "Maamoun El Shennawi / Classical Verse (مأمون الشناوي)",
+    form: "Classical Tarab Song (أغنية طربية أصيلة)",
+    backstory: "Recorded in 1961, this expressive piece blends Cairene-inspired romantic lyricism with Ahmed El Bidaoui's formal precision across Maqam Hijaz on D."
+  },
+  "Dhikra Khalasi": {
+    lyricist: "Classical Arabic Verse (شعر فصيح)",
+    form: "Classical Tarab Composition (أغنية طربية)",
+    backstory: "Composed by Ahmed El Bidaoui in 1963, 'Dhikra Khalasi' demonstrates his scholarly command of microtonal intervals and traditional cadence structures in Maqam Sikah."
+  },
+  "An Sirr Dam'i Betes'al Leih": {
+    lyricist: "Moroccan & Levantine Lyricist (كلمات فصحى وعامية)",
+    form: "Orchestral Tarab Ballad (أغنية طربية)",
+    backstory: "Recorded in 1960, 'An Sirr Dam'i Betes'al Leih' ('Why Do You Ask About the Secret of My Tears?') pairs understated vocal dignity with warm string countermelodies in Maqam Nahawand."
+  },
+  "Sama'i Nahawand (Instrumental)": {
+    lyricist: "Instrumental Composition (معزوفة موسيقية)",
+    form: "Classical Ottoman-Arabic Sama'i in 10/8 (سماعي نهاوند)",
+    backstory: "Composed by Ahmed El Bidaoui in 1964 in the classical 10/8 Samai Thaqil rhythmic cycle, 'Sama'i Nahawand' remains a prized instrumental repertoire piece studied by conservatory ensembles across Morocco and the Arab world."
+  },
+  "Dhikra Araqq Min Al-Rabi'": {
+    lyricist: "Classical Arabic Poet (شعر فصيح)",
+    form: "Poetic Elegy & Qasida (قصيدة رثاء وغزل)",
+    backstory: "Composed by Ahmed El Bidaoui in 1967, 'Dhikra Araqq Min Al-Rabi'' ('A Memory More Delicate Than Spring') showcases poised dynamic control across symmetrical Maqam Hijaz Kar passages."
+  },
+  "Fou'adi Amrouhou Ajib": {
+    lyricist: "Classical Arabic Verse (شعر فصيح تراثي)",
+    form: "Classical Qasida (قصيدة فصحى)",
+    backstory: "Composed by Ahmed El Bidaoui in 1962, 'Fou'adi Amrouhou Ajib' ('My Heart's Affair Is Wondrous') pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Nida' Al-Watan": {
+    lyricist: "Wajih Fahmi Salah (وجيه فهمي صلاح)",
+    form: "Patriotic Moroccan Anthem (نشيد وطني مغربي)",
+    backstory: "Composed by Ahmed El Bidaoui in 1957 on lyrics by Wajih Fahmi Salah, 'Nida' Al-Watan' ('Call of the Homeland') channels post-independence civic pride in bright, stately Maqam Ajam."
+  },
+  "Bint El Sultan": {
+    lyricist: "Hassan Abou El Seoud / Cairene Shaabi Verse (حسن أبو السعود)",
+    form: "Epochal Egyptian Shaabi-Tarab Anthem (أغنية شعبية طربية)",
+    backstory: "Arranged by accordion virtuoso Hassan Abou El Seoud in 1974, 'Bint El Sultan' became Ahmed Adaweya's signature anthem across the Arab world, fusing infectious Cairene street rhythm with authentic mawwal phrasing in Maqam Bayati on D."
+  },
+  "Zahma Ya Donia Zahma": {
+    lyricist: "Hassan Abou El Seoud / Hani Shenouda (هاني شنودة)",
+    form: "Urban Cairo Pop-Shaabi Classic (أغنية شعبية عصرية)",
+    backstory: "Composed and arranged by Hani Shenouda in 1977, 'Zahma Ya Donia Zahma' ('Crowded World, So Crowded') captured the bustling pulse of 1970s Cairo with punchy brass riffs and bright Maqam Rast phrasing."
+  },
+  "El-Sah El-Dah Embo": {
+    lyricist: "Mohamed El-Melligi / Traditional Cairene Verse (محمد المليجي)",
+    form: "Breakthrough Modern Shaabi Phenomenon (أغنية شعبية)",
+    backstory: "Released in 1972, 'El-Sah El-Dah Embo' sparked a cultural revolution in Egyptian music, launching the modern urban Shaabi movement and turning Ahmed Adaweya into a household name in pure Maqam Bayati."
+  },
+  "Salametha Umm Hassan": {
+    lyricist: "Hassan Abou El Seoud / Cairene Verse (حسن أبو السعود)",
+    form: "Accordion-Driven Folk-Tarab Classic (أغنية شعبية طربية)",
+    backstory: "Composed and arranged by Hassan Abou El Seoud in 1973, 'Salametha Umm Hassan' pairs witty neighborhood storytelling with lively microtonal accordion ornamentations in Maqam Rast on C."
+  },
+  "Ya Bint El Eih": {
+    lyricist: "Hassan Abou El Seoud / Cairene Lyricist (حسن أبو السعود)",
+    form: "Shaabi-Tarab Classic (أغنية طربية شعبية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1975, 'Ya Bint El Eih' highlights Ahmed Adaweya's remarkable vocal agility and soulful mawwal sensibility over expressive harmonies in Maqam Nahawand."
+  },
+  "Sabah El-Sabah": {
+    lyricist: "Abdel Wahab Mohammed / Baligh Hamdi (عبد الوهاب محمد)",
+    form: "Baligh Hamdi Shaabi-Tarab Crossover (أغنية طربية)",
+    backstory: "Composed by legendary maestro Baligh Hamdi in 1978 specifically for Ahmed Adaweya—symbolizing his acceptance by Cairo's classical elite—'Sabah El-Sabah' radiates morning optimism in bright Maqam Ajam."
+  },
+  "Kollo Ala Kollo": {
+    lyricist: "Hassan Abou El Seoud / Cairene Verse (حسن أبو السعود)",
+    form: "High-Energy Wedding & Celebration Classic (أغنية أفراح شعبية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1979, 'Kollo Ala Kollo' became an indispensable Egyptian wedding staple, driven by relentless tabla grooves and festive phrasing in Maqam Bayati."
+  },
+  "Siba' El-Hawa": {
+    lyricist: "Sayed Morsi / Sayed Makkawi (سيد مرسي)",
+    form: "Cairene Tarab Masterpiece (أغنية طربية قاهرية)",
+    backstory: "Composed by Sayed Makkawi in 1976 ('Ya Leil Ya Basha'), this acclaimed collaboration showcases Ahmed Adaweya's deep grounding in traditional Cairene tarab over the E half-flat scale of Maqam Huzam."
+  },
+  "Habibi Ya Asmar": {
+    lyricist: "Hassan Abou El Seoud / Cairene Verse (حسن أبو السعود)",
+    form: "Lyrical Shaabi-Romantic Ballad (أغنية عاطفية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1976, 'Habibi Ya Asmar' softens the high-energy cabaret sound into an intimate, warm serenade set in smooth Maqam Kurd on D."
+  },
+  "Gamal El-Donia": {
+    lyricist: "Mohamed El-Melligi / Alexandrian Verse (محمد المليجي)",
+    form: "Alexandrian Coastal Serenade (أغنية إسكندرانية)",
+    backstory: "Composed by Mohamed El-Melligi in 1975 ('Qamar Iskandarani'), this breezy tribute to Alexandria's seaside charm sparkles with festive quarter-tone intervals in Maqam Rast."
+  },
+  "Ya Helw Ya Meli": {
+    lyricist: "Hassan Abou El Seoud / Cairene Verse (حسن أبو السعود)",
+    form: "Egyptian Baladi Dance-Tarab (أغنية بلدي طربية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1977, 'Ya Helw Ya Meli' blends earthy Egyptian baladi percussion with vibrant augmented-second transitions in Maqam Hijaz on D."
+  },
+  "Mawal El-Ghorba": {
+    lyricist: "Traditional Egyptian Folk Verse (موال شعبي مصري)",
+    form: "Improvisational Egyptian Mawwal (موال سبعاوي)",
+    backstory: "Recorded in 1974, 'Mawal El-Ghorba Wal-Sabr' demonstrates Ahmed Adaweya's mastery of traditional Egyptian folk vocal improvisation, channeling raw emotion through the poignant intervals of Maqam Saba."
+  },
+  " Karkashangi": {
+    lyricist: "Hassan Abou El Seoud / Cairene Folk Verse (حسن أبو السعود)",
+    form: "Humorous Narrative Folk Song (أغنية فكاهية شعبية)",
+    backstory: "Arranged by Hassan Abou El Seoud in 1976, 'Karkashangi Dabah Kabsho' delights audiences with theatrical humor, playful accordion riffs, and lively Cairene rhythmic pulse in Maqam Bayati."
+  },
+  "Haqik Alayya": {
+    lyricist: "Farouk Salama / Cairene Lyricist (فاروق سلامة)",
+    form: "Accordion-Led Tarab Ballad (أغنية طربية)",
+    backstory: "Composed by renowned accordionist Farouk Salama in 1978, 'Haqik Alayya' pairs expressive solo accordion countermelodies with heartfelt vocal delivery in Maqam Nahawand on D."
+  },
+  "Al-Helw Wasal": {
+    lyricist: "Hassan Abou El Seoud / Cairene Verse (حسن أبو السعود)",
+    form: "Celebratory Entrance Anthem (أغنية احتفالية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1980, 'Al-Helw Wasal' ('The Sweet One Has Arrived') radiates wedding-hall jubilation and bright brass energy in Maqam Ajam."
+  },
+  "Mawal Ya Leil Ya Ein": {
+    lyricist: "Traditional Cairene Mawwal Verse (موال ليالي وعين)",
+    form: "Free-Rhythm Folk Mawwal (موال مصري)",
+    backstory: "Recorded in 1975, this traditional 'Ya Leil Ya Ein' vocal showcase highlights Ahmed Adaweya's microtonal control and expressive breath phrasing in authentic Maqam Sikah."
+  },
+  "Shaykh El-Arab": {
+    lyricist: "Hassan Abou El Seoud / Sa'idi Verse (حسن أبو السعود)",
+    form: "Upper-Egyptian Sa'idi Anthem (أغنية صعيدية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1981, 'Shaykh El-Arab' honors Upper-Egyptian Sa'idi pride and hospitality with driving mizmar-inspired rhythms in Maqam Rast."
+  },
+  "Al-Nas El-Rayqa": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Modern Pan-Arab Duet (دويتو عربي معاصر)",
+    backstory: "Composed by Mohamed Yehia on lyrics by Ayman Bahgat Kamar in 2010, 'Al-Nas El-Rayqa' united Ahmed Adaweya with Lebanese star Ramy Ayach in a smash hit celebrating joyful camaraderie in smooth Maqam Kurd."
+  },
+  "Bte'mel Eih Ya Habib": {
+    lyricist: "Hassan Abou El Seoud / Cairene Verse (حسن أبو السعود)",
+    form: "Expressive Shaabi-Tarab Song (أغنية طربية)",
+    backstory: "Composed by Hassan Abou El Seoud in 1977, 'Bte'mel Eih Ya Habib' combines a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Ya Wad Ya Ta'il (Cabaret Suite)": {
+    lyricist: "Salah Jahin (صلاح جاهين)",
+    form: "Live Cairo Concert Medley (حفلة حية — توزيع شعبي)",
+    backstory: "Performed live in Cairo in 1979, this spirited concert medley reimagines Kamal Al Taweel and Salah Jahin's classic with dazzling quarter-tone accordion flourishes in Maqam Hijaz Kar."
+  },
+  "Zourouni Kol Sana Marra": {
+    lyricist: "Younis El-Qadi (يونس القاضي)",
+    form: "Classical Taqtouqa (طقطوقة مصرية خالدة)",
+    backstory: "Composed by Sayed Darwish in 1919 on lyrics by Younis El-Qadi, 'Zourouni Kol Sana Marra' ('Visit Me Once a Year') became one of the most cherished melodies across the entire Arab world—later immortalized by Fairuz—built on warm, unforgettable phrasing in Maqam Ajam."
+  },
+  "El-Helwa Di Qamet Te'gen": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Theatrical Dawn Workers' Anthem (لحن مسرحي شعبي)",
+    backstory: "Written with longtime collaborator Badi' Khayri for the 1920 operetta 'Qoloulu Laha', 'El-Helwa Di Qamet Te'gen' celebrates Egyptian bakers and artisans rising at dawn, anchored in vibrant, folk-rooted Maqam Bayati on D."
+  },
+  "Ana Haweit W Intaheit": {
+    lyricist: "Younis El-Qadi (يونس القاضي)",
+    form: "Landmark Classical Dawr (دور غنائي)",
+    backstory: "Composed in 1921 on lyrics by Younis El-Qadi, 'Ana Haweit W Intaheit' revolutionized the traditional Egyptian dawr by replacing rigid ornamental conventions with dramatic octave leaps and direct emotional expression in smooth Maqam Kurd."
+  },
+  "Salma Ya Salama": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Homecoming Theatrical Anthem (نشيد العودة)",
+    backstory: "Composed in 1919 with lyrics by Badi' Khayri to welcome returning Egyptian workers and travelers after World War I, 'Salma Ya Salama' became a timeless pan-Arab and international classic in vibrant Maqam Hijaz on D."
+  },
+  "Biladi Biladi Biladi": {
+    lyricist: "Younis El-Qadi / Inspired by Mustafa Kamil (يونس القاضي)",
+    form: "National Anthem of Egypt (النشيد الوطني المصري)",
+    backstory: "Composed by Sayed Darwish in 1923 on lyrics adapted by Younis El-Qadi from nationalist leader Mustafa Kamil's speeches, 'Biladi Biladi Biladi' was officially adopted as Egypt's national anthem in 1979, set in noble, resolute Maqam Ajam."
+  },
+  "Aho Dah Elly Sar": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "1919 Revolution Anthem (نشيد ثورة ١٩١٩)",
+    backstory: "Written with Badi' Khayri during the 1919 Egyptian Revolution, 'Aho Dah Elly Sar' ('That Is What Happened') pairs defiant anti-colonial pride with dramatic, symmetrical intervals in Maqam Hijaz Kar."
+  },
+  "Ya Shadi El-Alhan": {
+    lyricist: "Traditional / Sayed Darwish Circle (تراث الموشحات)",
+    form: "Classical Muwashshah in 8/4 Masmoudi Kabir (موشح)",
+    backstory: "Composed in 1918 in the stately 8/4 Masmoudi Kabir rhythmic cycle, 'Ya Shadi El-Alhan' ('O Singer of Melodies') showcases Sayed Darwish's supreme mastery of classical muwashshah architecture in pure Maqam Rast on C."
+  },
+  "El-Bahr Beyedhak Leih": {
+    lyricist: "Younis El-Qadi (يونس القاضي)",
+    form: "Alexandrian Coastal Taqtouqa (طقطوقة إسكندرانية)",
+    backstory: "Composed in 1921 on lyrics by Younis El-Qadi, 'El-Bahr Beyedhak Leih' ('Why Is the Sea Laughing?') captures the sunlit humor of Sayed Darwish's native Alexandria over bright, buoyant intervals in Maqam Rast."
+  },
+  "Tala'at Ya Mahla Nourha": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Pastoral Dawn Theatrical Song (أغنية مسرحية)",
+    backstory: "Composed in 1920 for the theatrical stage on lyrics by Badi' Khayri, 'Tala'at Ya Mahla Nourha' celebrates the rising morning sun ('Shams El-Shamousa') with radiant cadences in Maqam Jiharkah."
+  },
+  "Khoufi Ala Elly Hebbouh": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Theatrical Taqtouqa (طقطوقة مسرحية)",
+    backstory: "Composed in 1922 ('Khafif El-Rouh Beyet'ageb'), this witty theatrical piece blends Cairene conversational charm with graceful melodic contours in minor-toned Maqam Nahawand."
+  },
+  "Dayya'ti Mostaqbal Hayati": {
+    lyricist: "Younis El-Qadi (يونس القاضي)",
+    form: "Expressive Classical Dawr (دور غنائي)",
+    backstory: "Composed in 1921 on lyrics by Younis El-Qadi, 'Dayya'ti Mostaqbal Hayati' channels profound regret and emotional vulnerability through the poignant microtonal intervals of Maqam Saba on D."
+  },
+  "Oum Ya Masri": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Patriotic Awakening March (نشيد وطني)",
+    backstory: "Written with Badi' Khayri during the height of the 1919 national awakening, 'Oum Ya Masri' ('Rise, O Egyptian') summons civic pride and unity through bold, marching fanfares in Maqam Ajam."
+  },
+  "Shedd El-Hizam": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Working-Class Theatrical Anthem (لحن العمال)",
+    backstory: "Composed in 1921 on lyrics by Badi' Khayri, 'Shedd El-Hizam Ala Westak' ('Tighten Your Belt') gave voice to everyday Egyptian workers and artisans through driving, infectious rhythms in Maqam Bayati."
+  },
+  "Wallah Testahil Ya Qalbi": {
+    lyricist: "Bayram al-Tunisi (بيرم التونسي)",
+    form: "Satirical & Poetic Taqtouqa (طقطوقة)",
+    backstory: "Composed in 1922 on bitingly witty verses by poet Bayram al-Tunisi, 'Wallah Testahil Ya Qalbi' blends self-reproach with luminous E half-flat phrasing in Maqam Huzam."
+  },
+  "Min Youm Ma Habbeitak": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Operetta Romantic Ballad (أغنية من أوبريت العشرة الطيبة)",
+    backstory: "Composed for the landmark 1920 operetta 'Al-Ashara Al-Tayyiba', 'Min Youm Ma Habbeitak' highlights Sayed Darwish's gift for tender, lyrical dramatic storytelling in Maqam Nahawand on D."
+  },
+  "Ya Nas Ana Moutt Fi Hobbi": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Theatrical Tarab Song (لحن مسرحي)",
+    backstory: "Composed in 1920, 'Ya Nas Ana Moutt Fi Hobbi' pairs theatrical humor and expressive vocal agility with authentic quarter-tone intervals in Maqam Sikah."
+  },
+  "Mahsoubkom Endas": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Satirical Theatrical Showpiece (مونولوج مسرحي فكاهي)",
+    backstory: "Written with Badi' Khayri in 1921, 'Mahsoubkom Endas' satirizes colonial-era affectations with hilarious Arabic–French wordplay set to brisk, sparkling phrasing in Maqam Rast."
+  },
+  "Fi Shar' Min": {
+    lyricist: "Younis El-Qadi (يونس القاضي)",
+    form: "Classical Dawr (دور غنائي)",
+    backstory: "Composed in 1922 on lyrics by Younis El-Qadi, 'Fi Shar' Min' exemplifies Sayed Darwish's innovative modal architecture by combining a lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
+  "Al-Ward Jamil (Ya Ward Ala Foll)": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Street-Call Theatrical Gem (لحن الباعة الجائلين)",
+    backstory: "Composed in 1920, 'Ya Ward Ala Foll Wi Yasmin' famously transforms the authentic melodic street cries of Cairo's flower sellers into high musical art in joyful Maqam Rast."
+  },
+  "Ya Halawat El Donia": {
+    lyricist: "Badi' Khayri (بديع خيري)",
+    form: "Celebratory Theatrical Finale (خاتمة مسرحية)",
+    backstory: "Composed in 1922 on lyrics by Badi' Khayri, 'Ya Halawat El Donia' ('How Sweet Is Life') closes on an uplifting note of optimism and communal joy in warm Maqam Kurd on D."
+  },
+  "Tamally Ma'ak": {
+    lyricist: "Ahmed Ali Moussa (أحمد علي موسى)",
+    form: "Mediterranean-Arabic Pop Ballad (أغنية رومانسية عالمية)",
+    backstory: "Composed by Sherif Tag and arranged by Tarek Madkour in 2000 on lyrics by Ahmed Ali Moussa, 'Tamally Ma'ak' ('Always With You') became an international phenomenon—translated and covered in over a dozen languages—anchored by iconic Spanish guitar arpeggios in Maqam Nahawand."
+  },
+  "Nour El-Ain (Habibi)": {
+    lyricist: "Ahmed Sheta (أحمد شتا)",
+    form: "Flamenco-Arabic Pop Fusion (أغنية بوب متوسطية)",
+    backstory: "Composed by Nasser El-Mezdawy and arranged by Hamid El Shaeri in 1996 on lyrics by Ahmed Sheta, 'Nour El-Ain' earned Amr Diab his first World Music Award and carried Egyptian Mediterranean pop onto global dance floors in Maqam Kurd on D."
+  },
+  "Amarain": {
+    lyricist: "Mohamed Refai (محمد رفاعي)",
+    form: "Maqsoum-Driven Pan-Arab Anthem (أغنية إيقاعية)",
+    backstory: "Composed by Sherif Tag in 1999 on lyrics by Mohamed Refai, 'Amarain' ('Two Moons') pairs driving Egyptian maqsoum percussion with fiery flamenco guitar riffs and bold augmented-second transitions in Maqam Hijaz on D."
+  },
+  "We Yloumouni": {
+    lyricist: "Adel Omar (عادل عمر)",
+    form: "1990s Pop-Tarab Classic (أغنية طربية معاصرة)",
+    backstory: "Composed by Amr Diab himself in 1994 on lyrics by Adel Omar, 'We Yloumouni' ('And They Blame Me') showcases his deep grounding in traditional Egyptian tarab phrasing and quarter-tone inflections in Maqam Bayati on D."
+  },
+  "El-Allem Allah": {
+    lyricist: "Amir Teima (أمير طعيمة)",
+    form: "Latin-Arabic Pop Anthem (أغنية بوب عصرية)",
+    backstory: "Marking the breakout collaboration between Amr Diab, composer Amr Mostafa, and lyricist Amir Teima in 2000, 'El-Allem Allah' ('God Knows') fuses brisk Latin percussion with soaring vocal hooks in Maqam Kurd."
+  },
+  "Leily Nahary": {
+    lyricist: "Khaled Tag El-Din (خالد تاج الدين)",
+    form: "Mediterranean Dance-Pop Classic (أغنية بوب متوسطية)",
+    backstory: "Composed by Amr Mostafa and arranged by Nader Hamdy in 2004 on lyrics by Khaled Tag El-Din, 'Leily Nahary' ('My Nights and Days') exemplifies Amr Diab's sleek 2000s Mediterranean sound in expressive Maqam Nahawand on D."
+  },
+  "Wayah": {
+    lyricist: "Tamer Hussein (تامر حسين)",
+    form: "Pan-Arab Summer Pop Anthem (أغنية صيفية عصرية)",
+    backstory: "Composed by Amr Mostafa in 2009 on lyrics by Tamer Hussein, 'Wayah' ('With Her') dominated airwaves across the Arab world by weaving infectious quarter-tone string and synth hooks into bright Maqam Rast on C."
+  },
+  "Mayyal": {
+    lyricist: "Adel Omar (عادل عمر)",
+    form: "1980s Egyptian Pop Revolution Hit (أغنية الجيل)",
+    backstory: "Composed by Haggag Abdelrahman and arranged by Hamid El Shaeri in 1988 on lyrics by Adel Omar, 'Mayyal' was the watershed hit that redefined modern Egyptian pop music with crisp synth-pop grooves in bright Maqam Ajam."
+  },
+  "Shouqna": {
+    lyricist: "Magdi El-Naggar (مجدي النجار)",
+    form: "Late-1980s Nostalgia Classic (أغنية عصرية)",
+    backstory: "Composed and arranged by Hamid El Shaeri in 1989 on lyrics by Magdi El-Naggar, 'Shouqna' blends warm acoustic oud passages with 1980s electronic textures in heartfelt Maqam Bayati."
+  },
+  "Ana Ayesh": {
+    lyricist: "Rabea El-Seoufy (ربيع السيوفي)",
+    form: "Dramatic Orchestral Pop Ballad (أغنية عاطفية)",
+    backstory: "Composed by Amr Mostafa for the 2003 album 'Allem Alby', 'Ana Ayesh' ('I Am Alive') builds from an intimate acoustic opening into sweeping, dramatic orchestral strings in Maqam Nahawand."
+  },
+  "Wahashtiny": {
+    lyricist: "Mohamed Refai (محمد رفاعي)",
+    form: "Romantic Acoustic-Pop Ballad (أغنية رومانسية)",
+    backstory: "Composed by Amr Mostafa in 2004 on lyrics by Mohamed Refai, 'Wahashtiny' ('I Missed You') highlights tender vocal restraint and smooth melodic contours in Maqam Kurd on D."
+  },
+  "Kammel Kalamak": {
+    lyricist: "Amir Teima (أمير طعيمة)",
+    form: "Accordion-Inflected Pop-Tarab Ballad (أغنية عاطفية)",
+    backstory: "Composed by Nasser El-Mezdawy in 2005 on lyrics by Amir Teima, 'Kammel Kalamak' ('Finish What You Were Saying') pairs moody Mediterranean accordion riffs with poignant phrasing in Maqam Nahawand."
+  },
+  "El-Leila De": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Festive Dance-Pop Anthem (أغنية احتفالية)",
+    backstory: "Composed by Amr Mostafa in 2007 on lyrics by Ayman Bahgat Kamar, 'El-Leila De' ('Tonight') became an instant party and wedding staple across the Arab world, radiating energy in bright Maqam Ajam."
+  },
+  "Agmal Eyoun (Bourg El Hoot)": {
+    lyricist: "Turki Al-Sheikh (تركي آل الشيخ)",
+    form: "Viral Live Concert Favorite (أغنية حفلات جماهيرية)",
+    backstory: "Composed by Amr Mostafa in 2017 on lyrics by Turki Al-Sheikh, 'Agmal Eyoun' ('Most Beautiful Eyes', nicknamed 'Bourg El Hoot') sparked a cultural phenomenon across concerts and social media in buoyant Maqam Rast."
+  },
+  "Awedouny": {
+    lyricist: "Abdel Moneim Taha (عبد المنعم طه)",
+    form: "Nubian-Inflected Pop-Tarab Classic (أغنية نوبية عصرية)",
+    backstory: "Composed by Amr Tantawi and arranged by Hamid El Shaeri in 1998, 'Awedouny' ('They Accustomed Me') infuses sunny Nubian rhythmic grooves with warm quarter-tone melodies in Maqam Bayati."
+  },
+  "Habibi Ya Omri": {
+    lyricist: "Magdi El-Naggar (مجدي النجار)",
+    form: "1990s Tarab-Oriented Ballad (أغنية طربية)",
+    backstory: "Composed by Amr Diab in 1993 on lyrics by Magdi El-Naggar, 'Habibi Ya Omri' leans into classic Egyptian tarab sensibility over the luminous E half-flat scale of Maqam Huzam."
+  },
+  "Allem Alby": {
+    lyricist: "Walid Galal (وليد جلال)",
+    form: "R&B-Arabic Pop Milestone (أغنية بوب عصرية)",
+    backstory: "Co-composed by Amr Diab and Khaled Ezz in 2003 on lyrics by Walid Galal, 'Allem Alby' ('Teach My Heart') pioneered contemporary R&B-inflected grooves within smooth, modern Maqam Kurd."
+  },
+  "Ya Agmal Eyoun / Sebt Faragh Kbir": {
+    lyricist: "Magdi El-Naggar (مجدي النجار)",
+    form: "Poetic Ballad of Absence (أغنية عاطفية)",
+    backstory: "Composed by Khalil Mustafa in 2013 on poignant lyrics by Magdi El-Naggar, 'Sebt Faragh Kbir' ('You Left a Huge Void') channels quiet heartbreak through the microtonal depths of Maqam Saba on D."
+  },
+  "Ba'ed El-Layali": {
+    lyricist: "Mohamed Refai (محمد رفاعي)",
+    form: "Dance-Floor Pop-Tarab Classic (أغنية إيقاعية)",
+    backstory: "Composed by Khaled Ezz in 2000 on lyrics by Mohamed Refai, 'Ba'ed El-Layali' ('I Count the Nights') blends high-energy Mediterranean dance beats with symmetrical melodic hooks in Maqam Hijaz Kar."
+  },
+  "El-Hazz": {
+    lyricist: "Ayman Bahgat Kamar (أيمن بهجت قمر)",
+    form: "Contemporary Pop-Tarab Hit (أغنية عصرية)",
+    backstory: "Composed by Mohamed Yehia in 2021 on lyrics by Ayman Bahgat Kamar ('Ya Ana Ya La'), this contemporary hit pairs a warm lower Bayati tetrachord on D with dramatic Hijaz on G (Bayati Shuri)."
+  },
     "Fog El Nakhal": {
       lyricist: "Traditional Iraqi Folk (تراث عراقي)",
       form: "Baghdadi Maqam & Pasta (مقام عراقي وبستة)",
